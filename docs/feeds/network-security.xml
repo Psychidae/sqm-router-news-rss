@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:44:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:10:10 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] ランサムウェア集団がGlobalProtect VPNの脆弱性を悪用――確認すべき点 - eSecurity Planet</title>
@@ -22,6 +22,20 @@
       <category>セキュリティ</category>
     </item>
     <item>
+      <title>[セキュリティ] WatchGuard Firewareの脆弱性により、悪意あるVPNサーバーがroot権限を取得可能に - eSecurity Planet</title>
+      <link>https://news.google.com/rss/articles/CBMihAFBVV95cUxPZlE3ZEprRERrWWJrbkx6RmRFTWI1bk5IdEtvaHlTY21zQzcxaEQ3RVZHU3dFdk5XTUJNSlBoOW1BUE5EemlhRHhwYUxPVUdGcXhtZm9QSUJUeHJnSHpIdlZvM3lWQlFrSXdLUlpiSE1XOXJsWFY3WTVhWXlNazctOTJCMzI?oc=5</link>
+      <guid isPermaLink="false">5b278f3e41f56de1a6d258fc</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-11-26 17:00
+WatchGuard Firewareの脆弱性により、悪意あるVPNサーバーがroot権限を取得可能に eSecurity Planet</description>
+      <pubDate>Sun, 29 Nov 2026 17:10:10 GMT</pubDate>
+      <sqm:firstSeenDate>2026-11-29T17:10:10.464223Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-11-26T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
       <title>[セキュリティ] Palo Alto Networks、ファイアウォール「PAN-OS」のサイバー攻撃に悪用済み脆弱性 Fragnesia（CVE-2026-46300）を修正-PHP2Shellとの連鎖攻撃に注意|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</title>
       <link>https://news.google.com/rss/articles/CBMingFBVV95cUxQTnk0dEc5SGZCR1k1WnV3QjdLWWtHVXBibmRTQnF0bHZoeEJBeXNKc1kxN09Lcms4ejNVbWdqakJ6T2QwT3BBSm1TTldKVy1jR1JsMWhQWTB2R1ZHOG5MVTRSM1hXSzhBV3hFMV9TQ3QxTFg2RWhKTElGX1dPbGh5RHlqOVljM3EyRlYwSVQ4WHplaC0tb0hxV3FnRTV5Zw?oc=5</link>
       <guid isPermaLink="false">c579154e4a4a612c63f2e276</guid>
@@ -32,6 +46,20 @@ Palo Alto Networks、ファイアウォール「PAN-OS」のサイバー攻撃�
       <pubDate>Sat, 28 Nov 2026 03:16:27 GMT</pubDate>
       <sqm:firstSeenDate>2026-11-28T03:16:27.964128Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-11-25T23:45:32Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] 「Firefox 161」を試す - キーボードショートカットやVPNなどで新機能を追加、セキュリティ修正は合計110件も - マイナビニュース</title>
+      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZUhJc3oxZm1vX0g3WVVEZVRwdDB0d2lic2pPTm95YWhJS2YzN3hfVUJjWnd5WGI2U1g4VXZ2eUw1UGwwbUhqTV9nbjRraXF2eTRxV1p6SndWZm1I?oc=5</link>
+      <guid isPermaLink="false">e135f645db83afbc43d10cee</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-11-25 15:37
+「Firefox 161」を試す - キーボードショートカットやVPNなどで新機能を追加、セキュリティ修正は合計110件も マイナビニュース</description>
+      <pubDate>Sun, 29 Nov 2026 17:10:10 GMT</pubDate>
+      <sqm:firstSeenDate>2026-11-29T17:10:10.464223Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-11-25T06:37:53Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -61,6 +89,20 @@ Mozilla、「Firefox 161」を正式リリース ～内蔵VPNが使いやすく�
       <sqm:firstSeenDate>2026-11-25T08:24:01.859646Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-11-25T01:35:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] CISA gives agencies until Nov. 28 to patch an exploited Juniper router flaw - MLQ.ai</title>
+      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGxwWm5rTFFBcUJGR1BMVHRPWWdpSEswVkh5b1ZUUGRFaVJkWFB6N1NyV2dyTW1XdnhrRWZBQ3VaczYxVGRKVGd1VlFGSlVSWi1hWjd2aS1fR1hXTUhLeXFfeVdlMFY0U0JiS2ZySmNBRnFqakE2R1VOTG1RMDVXbDFvMXBJVURtcUlkLWI5TzJPdFRyLXVCYmc4WQ?oc=5</link>
+      <guid isPermaLink="false">26aea2c9bd9ef42ad052a4b7</guid>
+      <description>種別: セキュリティ
+ソース: Google News Global: router security
+元記事日付: 2026-11-26 03:53
+CISA gives agencies until Nov. 28 to patch an exploited Juniper router flaw MLQ.ai</description>
+      <pubDate>Sun, 29 Nov 2026 17:10:10 GMT</pubDate>
+      <sqm:firstSeenDate>2026-11-29T17:10:10.464223Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-11-25T18:53:38Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
       <category>セキュリティ</category>
     </item>
     <item>

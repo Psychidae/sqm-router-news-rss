@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-11-29T08:44:18.129085Z",
+  "generated_at": "2026-11-29T17:10:09.307650Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -17,7 +17,7 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 23
+      "score": 22
     },
     {
       "id": "1562736326921949569970b3",
@@ -72,7 +72,7 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 14
+      "score": 13
     },
     {
       "id": "8456f18bee27f210d97b72ba",
@@ -86,22 +86,22 @@
       "score": 13
     },
     {
-      "id": "62e9bd6474935864543f2406",
-      "title": "Black Friday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System - PCMag",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkQxcFdpQW9YS2xIckJGYkROSHBnM0FpQlpxc1RYcnEzc3FwZUU2dVhvQUx6cHAzNUJpRHBZU0U0RXRIcnB0amNwX2Q1NmFZd3dreHkwdmlDbXNvLW5idnBUZnM1U29BUVlOekhDQnNxaHd4bG9oMnVKRlU1c3BTX2NHR2VGMWtB?oc=5",
-      "summary": "Black Friday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System PCMag",
-      "published_at": "2026-11-27T23:38:25Z",
+      "id": "c0c1faa0f3425397a4c84002",
+      "title": "TP-Link’s Archer BE700 Wi-Fi 7 router with a 10Gbps port drops to $199.99 for Black Friday - PC Guide",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlczRm9BblUzY1kwUGxPVkJPcV9FY19ncl9uTlh4VHhwZmxiRFRJbTZsQ3BBOGg1QzZodUlxUXY1Und1VHp1WWsxVm1ydE52ekJDVE5oVjJEZWNjQWl1TzU5VWdMaDV1Y0d5bTUtWXNBck14UjNSdUhFQ3BEZS1PUG9aNWtEUGk1VXFTYUFwTEk4SFU?oc=5",
+      "summary": "TP-Link’s Archer BE700 Wi-Fi 7 router with a 10Gbps port drops to $199.99 for Black Friday PC Guide",
+      "published_at": "2026-11-27T09:45:00Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 13
     },
     {
-      "id": "c0c1faa0f3425397a4c84002",
-      "title": "TP-Link’s Archer BE700 Wi-Fi 7 router with a 10Gbps port drops to $199.99 for Black Friday - PC Guide",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlczRm9BblUzY1kwUGxPVkJPcV9FY19ncl9uTlh4VHhwZmxiRFRJbTZsQ3BBOGg1QzZodUlxUXY1Und1VHp1WWsxVm1ydE52ekJDVE5oVjJEZWNjQWl1TzU5VWdMaDV1Y0d5bTUtWXNBck14UjNSdUhFQ3BEZS1PUG9aNWtEUGk1VXFTYUFwTEk4SFU?oc=5",
-      "summary": "TP-Link’s Archer BE700 Wi-Fi 7 router with a 10Gbps port drops to $199.99 for Black Friday PC Guide",
-      "published_at": "2026-11-27T09:45:00Z",
+      "id": "62e9bd6474935864543f2406",
+      "title": "Black Friday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System - PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkQxcFdpQW9YS2xIckJGYkROSHBnM0FpQlpxc1RYcnEzc3FwZUU2dVhvQUx6cHAzNUJpRHBZU0U0RXRIcnB0amNwX2Q1NmFZd3dreHkwdmlDbXNvLW5idnBUZnM1U29BUVlOekhDQnNxaHd4bG9oMnVKRlU1c3BTX2NHR2VGMWtB?oc=5",
+      "summary": "Black Friday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System PCMag",
+      "published_at": "2026-11-27T08:00:00Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
