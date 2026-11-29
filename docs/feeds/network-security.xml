@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 19:56:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:13:48 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] Palo Alto Networks、ファイアウォール「PAN-OS」のサイバー攻撃に悪用済み脆弱性 Fragnesia（CVE-2026-46300）を修正-PHP2Shellとの連鎖攻撃に注意|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</title>
@@ -18,34 +18,6 @@ Palo Alto Networks、ファイアウォール「PAN-OS」のサイバー攻撃�
       <pubDate>Sat, 28 Nov 2026 03:16:27 GMT</pubDate>
       <sqm:firstSeenDate>2026-11-28T03:16:27.964128Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-11-25T23:45:32Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] 「Firefox 161」を試す - キーボードショートカットやVPNなどで新機能を追加、セキュリティ修正は合計110件も - マイナビニュース</title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE44ZUhJc3oxZm1vX0g3WVVEZVRwdDB0d2lic2pPTm95YWhJS2YzN3hfVUJjWnd5WGI2U1g4VXZ2eUw1UGwwbUhqTV9nbjRraXF2eTRxV1p6SndWZm1I?oc=5</link>
-      <guid isPermaLink="false">e135f645db83afbc43d10cee</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-11-25 15:37
-「Firefox 161」を試す - キーボードショートカットやVPNなどで新機能を追加、セキュリティ修正は合計110件も マイナビニュース</description>
-      <pubDate>Wed, 25 Nov 2026 18:49:41 GMT</pubDate>
-      <sqm:firstSeenDate>2026-11-25T18:49:41.320595Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-11-25T06:37:53Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] Mozilla、「Firefox 161」を正式リリース ～内蔵VPNが使いやすく、110件の脆弱性を修正／懐かしいクラシックテーマも追加 - 千葉テレビ放送株式会社</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvVElTLVZjaTItODMtblc0X3ZSYkRmTDlSZUJ0RGFtR2UyeFhYU09NTHV5RVFlUWJBd3ZSc2JKVVlvSHRfMjNBOGYwNHhUWWNHR3BqWVNfNzk3VndmZUJF?oc=5</link>
-      <guid isPermaLink="false">5662d16ea6fd3b3f7d5c8a9f</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-11-25 10:56
-Mozilla、「Firefox 161」を正式リリース ～内蔵VPNが使いやすく、110件の脆弱性を修正／懐かしいクラシックテーマも追加 千葉テレビ放送株式会社</description>
-      <pubDate>Wed, 25 Nov 2026 08:24:01 GMT</pubDate>
-      <sqm:firstSeenDate>2026-11-25T08:24:01.859646Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-11-25T01:56:19Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -116,6 +88,20 @@ InfraTrust、ネットワーク機器に組み込まれたソフトウェアの�
       <pubDate>Fri, 27 Nov 2026 21:10:50 GMT</pubDate>
       <sqm:firstSeenDate>2026-11-27T21:10:50.981986Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-11-25T08:15:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] グローバルネットワークセキュリティ ファイアウォール市場調査データ2026：販売量、平均価格、成長トレンド - Newscast.jp</title>
+      <link>https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QYURrb1BNYTljTjNsc2tVTUFiYXdKa3A4VC02cmhLUnBUZ1FGU0FzQXJQbGZsZG1EVk9fekFlNnFMem5kY29TbWRvZ00zM1U?oc=5</link>
+      <guid isPermaLink="false">aae9e40cafcf65f4c7bfcb4b</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-11-23 15:30
+グローバルネットワークセキュリティ ファイアウォール市場調査データ2026：販売量、平均価格、成長トレンド Newscast.jp</description>
+      <pubDate>Sun, 29 Nov 2026 01:13:48 GMT</pubDate>
+      <sqm:firstSeenDate>2026-11-29T01:13:48.381182Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-11-23T06:30:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
