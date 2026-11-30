@@ -1,34 +1,45 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-11-29T17:10:10.465123Z",
+  "generated_at": "2026-11-30T04:11:10.772482Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
-  "count": 9,
+  "count": 8,
   "errors": [],
   "items": [
     {
-      "id": "c3c954e8bd6dee3e4d2c90d1",
-      "title": "ランサムウェア集団がGlobalProtect VPNの脆弱性を悪用――確認すべき点 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0JWeWdsc1FudjVwa2JlanlkYzVraUZVdkJ0RURYTGQ1XzJOSk41RjZiOFBhajBoQUowS3VmdndYN3hHUkcxNm02cmVFVkhMVzczaVEyT051ODByaENDYXRFdmhHZmg3ZjlBMkx1TUNSdFJ5QXN0eUlRTUV6S0NMYjE1ejltOFROQldOZkxn?oc=5",
-      "summary": "ランサムウェア集団がGlobalProtect VPNの脆弱性を悪用――確認すべき点 eSecurity Planet",
-      "published_at": "2026-11-26T08:00:00Z",
+      "id": "656e54972185dbdb96ab0cff",
+      "title": "家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 ファームウェア更新の提供終了を知りながら使う人は19.0 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfaFpGdk5ubnE1ODdNOFdBVVdMUjhEdTVrRHBRYTB2THlkZDFxaHB6blFRcEdzcEVpb09VR3ozX1hkSUdpajF4RDBFQ1lEZ0M2V1h1TFFkYTh5M2ZFS3FiU0xDemVLSHMzUXVYQ19PYzBKOHp3QnF6NHpWYTM?oc=5",
+      "summary": "家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 ファームウェア更新の提供終了を知りながら使う人は19.0 Excite エキサイト",
+      "published_at": "2026-11-29T22:07:54Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 11
+      "score": 13
     },
     {
-      "id": "5b278f3e41f56de1a6d258fc",
-      "title": "WatchGuard Firewareの脆弱性により、悪意あるVPNサーバーがroot権限を取得可能に - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZlE3ZEprRERrWWJrbkx6RmRFTWI1bk5IdEtvaHlTY21zQzcxaEQ3RVZHU3dFdk5XTUJNSlBoOW1BUE5EemlhRHhwYUxPVUdGcXhtZm9QSUJUeHJnSHpIdlZvM3lWQlFrSXdLUlpiSE1XOXJsWFY3WTVhWXlNazctOTJCMzI?oc=5",
-      "summary": "WatchGuard Firewareの脆弱性により、悪意あるVPNサーバーがroot権限を取得可能に eSecurity Planet",
-      "published_at": "2026-11-26T08:00:00Z",
+      "id": "36135fd0f7504a6c0c22bd0e",
+      "title": "家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 ファームウェア更新の提供終了を知りながら使う人は19.0％ - 千葉テレビ放送",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVSTE3VXBkMWpmSWgwYXh4TFJpMU9pRW5MdV9xaDM3TVdUMTVsa01XTkRYc2lSRmdNRWlnWEZsbEFUVGJ2Sng0aVBkTEtUVERnUkw2b3ZJbDF2WXpScnhz?oc=5",
+      "summary": "家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 ファームウェア更新の提供終了を知りながら使う人は19.0％ 千葉テレビ放送",
+      "published_at": "2026-11-29T21:41:22Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 11
+      "score": 13
+    },
+    {
+      "id": "ca48245c8b6e420e18685140",
+      "title": "家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpTFFLM3I1MnY0RENOcTdYUkEzM1NwX2cwUHZ3aV9JQmRaUGVOTXQyTmJHZGJaMlpmbWhtSTBNRzFSZXFwS2JyUGlibGV0NVhaVWFaR0N1bmVDN3ktZWJWQnBkUkliYWp6Y3dn?oc=5",
+      "summary": "家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 INTERNET Watch",
+      "published_at": "2026-11-29T21:30:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 13
     },
     {
       "id": "c579154e4a4a612c63f2e276",
@@ -75,33 +86,11 @@
       "score": 11
     },
     {
-      "id": "26aea2c9bd9ef42ad052a4b7",
-      "title": "CISA gives agencies until Nov. 28 to patch an exploited Juniper router flaw - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGxwWm5rTFFBcUJGR1BMVHRPWWdpSEswVkh5b1ZUUGRFaVJkWFB6N1NyV2dyTW1XdnhrRWZBQ3VaczYxVGRKVGd1VlFGSlVSWi1hWjd2aS1fR1hXTUhLeXFfeVdlMFY0U0JiS2ZySmNBRnFqakE2R1VOTG1RMDVXbDFvMXBJVURtcUlkLWI5TzJPdFRyLXVCYmc4WQ?oc=5",
-      "summary": "CISA gives agencies until Nov. 28 to patch an exploited Juniper router flaw MLQ.ai",
-      "published_at": "2026-11-25T18:53:38Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "セキュリティ",
-      "score": 6
-    },
-    {
       "id": "a023c16bee29d351d47a60f4",
       "title": "InfraTrust、ネットワーク機器に組み込まれたソフトウェアの脆弱性が悪用されていると警告 - Mezha.net",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3ZOM2xURGx5VHNEeGFxUERpZFQ5UjBJYVFwb285SE4yTFNGYUM4Z1N6VThXdDBLanE4SDZEamh2TkNkcXpkZlQ4OTRzOUo1MUUzc3ZkYV8xanp2RkhRYnpOUE0tQkZzYnpVNjdSNmc1UllfVGNXZnpWdTl3alp6cFBzT1VGcE50dWZXVjA0VHAtQjN2WlhVZENQc2g?oc=5",
       "summary": "InfraTrust、ネットワーク機器に組み込まれたソフトウェアの脆弱性が悪用されていると警告 Mezha.net",
       "published_at": "2026-11-25T08:15:00Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 6
-    },
-    {
-      "id": "aae9e40cafcf65f4c7bfcb4b",
-      "title": "グローバルネットワークセキュリティ ファイアウォール市場調査データ2026：販売量、平均価格、成長トレンド - Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QYURrb1BNYTljTjNsc2tVTUFiYXdKa3A4VC02cmhLUnBUZ1FGU0FzQXJQbGZsZG1EVk9fekFlNnFMem5kY29TbWRvZ00zM1U?oc=5",
-      "summary": "グローバルネットワークセキュリティ ファイアウォール市場調査データ2026：販売量、平均価格、成長トレンド Newscast.jp",
-      "published_at": "2026-11-23T06:30:00Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",

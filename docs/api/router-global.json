@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-11-29T17:10:09.307650Z",
+  "generated_at": "2026-11-30T04:11:09.987772Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -10,9 +10,9 @@
   "items": [
     {
       "id": "334753270776b5ee4103e85f",
-      "title": "Best Cyber Monday Wi-Fi router deals 2026 — Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh router Black Friday deals from TP-Link, Netgear, ASUS, and more that you can still get - Tom's Hardware",
+      "title": "Best Cyber Monday Wi-Fi router deals 2026 — Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh router deals from TP-Link, Netgear, ASUS, and more - Tom's Hardware",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdEliNHlaRzNKZW5NQmZWbXVuR0hsbF9EWVB2Q0MzbGVKTEpVRl85UVB2MW54QU5XS1dtcllmTjdhQ0g1TTVaZ2pqV3dDSndOSnpDenhPVmRGX09NLUVkSjVNdHFLRHFmaTk5VTNwTDI0R3BadWRCWjE0RTlvTzhvYm9B?oc=5",
-      "summary": "Best Cyber Monday Wi-Fi router deals 2026 — Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh router Black Friday deals from TP-Link, Netgear, ASUS, and more that you can still get Tom's Hardware",
+      "summary": "Best Cyber Monday Wi-Fi router deals 2026 — Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh router deals from TP-Link, Netgear, ASUS, and more Tom's Hardware",
       "published_at": "2026-11-26T14:25:38Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
@@ -29,28 +29,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 18
-    },
-    {
-      "id": "a4ca07887ed03572800c0a13",
-      "title": "NTT Docomo To Launch Wi-Fi 7 Home Router With Eight Antennas - Retail News Asia",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONEpmaThfYWVlWnRMNnl6WGNwS2tJUjdBRVpBLW5ncW9jbWpZQmJrQllwUjdNbUllVkRqZENiZlJqaGt5bUZHVDRyV0J6dGh4STNPMm9UT21CVGJ1V1BremZqZlJLLXlwLXdoLVM4NUNPenhGV2psZ1BYMnhkalRGQkpLd0o4eFVHZ084ZA?oc=5",
-      "summary": "NTT Docomo To Launch Wi-Fi 7 Home Router With Eight Antennas Retail News Asia",
-      "published_at": "2026-11-26T06:25:47Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 17
-    },
-    {
-      "id": "82b58cbdd71672b72585c362",
-      "title": "NTT Docomo to launch Wi-Fi 7 home router \"home 5G HR03\" in Japan on Nov. 26 for ¥95,040 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vbEwzWVFfSVJ1VVdZaWNSUGgzNlRsNFdHNHYxbWZXWk5SdmpycWhSOWhkOUZaZ1lSVGdZQ1BVWmdPamZDV1g2dk9jREN0UC1WbHNIYW16YmM4UWRFeUM0X2JJNjhPMjBCV0h1d3o4WW9HVHc3TlE?oc=5",
-      "summary": "NTT Docomo to launch Wi-Fi 7 home router \"home 5G HR03\" in Japan on Nov. 26 for ¥95,040 BigGo Finance",
-      "published_at": "2026-11-25T03:35:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 17
     },
     {
       "id": "86484c5048f2b961180f6da1",
@@ -108,6 +86,17 @@
       "score": 13
     },
     {
+      "id": "cc4b9bae7010aa09ad766775",
+      "title": "5 essential Wi-Fi router settings you must update immediately - MSN",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDlua05qZEVaQ0lfdlA1YVRieU0xOGM2b3NFRkI0S2hNRG83Tm1PTVl3QmxlcjdIanBOeFdtNm9KTnJTaEVUdGNUR3h0ZVVTZ3VPWUVDSElSeEtTUkNIS3J4RW1VS0lrYmN0ZVRKdWRVUk5nSHplemRpUjlrU3VyN1FvUjJ1VTFMVzZscVVtdmdlUzZlYmY2blBVZ3g5WklnbnRITy1JT0V5QVNuUG1mTjNIanR4Zw?oc=5",
+      "summary": "5 essential Wi-Fi router settings you must update immediately MSN",
+      "published_at": "2026-11-27T05:22:43Z",
+      "source": "Google News US: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 12
+    },
+    {
       "id": "350c5c5eb085c78bfef19aec",
       "title": "TP-Link’s tri-band Wi-Fi 7 router is $100 off at Amazon, with four 2.5GbE LAN ports - MIXED News",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYTRZV1pZazUwb2lrSTcyejhrWnVSNW5mc2g0NFRsSnRlSGFmbFl2UGZoSjVuNmZSSC1lSU9GU29jdUJhdmlEMVVrNEpTMXpaSVQxelBxdlhDU3pNRnFFM1J0ejQxSnJLb0pLbHFrdnlUbXJaWnZrRVdqWkEzdjFxaGNiT0o5Ql95WXJCYUpvbw?oc=5",
@@ -116,7 +105,18 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 13
+      "score": 12
+    },
+    {
+      "id": "c589cf5227c9e548d52f3a77",
+      "title": "TP-Link's tri-band Archer BE550 Wi-Fi 7 router falls to $149.99 for Black Friday, with 2.5G on every port - PC Guide",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXJMbUJnc1JCR2loR2RtMjgxN1VhdzNLMjY0R0dfUGs2TmxXaTB4OUhPbmFiTVQ0d2lQX01nZDRaZGhENWJiVG5LalAwNG4zV3RnakFTODc1VmxXTzdyY3pvc1pMNkFDdVZycGxOUWs4UkZPZjN0cXc5aXBJczVmVlpJV0FLanJIUFJLMTJmWFQ4T2s?oc=5",
+      "summary": "TP-Link's tri-band Archer BE550 Wi-Fi 7 router falls to $149.99 for Black Friday, with 2.5G on every port PC Guide",
+      "published_at": "2026-11-26T19:02:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 12
     }
   ]
 }
