@@ -5,20 +5,34 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:11:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:18:49 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
-      <title>[性能・障害] Internet Outage Forces Office Meeting - Journal Review</title>
-      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3E3ajFhRDlOUkl6aHJyZjlJNDVKZjlGd0lDX0c2SUIxdXVMclluWGNQQVVsT2RVcTB1Z05ldmx2U1ZmcjlFRzhwM1JaY0R1Nk5fVmY1aWNHRXV3UTdzSnQyYTFlRVdmQmY3NDdRWHJQVEsyd2oyaFF4SDk5MGdIQW5IRkdPdkNlbnc?oc=5</link>
-      <guid isPermaLink="false">5ae5fdbef1d1783dc23bbb46</guid>
+      <title>[性能・障害] Internet Outage Disrupts Operations at District Accounts Office - NewzTodays</title>
+      <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnprb1VtX3VqLXpTZ0Zyc2RtaUl6UzUwbUZ4YTJieVZCNUVlU1JKV09ZcjViZlIzUWNnNmxwcnpuRHpDTjBDcW5DQlFONWFRamYwbTJZZVNPRnEtV21kb0ZaaHYzTW1LcnFLbEZXVnFwYVVZOEwySnA5MnBFU3FMQjAzUG9McU1uQkhPTUhKeHI?oc=5</link>
+      <guid isPermaLink="false">753281f55f63d4df141e4c0c</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
-元記事日付: 2026-11-27 19:00
-Internet Outage Forces Office Meeting Journal Review</description>
-      <pubDate>Sun, 29 Nov 2026 17:10:11 GMT</pubDate>
-      <sqm:firstSeenDate>2026-11-29T17:10:11.412310Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-11-27T10:00:00Z</sqm:sourcePublishedDate>
+元記事日付: 2026-11-30 14:38
+Internet Outage Disrupts Operations at District Accounts Office NewzTodays</description>
+      <pubDate>Mon, 30 Nov 2026 15:18:49 GMT</pubDate>
+      <sqm:firstSeenDate>2026-11-30T15:18:49.038650Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-11-30T05:38:45Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] ゲームで発生する遅延、ctcならここまで対策できる！ 回線まで自前で管理するからこそ語れる、インターネットの裏のウラ - INTERNET Watch</title>
+      <link>https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVW9EMllIM0FmaEYwYXRsUFdnYnpWMDVweUZ3cEZGaU9pRkVlUTRZTkxYcUMybE5sMEt1a1Q1eGwyZzJJNWZub3gtX1RMXzluLXRKbE56V1JtSkE5Nlg0SEFhcmZ1eWFhVzRLcnBrOXdCUGJkXzJ0d1Z3NA?oc=5</link>
+      <guid isPermaLink="false">450924399d9092afa24130b2</guid>
+      <description>種別: 性能・障害
+ソース: Google News JP: network outage
+元記事日付: 2026-11-30 06:00
+ゲームで発生する遅延、ctcならここまで対策できる！ 回線まで自前で管理するからこそ語れる、インターネットの裏のウラ INTERNET Watch</description>
+      <pubDate>Mon, 30 Nov 2026 15:18:49 GMT</pubDate>
+      <sqm:firstSeenDate>2026-11-30T15:18:49.038650Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-11-29T21:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
     <item>
