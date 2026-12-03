@@ -5,8 +5,22 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:11:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:21:58 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
+    <item>
+      <title>[セキュリティ] 【新端末登場】WiMAX「Speed Wi-Fi HOME 5G L14」を爆速化＆セキュリティ強化する最初にやるべき設定7選 - ライブドアニュース</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYdWQ1RzhucFR0XzFCY1B4UVhUNmstUTUwMWJJb1pncXNFTmdPNThDcVpEcnh3NHV6em1uNFZvakZ0ZVdiZ1BUOHRTZUdTMUZGckJCT3pQUmFLTUdBb0Rz?oc=5</link>
+      <guid isPermaLink="false">dd3a86103805633a3073d93b</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-02 11:22
+【新端末登場】WiMAX「Speed Wi-Fi HOME 5G L14」を爆速化＆セキュリティ強化する最初にやるべき設定7選 ライブドアニュース</description>
+      <pubDate>Thu, 03 Dec 2026 00:21:58 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-03T00:21:58.301471Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-02T02:22:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
     <item>
       <title>[セキュリティ] Wi-Fi 7やセキュリティなど4つのITサービスをまとめた中堅・中小企業向け新サービス - マイナビニュース</title>
       <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BS3ByOTdiLVZIM0ZZM0sxX2xxUV8tVmtqZ1VHRWY4VFZlWFY4dVpDV3lOOTgyMnN2dEIxaTdhajUxNThkQ3hObDA0NWJlbUp0OWV1bTdULS1FenBnRWZoc05WenVjY1Vy?oc=5</link>
@@ -36,16 +50,44 @@ Wi-Fi 7やセキュリティなど4つのITサービスをまとめた中堅・�
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] 家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査（INTERNET Watch） - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE14NlpwdWtHa2NheGw0SzdIckNnTnZPLWZic3VEQ2hJcUdXeW1CVW8tMEZRNFFQdXpiYmRYM3VVY0pxWUNMWDZUYkZpcVVBNHNwUTFLa3RUQUxHU0FZREphVG5kYTA4Ukw3aG50eUNRN1lMbkpIaW9wejV4NFpXR00?oc=5</link>
-      <guid isPermaLink="false">9925bca1c42fbf9bd8135160</guid>
+      <title>[セキュリティ] 家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 - INTERNET Watch</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTFBpTFFLM3I1MnY0RENOcTdYUkEzM1NwX2cwUHZ3aV9JQmRaUGVOTXQyTmJHZGJaMlpmbWhtSTBNRzFSZXFwS2JyUGlibGV0NVhaVWFaR0N1bmVDN3ktZWJWQnBkUkliYWp6Y3dn?oc=5</link>
+      <guid isPermaLink="false">ca48245c8b6e420e18685140</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
 元記事日付: 2026-11-30 06:30
-家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査（INTERNET Watch） Yahoo!ニュース</description>
-      <pubDate>Wed, 02 Dec 2026 02:11:04 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-02T02:11:04.404737Z</sqm:firstSeenDate>
+家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 INTERNET Watch</description>
+      <pubDate>Thu, 03 Dec 2026 00:21:58 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-03T00:21:58.301471Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-11-29T21:30:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] ASUS製ルーターに2件の脆弱性、CVE-2026-16688とCVE-2026-124614。バージョン3.0.0.6_102シリーズに影響。アップデートを - ニッチなPCゲーマーの環境構築Z</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VZi1DQVdzVFNvdDZGblY3eUhGakw2NWlRV200R2tQcjA4SUYwZWdMWHI0ajZJeGdQNDdFeHlhX0JtMGNJczNkOGdwMl9iTVhqc2MzV0VDcjVBUnNWZ2xhb0NENFI?oc=5</link>
+      <guid isPermaLink="false">72cea36e1a537ed37354e695</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-03 01:00
+ASUS製ルーターに2件の脆弱性、CVE-2026-16688とCVE-2026-124614。バージョン3.0.0.6_102シリーズに影響。アップデートを ニッチなPCゲーマーの環境構築Z</description>
+      <pubDate>Thu, 03 Dec 2026 00:21:58 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-03T00:21:58.301471Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-02T16:00:14Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] サイバーセキュリティ総研、中小企業向け「かんたんZTNA」開始 - Dellows News</title>
+      <link>https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpd2NuQnlMWEt3Z0pEVUREQ1BJdzRXcVh6bXZUaGxjVFIwZ0Rmc1ZiTDVMZXFyY2tyeERkb0p1V1hYUXduVERv?oc=5</link>
+      <guid isPermaLink="false">7ad6e9844a2b52c99c7a5f4a</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-02 17:44
+サイバーセキュリティ総研、中小企業向け「かんたんZTNA」開始 Dellows News</description>
+      <pubDate>Thu, 03 Dec 2026 00:21:58 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-03T00:21:58.301471Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-02T08:44:02Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -102,20 +144,6 @@ Android 17で「高度な保護機能」を個別設定可能に セキュリテ
       <pubDate>Wed, 02 Dec 2026 02:11:04 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-02T02:11:04.404737Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-01T01:00:02Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] 中堅・中小企業向けセキュリティサービスをはじめ、4つのITサービスを「ビジネスITおまかせプラン」としてリリース - Infoseek</title>
-      <link>https://news.google.com/rss/articles/CBMickFVX3lxTE5FR1VRRHo5amlUZjFMRGNVYURRUWVlM245MkI0LVJ5WTl4NmxMRklnZk1VME9ieXhrODBsWWduajhhQ1hOVTQta0s3a1JrUkQ0MGl4c0xseWhiNC1RLW1qRkh4bWJkcWZtUmNSZW5vRUphZw?oc=5</link>
-      <guid isPermaLink="false">68edbe4714c4d7ac739f26eb</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-01 03:15
-中堅・中小企業向けセキュリティサービスをはじめ、4つのITサービスを「ビジネスITおまかせプラン」としてリリース Infoseek</description>
-      <pubDate>Wed, 02 Dec 2026 02:11:04 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-02T02:11:04.404737Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-11-30T18:15:23Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
