@@ -1,25 +1,122 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-04T01:28:13.607332Z",
+  "generated_at": "2026-12-04T21:38:27.422108Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
-  "count": 1,
-  "errors": [
-    "Google News Global: home networking: HTTP Error 429: Too Many Requests"
-  ],
+  "count": 10,
+  "errors": [],
   "items": [
     {
-      "id": "5eea3795f001d8a373c5cf2f",
-      "title": "The Best Wi-Fi Routers We've Tested for 2026 - PCMag",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81UU9GdmlJZzUtbjl5VFhKWjlIWXJGTFNaUjREOElnZlpSYzEwWVdaVmQ2eGh3Y2RKMEl0QXNfQmhZTkpqNGVhZzN0WWdwNy1RTkJfNmw1NlZKM3ZXVUdKRk9VVQ?oc=5",
-      "summary": "The Best Wi-Fi Routers We've Tested for 2026 PCMag",
-      "published_at": "2026-11-20T08:00:00Z",
-      "source": "Google News US: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
+      "id": "24780df936673f9e4a065091",
+      "title": "Best Wi-Fi router deals 2026 — nab big discounts on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh routers from TP-Link, Netgear, ASUS and more - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0xpS3BGSDQ0aERtUmxRak1ad25zaGtub081aEV1LURWdEJuSEhZTW1jQVNhWWQzYWZyaDhjOGRhX184Rjl1TUtwLW8zaXkxUVR1eHlnZUo1R0E5cUo0cFREbVktWDJTNVVkeGczaGE0aFdMZWpmN1lFakFFbGxQZnQtMHZ2VVB1QUo4c1RGcld0TTFqYlpMRQ?oc=5",
+      "summary": "Best Wi-Fi router deals 2026 — nab big discounts on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh routers from TP-Link, Netgear, ASUS and more Tom's Hardware",
+      "published_at": "2026-12-03T12:05:20Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 6
+      "score": 23
+    },
+    {
+      "id": "06750ca8538e8c3492d9f782",
+      "title": "ASUS’s ROG Wi-Fi 7 gaming router drops $355 below list, with two 10GbE ports and room to run your own apps - MIXED News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGY4amllOEpuWWtSeW1UUHh5QUtSM002SWhQYi05SWttTjB0LU82Vnl6MkNaRzJfRnRkS2pVQk9lMnhGMVdUNEREN2haakxLWmNnbjVVVFV1S0l6c2tjLXFXalQ0ck80ZHRublJtU05PSkFlYTVvN3B4VG5hVzlwbzFyOTE1RndtdEI5YWFtMUlWSm9QcmpjQQ?oc=5",
+      "summary": "ASUS’s ROG Wi-Fi 7 gaming router drops $355 below list, with two 10GbE ports and room to run your own apps MIXED News",
+      "published_at": "2026-12-02T11:13:48Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 18
+    },
+    {
+      "id": "56f20830721e2b815b880099",
+      "title": "The Best Black Friday Wi-Fi 7 Mesh Router Deals - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRl92UVdZSlJTbGRKNjEtZkFNMTZPN2dnUFZUWW0tWkJfdFlPTE8xMUFDc2ZKOG1NSXZJYXhUYVNIRWNiZlc3bEZ3WC1SSGlwRXVqUDZsSGxiZnl5R0FNcnNOSVQwVENtaEhieDgtR2xLelkzSUxXSUZ0RTBYcHpmdVBQUlQ0eFJ5S29UQTNLRQ?oc=5",
+      "summary": "The Best Black Friday Wi-Fi 7 Mesh Router Deals Yahoo Tech",
+      "published_at": "2026-12-01T23:13:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 18
+    },
+    {
+      "id": "1562736326921949569970b3",
+      "title": "Amazon's eero 7 Wi-Fi 7 mesh router drops to $139.99 - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNHphdWtGUnlBaGJBOU5JQ2M3aEExNmc1X1ptelU5cVVGcEl3bUNpZ1ZSb1FaRmJIcER4M3lqMm4zc2d1dlU2YWVVT09QSFhWaWxPYUNUMnVZU1c0OHVlU0UxQkxwNlE3STVIQQ?oc=5",
+      "summary": "Amazon's eero 7 Wi-Fi 7 mesh router drops to $139.99 Android Authority",
+      "published_at": "2026-11-27T12:53:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 16
+    },
+    {
+      "id": "82b58cbdd71672b72585c362",
+      "title": "NTT Docomo to launch Wi-Fi 7 home router \"home 5G HR03\" in Japan on Nov. 26 for ¥95,040 - finance.biggo.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vbEwzWVFfSVJ1VVdZaWNSUGgzNlRsNFdHNHYxbWZXWk5SdmpycWhSOWhkOUZaZ1lSVGdZQ1BVWmdPamZDV1g2dk9jREN0UC1WbHNIYW16YmM4UWRFeUM0X2JJNjhPMjBCV0h1d3o4WW9HVHc3TlE?oc=5",
+      "summary": "NTT Docomo to launch Wi-Fi 7 home router \"home 5G HR03\" in Japan on Nov. 26 for ¥95,040 finance.biggo.com",
+      "published_at": "2026-11-25T03:35:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 16
+    },
+    {
+      "id": "26e1cba7562afc5253918980",
+      "title": "MSI Roamii Wi-Fi 7 Mesh Routers Now Come With Surfshark VPN For Free - Press Start Australia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmk3N0FsMC1oSjQzMUQyVFBTcXF4M0VxWW5XZDNtLW44empYYThPXzEtZEhTOWtfa0pPMWRDY29teFZHSjlXMDA0VnIyZzNhRmg1ZlhrMzZnZmNwT1hac3JqT1Y0UXZnU0NOV2Q5Rnhtc1l3MEVqTThKWmdxcjVVMFdvTWRlSFZSbVIwTXBuYWQ3azUyT19qNnB0Y2c0NXZia2pTal92cENya0xGVjMyNUkwSXNsOVNORHJjMUwzcw?oc=5",
+      "summary": "MSI Roamii Wi-Fi 7 Mesh Routers Now Come With Surfshark VPN For Free Press Start Australia",
+      "published_at": "2026-12-04T05:26:04Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 14
+    },
+    {
+      "id": "c161c01582fe32275d5dfeb1",
+      "title": "The Netgear Orbi 870 Series (RBE873) Tri-Band Wi-Fi 7 Mesh System is a pricey, yet superb option for any home - The AU Review",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmlGMVNGemk4akpZQjhTSjY0SXhncEoyTXFyNUd3RWtVa0xkUkZ6MWJPZUhBa0J2eFIyUUJldDl6dG9OYWlzLWpyVEdpVC1oa1Z0WjVSZmhrUHJaMkdaNVJKUHRJVGZUcUJ2QVMybFI1dldmYnJ4V21TRnZUejVZS084eHlodkVVWFVBdHpoR0g0Zks0VlNmcUhvWUlveW5WanhtdmRBYzI3Xzg1MXNz?oc=5",
+      "summary": "The Netgear Orbi 870 Series (RBE873) Tri-Band Wi-Fi 7 Mesh System is a pricey, yet superb option for any home The AU Review",
+      "published_at": "2026-12-03T20:33:21Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 13
+    },
+    {
+      "id": "8ffdb4d1e0dddeed9d82f41f",
+      "title": "Rostelecom introduces Wi-Fi 7 router for home broadband - Telecompaper",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPby15NkVDbUxBRmxNazBuXzYzTHFMemNnSnZDeElsWUpFemlGbmpBLV9vU01IOFdneUdwTFlfR3ZINldWc2JiSEdnZ1FPRWRCczZXTDRZRzJTMFB5TFhPanZFYzJkQUU4T1JWRHJNbVVFdmptNlR3T084TGVhY3Z1bWFyRFV5SDNZT0ExSlFIWjFpZktmX1NBU2haSk15U0E?oc=5",
+      "summary": "Rostelecom introduces Wi-Fi 7 router for home broadband Telecompaper",
+      "published_at": "2026-12-02T08:34:24Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 13
+    },
+    {
+      "id": "b518661a50a3df57e498460e",
+      "title": "Save $45 on TP-Link's Archer BE230 Wi-Fi 7 router - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpSnJ2ejhLYjZyWEZXa3hPXzFYUnhva3BZb1RHb0x6Zms4aC0zanY0Sk5wcEpWYm42S1JEMVRYQWZBOXFHSjBsY3k5aGx3Q2Z0SE9jYWpuWmptOFFqdlpBNWJ5TktYMm0taTRrT3o1bnFSY3BsN2c?oc=5",
+      "summary": "Save $45 on TP-Link's Archer BE230 Wi-Fi 7 router Android Authority",
+      "published_at": "2026-12-01T16:00:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 12
+    },
+    {
+      "id": "87c2da105f1d14c13fc3e24d",
+      "title": "Cyber Monday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System - PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbzhMLWxOQWVfSlc5aWJ1WmpNNkotUmYwR1ZXTmxPbXJzWW1PVXc5LTU1eGZFZVdLY0dTV2ItVXFiTXhNS2xNT1VteXc2Ulc2MTlfZ05RSmphX01OWVFNeVpVV2pTaFpBN1N0RVNUUUgyaWRpVVhNMXRBeFBaaFpZMDVNNnBMMV9D?oc=5",
+      "summary": "Cyber Monday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System PCMag",
+      "published_at": "2026-11-30T08:00:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 12
     }
   ]
 }
