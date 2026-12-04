@@ -1,24 +1,13 @@
 {
   "title": "国内ルーター市場ニュース",
   "description": "日本国内向けに、Wi-Fiルーター、ホームルーター、メッシュWi-Fi、ゲーミングルーター、ルーター製品・レビュー・価格関連ニュースを集約します。",
-  "generated_at": "2026-12-03T00:21:56.360672Z",
+  "generated_at": "2026-12-04T01:28:12.665739Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-domestic.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-domestic.json",
   "count": 8,
   "errors": [],
   "items": [
-    {
-      "id": "48612c6f62a7271db3b9eae6",
-      "title": "ASUS製Wi-Fi 7ルーターが1万円台前半から！ Amazonブラックフライデー ゲーミングルーター「GS-BE7200X」は2万5800円 - 千葉テレビ放送",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUzU1VktvR0JKOHg2ekN5SzdxZkZzdUU5VnlhNEtkR1ZSTHllVjdueGlaWmFMdGlfSzd3cjIzbXUyNEg3SWNUcjRXa2ZLQ1lCY0dqQkxBRkpnc2NLcWtF?oc=5",
-      "summary": "ASUS製Wi-Fi 7ルーターが1万円台前半から！ Amazonブラックフライデー ゲーミングルーター「GS-BE7200X」は2万5800円 千葉テレビ放送",
-      "published_at": "2026-12-01T01:41:37Z",
-      "source": "Google News JP: router vendors",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 17
-    },
     {
       "id": "b275cfcf50df6dc4252f2ded",
       "title": "ASUS製Wi-Fi 7ルーターが1万円台前半から！ Amazonブラックフライデー ゲーミングルーター「GS-BE7200X」は2万5800円 - INTERNET Watch",
@@ -50,14 +39,36 @@
       "source": "Google News JP: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
-      "score": 16
+      "score": 15
     },
     {
       "id": "ae2a02da208d6e932c5d32e3",
       "title": "ドコモ、待望の5G SA対応ホームルーター「home 5G HR03」を11月26日(木)発売。製造メーカーがシャープからAMソリューションに変更。受信アンテナ8本・Wi-Fi 7・10Gbps LANに強化し、ドコモ光のルーターとしても使える。 - ソニーが基本的に好き。",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LNkJleng5ZXZPWGJuSTJjOXdYcW5JdGhOODdfTnlmN0pYWG1rcldBZzNsV0tGVDByUHM2VkVWbEJUMGgzRTZHNm15SQ?oc=5",
       "summary": "ドコモ、待望の5G SA対応ホームルーター「home 5G HR03」を11月26日(木)発売。製造メーカーがシャープからAMソリューションに変更。受信アンテナ8本・Wi-Fi 7・10Gbps LANに強化し、ドコモ光のルーターとしても使える。 ソニーが基本的に好き。",
-      "published_at": "2026-11-25T03:46:05Z",
+      "published_at": "2026-11-25T08:00:00Z",
+      "source": "Google News JP: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 15
+    },
+    {
+      "id": "765fc6fdb50eb0458d8a10af",
+      "title": "ドコモ、Wi-Fi 7対応ホームルーター「home 5G HR03」を9万5040円で11月26日発売 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zUF9VNTdtOXllcDIyMW1PV2N5MHNQdHRPOVR6N2V0V0prUFpUT2FDeVptbEw4eC1FSWF5T1E2dGYyOVlNcGpONXh5NEJqeW9jenB6c3FRV1J0QTNIcVN5X3dSYXBXbzJJZlB1WWpOemZNZzRQ?oc=5",
+      "summary": "ドコモ、Wi-Fi 7対応ホームルーター「home 5G HR03」を9万5040円で11月26日発売 BigGo ファイナンス",
+      "published_at": "2026-11-25T03:35:00Z",
+      "source": "Google News JP: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 15
+    },
+    {
+      "id": "3be40ed57328de1df95e4788",
+      "title": "UQ WiMAXから「Speed Wi-Fi HOME 5G L14」「Speed Wi-Fi 5G X13」が12月に発売、ホームルーターはWi-Fi 7対応 - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41WjYxQlFGSW95SjVpMFhsM2UwWTVudDN5T0NVcG8xVDRabjRFQmlDczJiMkxsOS1KdnVhdVVCUm04WW9NZ2taQ1FFY25ORmJreUFTTjFzaURjTHg5SWU3NGppZHc2ZDQ?oc=5",
+      "summary": "UQ WiMAXから「Speed Wi-Fi HOME 5G L14」「Speed Wi-Fi 5G X13」が12月に発売、ホームルーターはWi-Fi 7対応 ケータイ Watch",
+      "published_at": "2026-11-24T08:00:00Z",
       "source": "Google News JP: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
@@ -68,7 +79,7 @@
       "title": "Wi-Fiルーター、自身で購入が56.1% シェアはバッファロー、満足度はNEC（Impress Watch） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92NWVEd2tUTDB1STBYT1M1NkpfUzhSdXhhYllQdnh6ZEFyZ0d5S21NZnFyUEhDNXFpN3dUcVctQkdIUjJfNHNVVWlZMERaZ2k2NXoxNnM0Yk9SLUFmQXVEWnpPNk1uem11U3ZOYU5BenVDQzBEWW9KOXNVNUpVcHc?oc=5",
       "summary": "Wi-Fiルーター、自身で購入が56.1% シェアはバッファロー、満足度はNEC（Impress Watch） Yahoo!ニュース",
-      "published_at": "2026-11-24T05:12:15Z",
+      "published_at": "2026-11-24T08:00:00Z",
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
@@ -84,17 +95,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
       "score": 15
-    },
-    {
-      "id": "bd3c540f9c04eb4fc91179be",
-      "title": "最高にめんどくさい「Wi-Fiルーターの設定」。TP-LinkならAIにおまかせできる (ギズモード・ジャパン) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGxSZjhvRmZqWEJIWlBSeDJTSHp3YUctcWU3cDNoV1h2T1dBbmRRa0xPdmwxZ1dGWFJhQnhVRWNldF9TV0xUM2x0MGVXTmRrUkVSNHROQ1N5eDkzQnh6d0xjYnJrWDhUcG9DSEc2RC02Z2Z3eVZLbW9LMmNKaENGZ293di1XRkY3eGFnWnln?oc=5",
-      "summary": "最高にめんどくさい「Wi-Fiルーターの設定」。TP-LinkならAIにおまかせできる (ギズモード・ジャパン) Yahoo!ニュース",
-      "published_at": "2026-12-02T13:00:02Z",
-      "source": "Google News JP: router vendors",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 13
     }
   ]
 }

@@ -5,8 +5,50 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:21:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:28:15 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
+    <item>
+      <title>[性能・障害] TTA services restored after Frontier phone, internet outage - WSAZ</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUc5RDZqbWRfY19HVVBCV0lKNWpoc0Q0eWJuV0ZqM2NDWTQ0N2ZQN2lWNElWc1dUWVNkWEg2MFZjWllwSFMtMUJhc1BoN1QzQ3VSQlMtTjlWWlJURUcySWxTaG9mMDFaSDhYdTJ3UjJDRl9vU0VQeXNkNVlNME15TnluUEdOU3JxdGlWWEtLQ1ZCTDlNZnc?oc=5</link>
+      <guid isPermaLink="false">61796e1d1de0eac44ad57aab</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-04 04:54
+TTA services restored after Frontier phone, internet outage WSAZ</description>
+      <pubDate>Fri, 04 Dec 2026 01:28:15 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-04T01:28:15.187872Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-03T19:54:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] Internet Outage Delays Criminal Cases at Suffolk Courthouse - Limapagi</title>
+      <link>https://news.google.com/rss/articles/CBMibkFVX3lxTE1vREpmUm9YWkY0MVBXT0w1YU9iQVhYMVlieHBhMDNDbDl3N2JlN2trRzRSeFh6eVRZdjRmOG5fbC1mUk9NLUxkemU1XzJfZzMxNkFZUGV0Y1RVV28wNk02WGNqeVNOb0RRSndSOWtB?oc=5</link>
+      <guid isPermaLink="false">4f8716025eb439d79d76a9e6</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-03 18:03
+Internet Outage Delays Criminal Cases at Suffolk Courthouse Limapagi</description>
+      <pubDate>Fri, 04 Dec 2026 01:28:15 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-04T01:28:15.187872Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-03T09:03:51Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] Suffolk Courthouse Internet Outage Delays Criminal Cases - Peradaban.id</title>
+      <link>https://news.google.com/rss/articles/CBMiakFVX3lxTE4yT0hacDVMUktTX0YyQVJ4YTFEQm92M3gtZXVwUWxDSWUyM25vbk1RWmhnLWw4ZnlxYkRlQmdWZGdYX1pIaUxpZlpCbDY1ajlrS21peXRGS3dJQlF4TncwWVJMSHJRWWFJWmc?oc=5</link>
+      <guid isPermaLink="false">e20d9703b83805581f6f6f32</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-03 17:54
+Suffolk Courthouse Internet Outage Delays Criminal Cases Peradaban.id</description>
+      <pubDate>Fri, 04 Dec 2026 01:28:15 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-04T01:28:15.187872Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-03T08:54:45Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
     <item>
       <title>[性能・障害] South Island NCEA exams hit by internet outage - Stuff</title>
       <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXNQR1NieG5EU1hQX0RrRi1SbUE5WlFXOW5QWEFuMkR6Q25MamU3Tm8tX01xc3M5cWI0NUxMZTFnWTc3blpvbXV3bXpDOTFxU1RmbFFfamRTWk5nOU82NEFHWXhXdXZ4a3lJOWt3U0tFVExjdWVWMEhlcHgyaTUwSjFfWTQ4M0JZV1hCU093?oc=5</link>
@@ -18,48 +60,6 @@ South Island NCEA exams hit by internet outage Stuff</description>
       <pubDate>Thu, 03 Dec 2026 00:21:59 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-03T00:21:59.253261Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-02T02:14:15Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Linux 7.4 improves I/O performance and network latency on AMD Ryzen systems - igor´sLAB</title>
-      <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXZVSGVPWlhtSm96Zl9JNjR5SDVGWnBfLVBBZ3FTZncwNnpOYzFGWXVndm9yUnZYeUprcGtqWktxUHh0d1Naa2RrQW40bmp3SG5VOXNRRXFiQjNrNHFSUGlHOElzNjBMSno1TUdsUGROZF9zeTBJcFJoMVYydkpycy00NXRkYXFzTThwZ1ZfVVltdXF0ZnhWOEdrbw?oc=5</link>
-      <guid isPermaLink="false">ed5796769083f8c92e0727c6</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-01 14:00
-Linux 7.4 improves I/O performance and network latency on AMD Ryzen systems igor´sLAB</description>
-      <pubDate>Wed, 02 Dec 2026 02:11:05 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-02T02:11:05.457757Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-01T05:00:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Internet Outage Forces Office Meeting - Journal Review</title>
-      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3E3ajFhRDlOUkl6aHJyZjlJNDVKZjlGd0lDX0c2SUIxdXVMclluWGNQQVVsT2RVcTB1Z05ldmx2U1ZmcjlFRzhwM1JaY0R1Nk5fVmY1aWNHRXV3UTdzSnQyYTFlRVdmQmY3NDdRWHJQVEsyd2oyaFF4SDk5MGdIQW5IRkdPdkNlbnc?oc=5</link>
-      <guid isPermaLink="false">5ae5fdbef1d1783dc23bbb46</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-11-27 19:00
-Internet Outage Forces Office Meeting Journal Review</description>
-      <pubDate>Wed, 02 Dec 2026 02:11:05 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-02T02:11:05.457757Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-11-27T10:00:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] 'No updates, no information': 2-day internet outage on Eastern Shore frustrates Bell customers - CBC</title>
-      <link>https://news.google.com/rss/articles/CBMifkFVX3lxTFBxRDRXNVY5Qm1KRTU3aTFhR2FqZEdxVWc3cC1XaWQ4eXMxanBpYXBXbnp4Z0UzX3ZBWGVXRjZ6WmFmTTVTNHlpU0I0X0ZadUZaeEUwS3ZZSzlXNEdzNUxpMUREVHRGQXpiZTRqS1pidktTTHY2Qk1tX3VZRzJpZw?oc=5</link>
-      <guid isPermaLink="false">a6f1349c14db405b8bef7903</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-11-27 07:15
-'No updates, no information': 2-day internet outage on Eastern Shore frustrates Bell customers CBC</description>
-      <pubDate>Fri, 27 Nov 2026 02:49:32 GMT</pubDate>
-      <sqm:firstSeenDate>2026-11-27T02:49:32.778520Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-11-26T22:15:31Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>

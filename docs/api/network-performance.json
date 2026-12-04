@@ -1,13 +1,46 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-03T00:21:59.253853Z",
+  "generated_at": "2026-12-04T01:28:15.188456Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
   "count": 5,
   "errors": [],
   "items": [
+    {
+      "id": "61796e1d1de0eac44ad57aab",
+      "title": "TTA services restored after Frontier phone, internet outage - WSAZ",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUc5RDZqbWRfY19HVVBCV0lKNWpoc0Q0eWJuV0ZqM2NDWTQ0N2ZQN2lWNElWc1dUWVNkWEg2MFZjWllwSFMtMUJhc1BoN1QzQ3VSQlMtTjlWWlJURUcySWxTaG9mMDFaSDhYdTJ3UjJDRl9vU0VQeXNkNVlNME15TnluUEdOU3JxdGlWWEtLQ1ZCTDlNZnc?oc=5",
+      "summary": "TTA services restored after Frontier phone, internet outage WSAZ",
+      "published_at": "2026-12-03T19:54:00Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "性能・障害",
+      "score": 9
+    },
+    {
+      "id": "4f8716025eb439d79d76a9e6",
+      "title": "Internet Outage Delays Criminal Cases at Suffolk Courthouse - Limapagi",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vREpmUm9YWkY0MVBXT0w1YU9iQVhYMVlieHBhMDNDbDl3N2JlN2trRzRSeFh6eVRZdjRmOG5fbC1mUk9NLUxkemU1XzJfZzMxNkFZUGV0Y1RVV28wNk02WGNqeVNOb0RRSndSOWtB?oc=5",
+      "summary": "Internet Outage Delays Criminal Cases at Suffolk Courthouse Limapagi",
+      "published_at": "2026-12-03T09:03:51Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "性能・障害",
+      "score": 9
+    },
+    {
+      "id": "e20d9703b83805581f6f6f32",
+      "title": "Suffolk Courthouse Internet Outage Delays Criminal Cases - Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yT0hacDVMUktTX0YyQVJ4YTFEQm92M3gtZXVwUWxDSWUyM25vbk1RWmhnLWw4ZnlxYkRlQmdWZGdYX1pIaUxpZlpCbDY1ajlrS21peXRGS3dJQlF4TncwWVJMSHJRWWFJWmc?oc=5",
+      "summary": "Suffolk Courthouse Internet Outage Delays Criminal Cases Peradaban.id",
+      "published_at": "2026-12-03T08:54:45Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "性能・障害",
+      "score": 9
+    },
     {
       "id": "3d41375099f016f0f2470498",
       "title": "South Island NCEA exams hit by internet outage - Stuff",
@@ -17,40 +50,7 @@
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
-      "score": 9
-    },
-    {
-      "id": "ed5796769083f8c92e0727c6",
-      "title": "Linux 7.4 improves I/O performance and network latency on AMD Ryzen systems - igor´sLAB",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXZVSGVPWlhtSm96Zl9JNjR5SDVGWnBfLVBBZ3FTZncwNnpOYzFGWXVndm9yUnZYeUprcGtqWktxUHh0d1Naa2RrQW40bmp3SG5VOXNRRXFiQjNrNHFSUGlHOElzNjBMSno1TUdsUGROZF9zeTBJcFJoMVYydkpycy00NXRkYXFzTThwZ1ZfVVltdXF0ZnhWOEdrbw?oc=5",
-      "summary": "Linux 7.4 improves I/O performance and network latency on AMD Ryzen systems igor´sLAB",
-      "published_at": "2026-12-01T05:00:00Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
       "score": 8
-    },
-    {
-      "id": "5ae5fdbef1d1783dc23bbb46",
-      "title": "Internet Outage Forces Office Meeting - Journal Review",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3E3ajFhRDlOUkl6aHJyZjlJNDVKZjlGd0lDX0c2SUIxdXVMclluWGNQQVVsT2RVcTB1Z05ldmx2U1ZmcjlFRzhwM1JaY0R1Nk5fVmY1aWNHRXV3UTdzSnQyYTFlRVdmQmY3NDdRWHJQVEsyd2oyaFF4SDk5MGdIQW5IRkdPdkNlbnc?oc=5",
-      "summary": "Internet Outage Forces Office Meeting Journal Review",
-      "published_at": "2026-11-27T10:00:00Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 7
-    },
-    {
-      "id": "a6f1349c14db405b8bef7903",
-      "title": "'No updates, no information': 2-day internet outage on Eastern Shore frustrates Bell customers - CBC",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxRDRXNVY5Qm1KRTU3aTFhR2FqZEdxVWc3cC1XaWQ4eXMxanBpYXBXbnp4Z0UzX3ZBWGVXRjZ6WmFmTTVTNHlpU0I0X0ZadUZaeEUwS3ZZSzlXNEdzNUxpMUREVHRGQXpiZTRqS1pidktTTHY2Qk1tX3VZRzJpZw?oc=5",
-      "summary": "'No updates, no information': 2-day internet outage on Eastern Shore frustrates Bell customers CBC",
-      "published_at": "2026-11-26T22:15:31Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 7
     },
     {
       "id": "450924399d9092afa24130b2",

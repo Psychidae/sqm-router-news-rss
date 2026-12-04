@@ -1,122 +1,25 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-03T00:21:57.495550Z",
+  "generated_at": "2026-12-04T01:28:13.607332Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
-  "count": 10,
-  "errors": [],
+  "count": 1,
+  "errors": [
+    "Google News Global: home networking: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
     {
-      "id": "24780df936673f9e4a065091",
-      "title": "Best Cyber Monday Wi-Fi router deals 2026 — nab hot deals on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh router deals from TP-Link, Netgear, ASUS, and more - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0xpS3BGSDQ0aERtUmxRak1ad25zaGtub081aEV1LURWdEJuSEhZTW1jQVNhWWQzYWZyaDhjOGRhX184Rjl1TUtwLW8zaXkxUVR1eHlnZUo1R0E5cUo0cFREbVktWDJTNVVkeGczaGE0aFdMZWpmN1lFakFFbGxQZnQtMHZ2VVB1QUo4c1RGcld0TTFqYlpMRQ?oc=5",
-      "summary": "Best Cyber Monday Wi-Fi router deals 2026 — nab hot deals on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh router deals from TP-Link, Netgear, ASUS, and more Tom's Hardware",
-      "published_at": "2026-11-30T15:22:23Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 23
-    },
-    {
-      "id": "06750ca8538e8c3492d9f782",
-      "title": "ASUS’s ROG Wi-Fi 7 gaming router drops $355 below list, with two 10GbE ports and room to run your own apps - MIXED News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGY4amllOEpuWWtSeW1UUHh5QUtSM002SWhQYi05SWttTjB0LU82Vnl6MkNaRzJfRnRkS2pVQk9lMnhGMVdUNEREN2haakxLWmNnbjVVVFV1S0l6c2tjLXFXalQ0ck80ZHRublJtU05PSkFlYTVvN3B4VG5hVzlwbzFyOTE1RndtdEI5YWFtMUlWSm9QcmpjQQ?oc=5",
-      "summary": "ASUS’s ROG Wi-Fi 7 gaming router drops $355 below list, with two 10GbE ports and room to run your own apps MIXED News",
-      "published_at": "2026-12-02T11:13:48Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 19
-    },
-    {
-      "id": "56f20830721e2b815b880099",
-      "title": "The Best Black Friday Wi-Fi 7 Mesh Router Deals - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRl92UVdZSlJTbGRKNjEtZkFNMTZPN2dnUFZUWW0tWkJfdFlPTE8xMUFDc2ZKOG1NSXZJYXhUYVNIRWNiZlc3bEZ3WC1SSGlwRXVqUDZsSGxiZnl5R0FNcnNOSVQwVENtaEhieDgtR2xLelkzSUxXSUZ0RTBYcHpmdVBQUlQ0eFJ5S29UQTNLRQ?oc=5",
-      "summary": "The Best Black Friday Wi-Fi 7 Mesh Router Deals Yahoo Tech",
-      "published_at": "2026-12-01T23:13:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 18
-    },
-    {
-      "id": "1562736326921949569970b3",
-      "title": "Amazon's eero 7 Wi-Fi 7 mesh router drops to $139.99 - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNHphdWtGUnlBaGJBOU5JQ2M3aEExNmc1X1ptelU5cVVGcEl3bUNpZ1ZSb1FaRmJIcER4M3lqMm4zc2d1dlU2YWVVT09QSFhWaWxPYUNUMnVZU1c0OHVlU0UxQkxwNlE3STVIQQ?oc=5",
-      "summary": "Amazon's eero 7 Wi-Fi 7 mesh router drops to $139.99 Android Authority",
-      "published_at": "2026-11-27T12:53:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 17
-    },
-    {
-      "id": "a4ca07887ed03572800c0a13",
-      "title": "NTT Docomo To Launch Wi-Fi 7 Home Router With Eight Antennas - Retail News Asia",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONEpmaThfYWVlWnRMNnl6WGNwS2tJUjdBRVpBLW5ncW9jbWpZQmJrQllwUjdNbUllVkRqZENiZlJqaGt5bUZHVDRyV0J6dGh4STNPMm9UT21CVGJ1V1BremZqZlJLLXlwLXdoLVM4NUNPenhGV2psZ1BYMnhkalRGQkpLd0o4eFVHZ084ZA?oc=5",
-      "summary": "NTT Docomo To Launch Wi-Fi 7 Home Router With Eight Antennas Retail News Asia",
-      "published_at": "2026-11-26T06:25:47Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 17
-    },
-    {
-      "id": "82b58cbdd71672b72585c362",
-      "title": "NTT Docomo to launch Wi-Fi 7 home router \"home 5G HR03\" in Japan on Nov. 26 for ¥95,040 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vbEwzWVFfSVJ1VVdZaWNSUGgzNlRsNFdHNHYxbWZXWk5SdmpycWhSOWhkOUZaZ1lSVGdZQ1BVWmdPamZDV1g2dk9jREN0UC1WbHNIYW16YmM4UWRFeUM0X2JJNjhPMjBCV0h1d3o4WW9HVHc3TlE?oc=5",
-      "summary": "NTT Docomo to launch Wi-Fi 7 home router \"home 5G HR03\" in Japan on Nov. 26 for ¥95,040 BigGo Finance",
-      "published_at": "2026-11-25T03:35:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 16
-    },
-    {
-      "id": "86484c5048f2b961180f6da1",
-      "title": "Asus ZenWiFi BN12 review: The world’s first Wi-Fi 8 mesh router is here - PCWorld",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xNTNULTJ6aWFfcGhoYnVKaTAyTkNKNEFKUVRhRXZTWjh5X0VqRjlldjNjUnhkLXNyY2p2V2pyLXZXVnZzeml3NTFzMFVubnExU1Zyd2tIXzhBZFI4MU0tREstVEpYWktTczBqbDkzV2pQeDEtY3VDcg?oc=5",
-      "summary": "Asus ZenWiFi BN12 review: The world’s first Wi-Fi 8 mesh router is here PCWorld",
+      "id": "5eea3795f001d8a373c5cf2f",
+      "title": "The Best Wi-Fi Routers We've Tested for 2026 - PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81UU9GdmlJZzUtbjl5VFhKWjlIWXJGTFNaUjREOElnZlpSYzEwWVdaVmQ2eGh3Y2RKMEl0QXNfQmhZTkpqNGVhZzN0WWdwNy1RTkJfNmw1NlZKM3ZXVUdKRk9VVQ?oc=5",
+      "summary": "The Best Wi-Fi Routers We've Tested for 2026 PCMag",
       "published_at": "2026-11-20T08:00:00Z",
       "source": "Google News US: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 15
-    },
-    {
-      "id": "8ffdb4d1e0dddeed9d82f41f",
-      "title": "Rostelecom introduces Wi-Fi 7 router for home broadband - Telecompaper",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPby15NkVDbUxBRmxNazBuXzYzTHFMemNnSnZDeElsWUpFemlGbmpBLV9vU01IOFdneUdwTFlfR3ZINldWc2JiSEdnZ1FPRWRCczZXTDRZRzJTMFB5TFhPanZFYzJkQUU4T1JWRHJNbVVFdmptNlR3T084TGVhY3Z1bWFyRFV5SDNZT0ExSlFIWjFpZktmX1NBU2haSk15U0E?oc=5",
-      "summary": "Rostelecom introduces Wi-Fi 7 router for home broadband Telecompaper",
-      "published_at": "2026-12-02T08:34:24Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 14
-    },
-    {
-      "id": "bccb0f40d9dfc0044d10a999",
-      "title": "NETGEAR’s Nighthawk RS100 Dual-Band Wi-Fi 7 Router Brings 3.6Gbps Bandwidth And 2,000 Square-Feet Range For Only $127, Thanks To Amazon’s Cyber Monday Sale - Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeG5qeGxsUHpYVmZ1N2FlSGZrcUlEc1RfT3gwN05NSEhaQjMtZTcweGpSbXBMdFRpT0pEM3Q2YVpjXy1UWm83VjR5X1VJVklYaXY1UVhveDJxUFVsWVhZQ0tjZ0lZejZqbjlFdVdGVzRKN2pLNWIwQ0FtSnFfUGxONElac9IBiAFBVV95cUxOazA2VUdkNG92VURWOTU5enBHd1ZPR2ZLb3pqT2NMY2RfUWIyYTZ3bEdMV1g2WFg2ajZUUDZLX0lVdm95N0dRbC1Wb3hXdmlDMzQ2MFlhRF9Da2dwRHZZSjVGVnVFWFpJNC1xUDV3RkUyVjAzYVdVVkJaMHh3YnhDUjBTNFpQaVRz?oc=5",
-      "summary": "NETGEAR’s Nighthawk RS100 Dual-Band Wi-Fi 7 Router Brings 3.6Gbps Bandwidth And 2,000 Square-Feet Range For Only $127, Thanks To Amazon’s Cyber Monday Sale Wccftech",
-      "published_at": "2026-11-29T21:06:53Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 12
-    },
-    {
-      "id": "80027bffcf6111a68f05fdf7",
-      "title": "Early Cyber Monday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System - PCMag",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1dSVS16cjdFOWNKeDJySGo3NFdWYjRUeV8xWUFFaXlXSHppbGpZbXNFZ0F6SDd2M1FtWVNOem9Geks4a1pjYzhxU0huaGlJYlIxZnprSG9fU0xZa0tBQ3d5YlFscHV0RWxTWkZLUXRyMk9Ebk1lWjRabF92aFRIUEpYYlpvcHl5VjJhX3NVWnU?oc=5",
-      "summary": "Early Cyber Monday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System PCMag",
-      "published_at": "2026-11-29T14:57:51Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 12
+      "score": 6
     }
   ]
 }
