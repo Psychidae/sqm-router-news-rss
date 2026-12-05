@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:04:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:50:20 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] Reported vandalism causes phone, internet outage - WSAZ</title>
@@ -32,20 +32,6 @@ Mexico, Argentina or Brazil: Where cloud latency is lowest – and why it matter
       <pubDate>Fri, 04 Dec 2026 21:38:29 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-04T21:38:29.706444Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-04T22:44:01Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Optimum internet outage reported in Kermit area after fiber lines vandalized, company says - WCHS</title>
-      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2pWVlJVQ3J1akE4b3lFZEZHMi1fM0hhUWFpMTVoTElHZzV4M0RjUmtxQVBWdFl1QnJjeGYyNWNwTk1ySWh3VGZzZDVoZG1wWVNXQ1dhekNOcDh2NmxnY0hOVVdJZEIzM0xXNnFEUXNEbW51OGJRcF9oZEhWNDNrdEVPa29MZWxhTmgzS0tvaHRIT1RRUWYzMXZGZ1BlbTJIUDRPUUp6dEtSQW80bk9WRVFILWZ3VEp1a3Nj?oc=5</link>
-      <guid isPermaLink="false">4a21cd6da6e010767c1ef17e</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-05 01:15
-Optimum internet outage reported in Kermit area after fiber lines vandalized, company says WCHS</description>
-      <pubDate>Fri, 04 Dec 2026 21:38:29 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-04T21:38:29.706444Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-04T16:15:34Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
@@ -78,13 +64,13 @@ TTA services restored after Frontier phone, internet outage WSAZ</description>
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] TTA services disrupted during ongoing Frontier phone and internet outage - WSAZ</title>
+      <title>[性能・障害] WSAZ Investigates | TTA services disrupted during ongoing Frontier phone and internet outage - WSAZ</title>
       <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUdmQnZ6QlFYcmxrbXdQX1ZmUS1OZlZTWWZJTEEtT0ZHLWJPS0FGZnU1ZHkxV0toVDlMQVRaaEF3VTdSRmlIa3ZpVGtTbjFZeUtGUEdqZkZtdHdaVjVMS3RLaUpKYTVvNDd2Q09XX0JxUzgzZlg3OWk0LUxBWjVQMmxGY2ZqeGZCV0ZtcmV6REk1VHZndzFFNElSTV9fQ1Q1cmdZ0gG3AUFVX3lxTFBGRmJtTS1QelliSEEtTkR5MENsRWxSOERRb1d1SHNFV2NEVF9Pby12QTRuWGtoaTV6eWZ0Z1ZraEhTVFEteUhPdlNXbjZIVjlwUzRDd3BWMmtXTkdfX3FMTE5OVnA0emZJYVpxandKbnc1MFgzcjY5dWVJcnF2Z3hGblhmNkxmSjN0Nk91eGNWMUlpMUhYX3Fvc0ZHeUNpVzhFQkVobFhENlRJbTF6ZlR1dlNvZU9VTQ?oc=5</link>
       <guid isPermaLink="false">4a3bc4758c568623dae15ceb</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
 元記事日付: 2026-12-03 09:30
-TTA services disrupted during ongoing Frontier phone and internet outage WSAZ</description>
+WSAZ Investigates | TTA services disrupted during ongoing Frontier phone and internet outage WSAZ</description>
       <pubDate>Fri, 04 Dec 2026 13:36:27 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-04T13:36:27.490864Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-03T00:30:00Z</sqm:sourcePublishedDate>

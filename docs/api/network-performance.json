@@ -1,11 +1,11 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-05T03:04:17.574589Z",
+  "generated_at": "2026-12-05T11:50:20.704785Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
-  "count": 10,
+  "count": 9,
   "errors": [],
   "items": [
     {
@@ -25,17 +25,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWms2Ul9DVWtmLURCVXdtMzdyakV4ZUhZY1BWV2lSZzNrVEU1YVkxVHRUN1Ayd1d3TVhTXzFrUmZwMEhxTkFKRkZHdUNQZndkc3VYR1B2Mkh2NEhjNEU4NmlMV2tFVVNNbHJCQmlaNndEaGpnZ1NOeTZUN3NER3AtTUZLQkJWQlBPaWppVmFsUkd0NGNlRGJVaHhTRUlHNmhCREVETkMyc3ZULUl1dlg2TFFpcUxFc0RwOGlvb3JjSQ?oc=5",
       "summary": "Mexico, Argentina or Brazil: Where cloud latency is lowest – and why it matters for AI BNamericas",
       "published_at": "2026-12-04T22:44:01Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 9
-    },
-    {
-      "id": "4a21cd6da6e010767c1ef17e",
-      "title": "Optimum internet outage reported in Kermit area after fiber lines vandalized, company says - WCHS",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2pWVlJVQ3J1akE4b3lFZEZHMi1fM0hhUWFpMTVoTElHZzV4M0RjUmtxQVBWdFl1QnJjeGYyNWNwTk1ySWh3VGZzZDVoZG1wWVNXQ1dhekNOcDh2NmxnY0hOVVdJZEIzM0xXNnFEUXNEbW51OGJRcF9oZEhWNDNrdEVPa29MZWxhTmgzS0tvaHRIT1RRUWYzMXZGZ1BlbTJIUDRPUUp6dEtSQW80bk9WRVFILWZ3VEp1a3Nj?oc=5",
-      "summary": "Optimum internet outage reported in Kermit area after fiber lines vandalized, company says WCHS",
-      "published_at": "2026-12-04T16:15:34Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
@@ -65,9 +54,9 @@
     },
     {
       "id": "4a3bc4758c568623dae15ceb",
-      "title": "TTA services disrupted during ongoing Frontier phone and internet outage - WSAZ",
+      "title": "WSAZ Investigates | TTA services disrupted during ongoing Frontier phone and internet outage - WSAZ",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUdmQnZ6QlFYcmxrbXdQX1ZmUS1OZlZTWWZJTEEtT0ZHLWJPS0FGZnU1ZHkxV0toVDlMQVRaaEF3VTdSRmlIa3ZpVGtTbjFZeUtGUEdqZkZtdHdaVjVMS3RLaUpKYTVvNDd2Q09XX0JxUzgzZlg3OWk0LUxBWjVQMmxGY2ZqeGZCV0ZtcmV6REk1VHZndzFFNElSTV9fQ1Q1cmdZ0gG3AUFVX3lxTFBGRmJtTS1QelliSEEtTkR5MENsRWxSOERRb1d1SHNFV2NEVF9Pby12QTRuWGtoaTV6eWZ0Z1ZraEhTVFEteUhPdlNXbjZIVjlwUzRDd3BWMmtXTkdfX3FMTE5OVnA0emZJYVpxandKbnc1MFgzcjY5dWVJcnF2Z3hGblhmNkxmSjN0Nk91eGNWMUlpMUhYX3Fvc0ZHeUNpVzhFQkVobFhENlRJbTF6ZlR1dlNvZU9VTQ?oc=5",
-      "summary": "TTA services disrupted during ongoing Frontier phone and internet outage WSAZ",
+      "summary": "WSAZ Investigates | TTA services disrupted during ongoing Frontier phone and internet outage WSAZ",
       "published_at": "2026-12-03T00:30:00Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
