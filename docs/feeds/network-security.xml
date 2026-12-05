@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:38:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:04:16 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] VPNの脆弱性対策は十分ですか？ ～リモートアクセスの課題とZTNAという選択肢～ - 週刊BCN＋</title>
@@ -50,15 +50,15 @@ Wi-Fi 7やセキュリティなど4つのITサービスをまとめた中堅・�
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] 家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 - INTERNET Watch</title>
-      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTFBpTFFLM3I1MnY0RENOcTdYUkEzM1NwX2cwUHZ3aV9JQmRaUGVOTXQyTmJHZGJaMlpmbWhtSTBNRzFSZXFwS2JyUGlibGV0NVhaVWFaR0N1bmVDN3ktZWJWQnBkUkliYWp6Y3dn?oc=5</link>
-      <guid isPermaLink="false">ca48245c8b6e420e18685140</guid>
+      <title>[セキュリティ] 家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査（INTERNET Watch） - Yahoo!ニュース</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE14NlpwdWtHa2NheGw0SzdIckNnTnZPLWZic3VEQ2hJcUdXeW1CVW8tMEZRNFFQdXpiYmRYM3VVY0pxWUNMWDZUYkZpcVVBNHNwUTFLa3RUQUxHU0FZREphVG5kYTA4Ukw3aG50eUNRN1lMbkpIaW9wejV4NFpXR00?oc=5</link>
+      <guid isPermaLink="false">9925bca1c42fbf9bd8135160</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
 元記事日付: 2026-11-30 06:30
-家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査 INTERNET Watch</description>
-      <pubDate>Thu, 03 Dec 2026 00:21:58 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-03T00:21:58.301471Z</sqm:firstSeenDate>
+家庭用Wi-Fiルーターのセキュリティ対策、十分か判断できない人が44.1％～バッファロー調査（INTERNET Watch） Yahoo!ニュース</description>
+      <pubDate>Sat, 05 Dec 2026 03:04:16 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-05T03:04:16.342099Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-11-29T21:30:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
@@ -74,20 +74,6 @@ Linuxカーネルに21年前からの脆弱性、IPv6でファイアウォール
       <pubDate>Fri, 04 Dec 2026 13:36:26 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-04T13:36:26.065239Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-04T09:13:20Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を - Excite エキサイト</title>
-      <link>https://news.google.com/rss/articles/CBMifkFVX3lxTE1BUE16RVJVQnJEWGVoSXZzTjJHSkRicmd5OTVYNERhSnJjLW1qbnN3bVhVZlE2R25Nd3EyZktJMDA3dTJ6UjMtRWNfOVBPM1dkaFdxbXd1NjRVaEZRMUxrbmpLZEhJTGUtNzlsTGZEaXFLdTZyTS1SLUJOM3ZkZw?oc=5</link>
-      <guid isPermaLink="false">6d5445a7ade97f22c4c78c8f</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-04 13:11
-TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を Excite エキサイト</description>
-      <pubDate>Fri, 04 Dec 2026 21:38:28 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-04T21:38:28.620806Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-04T04:11:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
