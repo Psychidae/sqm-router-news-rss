@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-06T01:53:28.994150Z",
+  "generated_at": "2026-12-06T10:17:01.115072Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -54,9 +54,9 @@
     },
     {
       "id": "6f345d888384bf8d4a4d3f4c",
-      "title": "U7 Mesh Wall Review: A Cool Wi-Fi 7 UniFi Extender - Dong Knows Tech",
+      "title": "Ubiquiti U7 Mesh Wall Review (vs. U7 Mesh): UniFi Network’s Handy Dual-Band Wi-Fi 7 Extender - Dong Knows Tech",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5UldvejNCMkludmg3c1hHY05jLVhzWjRZSVlROGVGeF9GYkVZTnVfekNIaXl2NTdfdmNiTnNuZGRKRC1sTkxWS1VyRENQMlZBSXBaa3Ewd3IyRWNoNlYybg?oc=5",
-      "summary": "U7 Mesh Wall Review: A Cool Wi-Fi 7 UniFi Extender Dong Knows Tech",
+      "summary": "Ubiquiti U7 Mesh Wall Review (vs. U7 Mesh): UniFi Network’s Handy Dual-Band Wi-Fi 7 Extender Dong Knows Tech",
       "published_at": "2026-12-05T22:56:23Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
@@ -97,6 +97,17 @@
       "score": 12
     },
     {
+      "id": "a39cd67343866dc0fb644d1f",
+      "title": "Upgrade your home to a Wi-Fi 7 Tenda BE3600 router for less than $45 with this brilliant Cyber Monday deal - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMGY3NWJUbWl4Y01ISjJhUGU5U1YxbUVRb3RsT1VhZEZBQng1a0hzUkd5bFBSdVhaMTF2ZWNpakNyWlN2aHdXTGZxdmhudGk0ZjUyVWRNVEJuZ0RteHBNeWF0NU5pMkh4LXg0WXIybWpxS0gzcEJCeU45ckN4YzRjUjZXWWE4VHBMVE1RQWhhOHlscjh0NloxZksxWnFVZWpBWHd3S3pwalhxS2wxR0FDNWVqRlZqSXJjWHZ6ZVp4WVN2RU5LN0N2UzZ6TnpNZFE2TDMyUQ?oc=5",
+      "summary": "Upgrade your home to a Wi-Fi 7 Tenda BE3600 router for less than $45 with this brilliant Cyber Monday deal TechRadar",
+      "published_at": "2026-11-30T14:10:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 12
+    },
+    {
       "id": "87c2da105f1d14c13fc3e24d",
       "title": "Cyber Monday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System - PCMag",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbzhMLWxOQWVfSlc5aWJ1WmpNNkotUmYwR1ZXTmxPbXJzWW1PVXc5LTU1eGZFZVdLY0dTV2ItVXFiTXhNS2xNT1VteXc2Ulc2MTlfZ05RSmphX01OWVFNeVpVV2pTaFpBN1N0RVNUUUgyaWRpVVhNMXRBeFBaaFpZMDVNNnBMMV9D?oc=5",
@@ -106,17 +117,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 12
-    },
-    {
-      "id": "b28cef2e76b6b6e125753e51",
-      "title": "These are the best Wi-Fi 7 mesh routers from Asus, TP-Link, Eero, Netgear, and MSI that I found on Black Friday - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcVFUT1NtbmVsU0llSC0ybzNBZnRvZU9ZS2xwTVRBYUNEaTRaTFRTZThybHVUNUNtaVY0Y2pDb3dsQl9Jb3JSY1dqcThvcU1hOS1Bei15MmNrVm1kbU8zLXhNbGozS0RhTjZVN0hNQWZEX2VfQzByRlF4NUIxZUtucmRNOW1JTTI5V2FGelEtOHNINEF0RnhDYjZjVS01d3FXYUpwajhYRmQxbXpXdFhIazRFdktsdnB3Y2hLTEpLRkhmMEx6bzZZLWlBSk91c1NqVU52NGVZZVFaa3ZYSkR1VTNZcWZGN1ZlYTIw?oc=5",
-      "summary": "These are the best Wi-Fi 7 mesh routers from Asus, TP-Link, Eero, Netgear, and MSI that I found on Black Friday Tom's Hardware",
-      "published_at": "2026-11-25T22:04:37Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 11
     }
   ]
 }
