@@ -1,13 +1,24 @@
 {
   "title": "国内ルーター市場ニュース",
   "description": "日本国内向けに、Wi-Fiルーター、ホームルーター、メッシュWi-Fi、ゲーミングルーター、ルーター製品・レビュー・価格関連ニュースを集約します。",
-  "generated_at": "2026-12-06T18:44:27.371531Z",
+  "generated_at": "2026-12-07T00:39:11.554371Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-domestic.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-domestic.json",
   "count": 8,
   "errors": [],
   "items": [
+    {
+      "id": "69b0ad12ea7f3d0985da84e9",
+      "title": "5G SA/Wi-Fi 7/10GbE対応ホームルーター「home 5G HR03」がドコモから9万円台で発売 - 24Wireless",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wTjByXzg2WWItQ2lyS0w4OWdpS0hzQnk4Sk5BajlXN004OVFSVVRWTVd3bmp3b2NJcXRCRlNLWG5OOFkwMjQ3UVV4T0hXMFFxT2lYYmI4OE9OQzg?oc=5",
+      "summary": "5G SA/Wi-Fi 7/10GbE対応ホームルーター「home 5G HR03」がドコモから9万円台で発売 24Wireless",
+      "published_at": "2026-11-25T08:00:00Z",
+      "source": "Google News JP: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 20
+    },
     {
       "id": "b275cfcf50df6dc4252f2ded",
       "title": "ASUS製Wi-Fi 7ルーターが1万円台前半から！ Amazonブラックフライデー ゲーミングルーター「GS-BE7200X」は2万5800円 - INTERNET Watch",
@@ -79,22 +90,11 @@
       "title": "Wi-Fiルーター、自身で購入が56.1% シェアはバッファロー、満足度はNEC (Impress Watch) - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdTNpRUhfRkVWNUVLTnRuZ3lSaFN5Z3N1U0dZa2FQMWN3R1JGdy1zSHZzLWk3RjlfekpiaTNhZjJfc3ZxS3FCRXpiZ1FGQ0tOOE5WOFNZbGxQREtJWG91aWpFVHBHWXB1clBCQmdsT3d6X0xHYWJWLXFLOTFQVXpBU2dCR0JmSDRDaU1UZDFB?oc=5",
       "summary": "Wi-Fiルーター、自身で購入が56.1% シェアはバッファロー、満足度はNEC (Impress Watch) Yahoo!ニュース",
-      "published_at": "2026-11-24T08:00:00Z",
+      "published_at": "2026-11-24T05:12:15Z",
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
       "score": 15
-    },
-    {
-      "id": "8b7e60c52cb24fe98aa51174",
-      "title": "バッファロー、1536台同時接続可能な法人向けWi-Fi 7アクセスポイント「WAPM-BETRA」の無料モニターキャンペーン - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdHNHUVZaRVRTRjFlbDJPVWdvdzQ0bk5jUHROSnBobFcycmhTMm05eTQtRmxIOEk0dUVpVTUyb3RxSGtwNXczbFhvcnJVR3J3VjJIUEZ5REVtQlpBY2FDR1E0ODdUMVFJLUd5bjJLS0JqN1lYUExyaVJJZnlqUnlOZ0JpVzhxMGZOY0FZdUNn?oc=5",
-      "summary": "バッファロー、1536台同時接続可能な法人向けWi-Fi 7アクセスポイント「WAPM-BETRA」の無料モニターキャンペーン Yahoo!ニュース",
-      "published_at": "2026-12-03T23:53:15Z",
-      "source": "Google News JP: router vendors",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 12
     }
   ]
 }

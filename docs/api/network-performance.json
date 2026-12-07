@@ -1,11 +1,11 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-06T18:44:30.467545Z",
+  "generated_at": "2026-12-07T00:39:15.993480Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
-  "count": 9,
+  "count": 8,
   "errors": [],
   "items": [
     {
@@ -14,17 +14,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWms2Ul9DVWtmLURCVXdtMzdyakV4ZUhZY1BWV2lSZzNrVEU1YVkxVHRUN1Ayd1d3TVhTXzFrUmZwMEhxTkFKRkZHdUNQZndkc3VYR1B2Mkh2NEhjNEU4NmlMV2tFVVNNbHJCQmlaNndEaGpnZ1NOeTZUN3NER3AtTUZLQkJWQlBPaWppVmFsUkd0NGNlRGJVaHhTRUlHNmhCREVETkMyc3ZULUl1dlg2TFFpcUxFc0RwOGlvb3JjSQ?oc=5",
       "summary": "Mexico, Argentina or Brazil: Where cloud latency is lowest – and why it matters for AI BNamericas",
       "published_at": "2026-12-04T22:44:01Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 8
-    },
-    {
-      "id": "61796e1d1de0eac44ad57aab",
-      "title": "TTA services restored after Frontier phone, internet outage - WSAZ",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUc5RDZqbWRfY19HVVBCV0lKNWpoc0Q0eWJuV0ZqM2NDWTQ0N2ZQN2lWNElWc1dUWVNkWEg2MFZjWllwSFMtMUJhc1BoN1QzQ3VSQlMtTjlWWlJURUcySWxTaG9mMDFaSDhYdTJ3UjJDRl9vU0VQeXNkNVlNME15TnluUEdOU3JxdGlWWEtLQ1ZCTDlNZnc?oc=5",
-      "summary": "TTA services restored after Frontier phone, internet outage WSAZ",
-      "published_at": "2026-12-03T19:54:00Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
@@ -49,6 +38,17 @@
       "published_at": "2026-12-04T20:18:48Z",
       "source": "Google News JP: network outage",
       "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "性能・障害",
+      "score": 7
+    },
+    {
+      "id": "61796e1d1de0eac44ad57aab",
+      "title": "TTA services restored after Frontier phone, internet outage - WSAZ",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUc5RDZqbWRfY19HVVBCV0lKNWpoc0Q0eWJuV0ZqM2NDWTQ0N2ZQN2lWNElWc1dUWVNkWEg2MFZjWllwSFMtMUJhc1BoN1QzQ3VSQlMtTjlWWlJURUcySWxTaG9mMDFaSDhYdTJ3UjJDRl9vU0VQeXNkNVlNME15TnluUEdOU3JxdGlWWEtLQ1ZCTDlNZnc?oc=5",
+      "summary": "TTA services restored after Frontier phone, internet outage WSAZ",
+      "published_at": "2026-12-03T19:54:00Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
       "score": 7
     },
@@ -91,17 +91,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUU0SkJWZWZCVXR0TGFkbEQ2U2lmQXhSSWxQbFBXdEo0SkEzYTEtMDlTRWNuNG1CNTdvcFE1YkwzRFVidEt6M01sc19yWGRmcVNEeWpYaTVrcE9CWE9nSHRqTFVLR04yLU5rd3R5SG85SFRsRjNNcW1HbnBzVkctek5mbmZwc0dq0gGcAUFVX3lxTE5jMlFNY0pzMkd5bnlDa0wzWHJic2VlZDVXN0wtbHlJbGZYQTVraFJEX3NlNDVZSTktbHJRejd4c2tXS25ibUlQcHFmc3RjV2dwUFUyN1QtT0haVDhwdW9sSGZFeGhrWHNpal9ieks3OF9ZRHlCRzBrV1pScW1mZ3ZEXy1BZWVtdjNaTmhHS0gxYlBPZTVqRlhBQVpXMw?oc=5",
       "summary": "独仏で通信障害相次ぐ、米でもITシステムに障害 Chosunbiz",
       "published_at": "2026-12-01T02:31:00Z",
-      "source": "Google News JP: network outage",
-      "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "性能・障害",
-      "score": 6
-    },
-    {
-      "id": "450924399d9092afa24130b2",
-      "title": "ゲームで発生する遅延、ctcならここまで対策できる！ 回線まで自前で管理するからこそ語れる、インターネットの裏のウラ - INTERNET Watch",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVW9EMllIM0FmaEYwYXRsUFdnYnpWMDVweUZ3cEZGaU9pRkVlUTRZTkxYcUMybE5sMEt1a1Q1eGwyZzJJNWZub3gtX1RMXzluLXRKbE56V1JtSkE5Nlg0SEFhcmZ1eWFhVzRLcnBrOXdCUGJkXzJ0d1Z3NA?oc=5",
-      "summary": "ゲームで発生する遅延、ctcならここまで対策できる！ 回線まで自前で管理するからこそ語れる、インターネットの裏のウラ INTERNET Watch",
-      "published_at": "2026-11-29T21:00:00Z",
       "source": "Google News JP: network outage",
       "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "性能・障害",

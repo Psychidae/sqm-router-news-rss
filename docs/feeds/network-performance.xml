@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:44:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:39:15 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] Mexico, Argentina or Brazil: Where cloud latency is lowest – and why it matters for AI - BNamericas</title>
@@ -18,20 +18,6 @@ Mexico, Argentina or Brazil: Where cloud latency is lowest – and why it matter
       <pubDate>Fri, 04 Dec 2026 21:38:29 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-04T21:38:29.706444Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-04T22:44:01Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] TTA services restored after Frontier phone, internet outage - WSAZ</title>
-      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUc5RDZqbWRfY19HVVBCV0lKNWpoc0Q0eWJuV0ZqM2NDWTQ0N2ZQN2lWNElWc1dUWVNkWEg2MFZjWllwSFMtMUJhc1BoN1QzQ3VSQlMtTjlWWlJURUcySWxTaG9mMDFaSDhYdTJ3UjJDRl9vU0VQeXNkNVlNME15TnluUEdOU3JxdGlWWEtLQ1ZCTDlNZnc?oc=5</link>
-      <guid isPermaLink="false">61796e1d1de0eac44ad57aab</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-04 04:54
-TTA services restored after Frontier phone, internet outage WSAZ</description>
-      <pubDate>Fri, 04 Dec 2026 01:28:15 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-04T01:28:15.187872Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-03T19:54:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
@@ -61,6 +47,20 @@ TTA services restored after Frontier phone, internet outage WSAZ</description>
       <sqm:firstSeenDate>2026-12-04T21:38:29.706444Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-04T20:18:48Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] TTA services restored after Frontier phone, internet outage - WSAZ</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUc5RDZqbWRfY19HVVBCV0lKNWpoc0Q0eWJuV0ZqM2NDWTQ0N2ZQN2lWNElWc1dUWVNkWEg2MFZjWllwSFMtMUJhc1BoN1QzQ3VSQlMtTjlWWlJURUcySWxTaG9mMDFaSDhYdTJ3UjJDRl9vU0VQeXNkNVlNME15TnluUEdOU3JxdGlWWEtLQ1ZCTDlNZnc?oc=5</link>
+      <guid isPermaLink="false">61796e1d1de0eac44ad57aab</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-04 04:54
+TTA services restored after Frontier phone, internet outage WSAZ</description>
+      <pubDate>Fri, 04 Dec 2026 01:28:15 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-04T01:28:15.187872Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-03T19:54:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
     <item>
@@ -116,20 +116,6 @@ Linux 7.4 improves I/O performance and network latency on AMD Ryzen systems igor
       <pubDate>Fri, 04 Dec 2026 13:36:27 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-04T13:36:27.490864Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-01T02:31:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] ゲームで発生する遅延、ctcならここまで対策できる！ 回線まで自前で管理するからこそ語れる、インターネットの裏のウラ - INTERNET Watch</title>
-      <link>https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVW9EMllIM0FmaEYwYXRsUFdnYnpWMDVweUZ3cEZGaU9pRkVlUTRZTkxYcUMybE5sMEt1a1Q1eGwyZzJJNWZub3gtX1RMXzluLXRKbE56V1JtSkE5Nlg0SEFhcmZ1eWFhVzRLcnBrOXdCUGJkXzJ0d1Z3NA?oc=5</link>
-      <guid isPermaLink="false">450924399d9092afa24130b2</guid>
-      <description>種別: 性能・障害
-ソース: Google News JP: network outage
-元記事日付: 2026-11-30 06:00
-ゲームで発生する遅延、ctcならここまで対策できる！ 回線まで自前で管理するからこそ語れる、インターネットの裏のウラ INTERNET Watch</description>
-      <pubDate>Mon, 30 Nov 2026 15:18:49 GMT</pubDate>
-      <sqm:firstSeenDate>2026-11-30T15:18:49.038650Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-11-29T21:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
