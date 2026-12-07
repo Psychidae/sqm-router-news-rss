@@ -5,8 +5,22 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:56:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:47:42 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
+    <item>
+      <title>[性能・障害] National Weather Service Hit by Internet Outage Nov. 13 as Radar Keeps Working - deeparrival.com</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1RSX09XazBJeEFaX0trRmVLUjB0d3RjQnpnVWIySkRfSkhDWDRaWkF4NnpwMmx3a01UZ1hqb1BzZ1BLNGQ1Nm5raGd2c01fYUFZRThRUll1RWJUMDAtaEpLM2tGQzJOTjJmV1UxV3JoMG9VMFZQNnFuQ2hHOHFOM3czaGlSUk52TmdpWUFjMmZVdlRIX3RaWVkweG5HYjhyLXc?oc=5</link>
+      <guid isPermaLink="false">728aba52eaf4e1fadcb23e3e</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-06 08:22
+National Weather Service Hit by Internet Outage Nov. 13 as Radar Keeps Working deeparrival.com</description>
+      <pubDate>Mon, 07 Dec 2026 22:47:42 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-07T22:47:42.129332Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-05T23:22:21Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
     <item>
       <title>[性能・障害] 一般のネット回線で超低遅延の遠隔操作 TBS、放送技術を建設・ロボット分野へ - 電波タイムズ</title>
       <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kS01tMzE2S0lnUmsyOEpDNVdKZW5Ga2QtQXQxdFFHWnlvR1Rfc2wzRWoyTHRCamRnYlkzRWJnNElpbHN2SUVaMUZqMG9zdlplZW0xS3daN210b2xVS1E?oc=5</link>
@@ -22,17 +36,17 @@
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] 通信障害情報｜リアルタイム障害マップ・障害報告・各社の障害情報窓口 - セレクトラ</title>
-      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YODFkRHhvZmhDZjZEcU1NUGZWMHFqVWRzUmlEOFpsamcweUNaZ2hleENlcnVSOXNYNkdiQWhZOEFhOWxOTEZmeVF4a2tOXzRUR1E?oc=5</link>
-      <guid isPermaLink="false">31ffe0cbb63a4b7be3ed175f</guid>
+      <title>[性能・障害] Mexico, Argentina or Brazil: Where cloud latency is lowest – and why it matters for AI - BNamericas</title>
+      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxNWms2Ul9DVWtmLURCVXdtMzdyakV4ZUhZY1BWV2lSZzNrVEU1YVkxVHRUN1Ayd1d3TVhTXzFrUmZwMEhxTkFKRkZHdUNQZndkc3VYR1B2Mkh2NEhjNEU4NmlMV2tFVVNNbHJCQmlaNndEaGpnZ1NOeTZUN3NER3AtTUZLQkJWQlBPaWppVmFsUkd0NGNlRGJVaHhTRUlHNmhCREVETkMyc3ZULUl1dlg2TFFpcUxFc0RwOGlvb3JjSQ?oc=5</link>
+      <guid isPermaLink="false">e960f9c7c0dfcf72c4fb9289</guid>
       <description>種別: 性能・障害
-ソース: Google News JP: network outage
-元記事日付: 2026-12-05 05:18
-通信障害情報｜リアルタイム障害マップ・障害報告・各社の障害情報窓口 セレクトラ</description>
-      <pubDate>Fri, 04 Dec 2026 21:38:29 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-04T21:38:29.706444Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-04T20:18:48Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
+ソース: Google News Global: network performance
+元記事日付: 2026-12-05 07:44
+Mexico, Argentina or Brazil: Where cloud latency is lowest – and why it matters for AI BNamericas</description>
+      <pubDate>Mon, 07 Dec 2026 22:47:42 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-07T22:47:42.129332Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-04T22:44:01Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
     <item>
@@ -64,20 +78,6 @@ WSAZ Investigates | TTA services disrupted during ongoing Frontier phone and int
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] South Island NCEA exams hit by internet outage - Stuff</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXNQR1NieG5EU1hQX0RrRi1SbUE5WlFXOW5QWEFuMkR6Q25MamU3Tm8tX01xc3M5cWI0NUxMZTFnWTc3blpvbXV3bXpDOTFxU1RmbFFfamRTWk5nOU82NEFHWXhXdXZ4a3lJOWt3U0tFVExjdWVWMEhlcHgyaTUwSjFfWTQ4M0JZV1hCU093?oc=5</link>
-      <guid isPermaLink="false">3d41375099f016f0f2470498</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-02 11:14
-South Island NCEA exams hit by internet outage Stuff</description>
-      <pubDate>Thu, 03 Dec 2026 00:21:59 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-03T00:21:59.253261Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-02T02:14:15Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
       <title>[性能・障害] Linux 7.4 improves I/O performance and network latency on AMD Ryzen systems - igor´sLAB</title>
       <link>https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXZVSGVPWlhtSm96Zl9JNjR5SDVGWnBfLVBBZ3FTZncwNnpOYzFGWXVndm9yUnZYeUprcGtqWktxUHh0d1Naa2RrQW40bmp3SG5VOXNRRXFiQjNrNHFSUGlHOElzNjBMSno1TUdsUGROZF9zeTBJcFJoMVYydkpycy00NXRkYXFzTThwZ1ZfVVltdXF0ZnhWOEdrbw?oc=5</link>
       <guid isPermaLink="false">ed5796769083f8c92e0727c6</guid>
@@ -89,6 +89,20 @@ Linux 7.4 improves I/O performance and network latency on AMD Ryzen systems igor
       <sqm:firstSeenDate>2026-12-04T13:36:27.490864Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-01T05:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] 通信障害情報｜リアルタイム障害マップ・障害報告・各社の障害情報窓口 - セレクトラ</title>
+      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YODFkRHhvZmhDZjZEcU1NUGZWMHFqVWRzUmlEOFpsamcweUNaZ2hleENlcnVSOXNYNkdiQWhZOEFhOWxOTEZmeVF4a2tOXzRUR1E?oc=5</link>
+      <guid isPermaLink="false">31ffe0cbb63a4b7be3ed175f</guid>
+      <description>種別: 性能・障害
+ソース: Google News JP: network outage
+元記事日付: 2026-12-04 17:00
+通信障害情報｜リアルタイム障害マップ・障害報告・各社の障害情報窓口 セレクトラ</description>
+      <pubDate>Fri, 04 Dec 2026 21:38:29 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-04T21:38:29.706444Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-04T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
     <item>
