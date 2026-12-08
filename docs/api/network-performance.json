@@ -1,13 +1,24 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-07T22:47:42.129766Z",
+  "generated_at": "2026-12-08T08:09:41.696489Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
-  "count": 8,
+  "count": 7,
   "errors": [],
   "items": [
+    {
+      "id": "8394020012848c5c2738b595",
+      "title": "フート省は2023年までに、ネットワーク、システム、インターネットサービスをIPv6のみに移行する予定です。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3kwc1lOLXNIN19HV3psTGc3eDktTWxaTDJkRXFIdzc4N0NINmtzQm5LN3M2Y2Y2Y291TENzVVZtRjRlRURZeUJOU0NuWXVqZzhjX1RMSm04YjFzRk5RMkxOREIxbC1tazZpZ19ZT1Y3SFFfR3M5U0F5YS1jaW0zWndVd1BhX0hMcndUYXV2UWpKVzVBWlF2aUZtTTZGbUdGeUFycjJpVnhaQQ?oc=5",
+      "summary": "フート省は2023年までに、ネットワーク、システム、インターネットサービスをIPv6のみに移行する予定です。 Vietnam.vn",
+      "published_at": "2026-12-08T02:21:19Z",
+      "source": "Google News JP: network outage",
+      "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "性能・障害",
+      "score": 8
+    },
     {
       "id": "728aba52eaf4e1fadcb23e3e",
       "title": "National Weather Service Hit by Internet Outage Nov. 13 as Radar Keeps Working - deeparrival.com",
@@ -64,33 +75,11 @@
       "score": 7
     },
     {
-      "id": "ed5796769083f8c92e0727c6",
-      "title": "Linux 7.4 improves I/O performance and network latency on AMD Ryzen systems - igor´sLAB",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXZVSGVPWlhtSm96Zl9JNjR5SDVGWnBfLVBBZ3FTZncwNnpOYzFGWXVndm9yUnZYeUprcGtqWktxUHh0d1Naa2RrQW40bmp3SG5VOXNRRXFiQjNrNHFSUGlHOElzNjBMSno1TUdsUGROZF9zeTBJcFJoMVYydkpycy00NXRkYXFzTThwZ1ZfVVltdXF0ZnhWOEdrbw?oc=5",
-      "summary": "Linux 7.4 improves I/O performance and network latency on AMD Ryzen systems igor´sLAB",
-      "published_at": "2026-12-01T05:00:00Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 7
-    },
-    {
       "id": "31ffe0cbb63a4b7be3ed175f",
       "title": "通信障害情報｜リアルタイム障害マップ・障害報告・各社の障害情報窓口 - セレクトラ",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YODFkRHhvZmhDZjZEcU1NUGZWMHFqVWRzUmlEOFpsamcweUNaZ2hleENlcnVSOXNYNkdiQWhZOEFhOWxOTEZmeVF4a2tOXzRUR1E?oc=5",
       "summary": "通信障害情報｜リアルタイム障害マップ・障害報告・各社の障害情報窓口 セレクトラ",
       "published_at": "2026-12-04T08:00:00Z",
-      "source": "Google News JP: network outage",
-      "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "性能・障害",
-      "score": 6
-    },
-    {
-      "id": "2f5bc918990448414d544f8f",
-      "title": "独仏で通信障害相次ぐ、米でもITシステムに障害 - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUU0SkJWZWZCVXR0TGFkbEQ2U2lmQXhSSWxQbFBXdEo0SkEzYTEtMDlTRWNuNG1CNTdvcFE1YkwzRFVidEt6M01sc19yWGRmcVNEeWpYaTVrcE9CWE9nSHRqTFVLR04yLU5rd3R5SG85SFRsRjNNcW1HbnBzVkctek5mbmZwc0dq0gGcAUFVX3lxTE5jMlFNY0pzMkd5bnlDa0wzWHJic2VlZDVXN0wtbHlJbGZYQTVraFJEX3NlNDVZSTktbHJRejd4c2tXS25ibUlQcHFmc3RjV2dwUFUyN1QtT0haVDhwdW9sSGZFeGhrWHNpal9ieks3OF9ZRHlCRzBrV1pScW1mZ3ZEXy1BZWVtdjNaTmhHS0gxYlBPZTVqRlhBQVpXMw?oc=5",
-      "summary": "独仏で通信障害相次ぐ、米でもITシステムに障害 Chosunbiz",
-      "published_at": "2026-12-01T02:31:00Z",
       "source": "Google News JP: network outage",
       "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "性能・障害",

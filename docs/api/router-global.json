@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-07T22:47:39.201370Z",
+  "generated_at": "2026-12-08T08:09:39.584708Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -29,28 +29,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 17
-    },
-    {
-      "id": "1562736326921949569970b3",
-      "title": "Amazon's eero 7 Wi-Fi 7 mesh router drops to $139.99 - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aNHphdWtGUnlBaGJBOU5JQ2M3aEExNmc1X1ptelU5cVVGcEl3bUNpZ1ZSb1FaRmJIcER4M3lqMm4zc2d1dlU2YWVVT09QSFhWaWxPYUNUMnVZU1c0OHVlU0UxQkxwNlE3STVIQQ?oc=5",
-      "summary": "Amazon's eero 7 Wi-Fi 7 mesh router drops to $139.99 Android Authority",
-      "published_at": "2026-11-27T12:53:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 16
-    },
-    {
-      "id": "82b58cbdd71672b72585c362",
-      "title": "NTT Docomo to launch Wi-Fi 7 home router \"home 5G HR03\" in Japan on Nov. 26 for ¥95,040 - finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vbEwzWVFfSVJ1VVdZaWNSUGgzNlRsNFdHNHYxbWZXWk5SdmpycWhSOWhkOUZaZ1lSVGdZQ1BVWmdPamZDV1g2dk9jREN0UC1WbHNIYW16YmM4UWRFeUM0X2JJNjhPMjBCV0h1d3o4WW9HVHc3TlE?oc=5",
-      "summary": "NTT Docomo to launch Wi-Fi 7 home router \"home 5G HR03\" in Japan on Nov. 26 for ¥95,040 finance.biggo.com",
-      "published_at": "2026-11-25T03:35:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 16
     },
     {
       "id": "6f345d888384bf8d4a4d3f4c",
@@ -113,6 +91,28 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbzhMLWxOQWVfSlc5aWJ1WmpNNkotUmYwR1ZXTmxPbXJzWW1PVXc5LTU1eGZFZVdLY0dTV2ItVXFiTXhNS2xNT1VteXc2Ulc2MTlfZ05RSmphX01OWVFNeVpVV2pTaFpBN1N0RVNUUUgyaWRpVVhNMXRBeFBaaFpZMDVNNnBMMV9D?oc=5",
       "summary": "Cyber Monday Router Deals: Save Up to $200 on an eero Wi-Fi 7 Mesh System PCMag",
       "published_at": "2026-11-30T08:00:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 11
+    },
+    {
+      "id": "1284e4eb7c52d13c8f46996b",
+      "title": "Upgrade to a Wi-Fi 7 router for cheaper with this Amazon eero Max 7 Black Friday deal - PC Guide",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOU0tWHYyUHY1cnFqazJ6NTJNcFNVcl9TU29CU29MZHVLMkxHdlVSME5XSlM1ZWZlTlcwa3dibi1oa0dnVWNvN0k5VVlvMHVuSFFpMjFUMVpORGdrTThEc2FJa0pXcVN2ZVE4d19jMU9ERVFIdXVMM216YndmVmpBUDV5RmZIYVVfa0dwN2JyVFNoU1JzUkpHZGNjblNoVmRtNU9BODJLSEJBS3M2VTZFMGE2U1VuMjQ?oc=5",
+      "summary": "Upgrade to a Wi-Fi 7 router for cheaper with this Amazon eero Max 7 Black Friday deal PC Guide",
+      "published_at": "2026-11-26T01:50:05Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 11
+    },
+    {
+      "id": "b28cef2e76b6b6e125753e51",
+      "title": "These are the best Wi-Fi 7 mesh routers from Asus, TP-Link, Eero, Netgear, and MSI that I found on Black Friday - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcVFUT1NtbmVsU0llSC0ybzNBZnRvZU9ZS2xwTVRBYUNEaTRaTFRTZThybHVUNUNtaVY0Y2pDb3dsQl9Jb3JSY1dqcThvcU1hOS1Bei15MmNrVm1kbU8zLXhNbGozS0RhTjZVN0hNQWZEX2VfQzByRlF4NUIxZUtucmRNOW1JTTI5V2FGelEtOHNINEF0RnhDYjZjVS01d3FXYUpwajhYRmQxbXpXdFhIazRFdktsdnB3Y2hLTEpLRkhmMEx6bzZZLWlBSk91c1NqVU52NGVZZVFaa3ZYSkR1VTNZcWZGN1ZlYTIw?oc=5",
+      "summary": "These are the best Wi-Fi 7 mesh routers from Asus, TP-Link, Eero, Netgear, and MSI that I found on Black Friday Tom's Hardware",
+      "published_at": "2026-11-25T22:04:37Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
