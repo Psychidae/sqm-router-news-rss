@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 20:21:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:03:13 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] 広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能 - GIGAZINE</title>
@@ -50,20 +50,6 @@ Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」�
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] ASUSルーターのセキュリティ更新：ファームウェアの確認方法 - eSecurity Planet</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzk1clA3elN3UUNrb3hubEZfeXMxdXhzMV9yWWxsNnRWNlNScXpZR3cyTnV4bW9aS3N4U0tlbEVlZHAtN3BKTlo3aHZ5UkVlTkwzVmIyXzNRcmh6UWgxYXlEWmVOM2RYT0dfeDlCM0VGU1BaT2k1SXRwaU8zdUNSYjhqcGhNQnZBbnAyaWdtX0piMUtFbzYzNW1mTHRfZl9KaU5Leg?oc=5</link>
-      <guid isPermaLink="false">5651b002b4df68d99e17050c</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-08 20:50
-ASUSルーターのセキュリティ更新：ファームウェアの確認方法 eSecurity Planet</description>
-      <pubDate>Sat, 05 Dec 2026 11:50:19 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-05T11:50:19.769236Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-08T11:50:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
       <title>[セキュリティ] Linuxカーネルに重大な脆弱性、約21年前のコードに起因 ファイアウォール回避の恐れ - マイナビニュース</title>
       <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ba1pBMzczWHVpaGhkaTBnM1RoMlFRbGg4SGJhNnZvMkVXWV91VGZFSGJGZ2duZkpmVGFVdHVvVHYtNVFEZGxsZDAwWGlaZlNkMTFRS2N5R3pkdmo4akI3Sjk3T21IS0Zs?oc=5</link>
       <guid isPermaLink="false">00e3ffe3585d9f0ffa10cba2</guid>
@@ -78,30 +64,44 @@ Linuxカーネルに重大な脆弱性、約21年前のコードに起因 ファ
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] Linuxカーネルに21年前からの脆弱性、IPv6でファイアウォール回避 - Pasquale Pillitteri</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVFSUV9odWFKVGVBdmpnT0lGRVZfeEE0b0JXalBxakIwOGZvZE9mU2w1NVpFS3dYbko4YUo4ZU41czRTWnU4NHpGRnpYQkp5cUs4RUptZTU1ekZCNnZpZ1hMcGdWTU1UaHI5eC1WSUlpWEl2cnZzM0lkM2tWaE1uVWRwaWo4TllX?oc=5</link>
-      <guid isPermaLink="false">653acc5417d30c34acbb6627</guid>
+      <title>[セキュリティ] Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 - eSecurity Planet</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZTnZyU3hCbmVGbXJTQWhRSmtDZ3dKRE5ZV2hzOC1nU21FSndkTjlPNEdvU3ZvcmZDb3hKTEJya3NxMVJIT2F6aWY1Q1FwOG1kbWNvNFRRWjU2MlZ4Rms5a0ZEM21RRVhnNF9HM21CaWU2ZnEySVltMGhvMl93RW8?oc=5</link>
+      <guid isPermaLink="false">897e1b169f3a1c6383a15014</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
-元記事日付: 2026-12-04 18:13
-Linuxカーネルに21年前からの脆弱性、IPv6でファイアウォール回避 Pasquale Pillitteri</description>
-      <pubDate>Fri, 04 Dec 2026 13:36:26 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-04T13:36:26.065239Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-04T09:13:20Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-05 17:00
+Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 eSecurity Planet</description>
+      <pubDate>Wed, 09 Dec 2026 05:03:13 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-09T05:03:13.221194Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-05T08:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を - INTERNET Watch</title>
-      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTFBXTk1UT1FLVmgyRkd6cXdVODVZWXB4QWUzd2pUZTZSUWRudXN1a2V5SEZnV2lrOVZRMDMxSS1yUndjenhkS0NEdnJsNXM1LXZ4RFpZNndpaFRRMG5hVjM0dHRHYjRtWkx5eVlr?oc=5</link>
-      <guid isPermaLink="false">3eebdf47cb2892576bf1edeb</guid>
+      <title>[セキュリティ] ASUSルーターのセキュリティ更新：ファームウェアの確認方法 - eSecurity Planet</title>
+      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzk1clA3elN3UUNrb3hubEZfeXMxdXhzMV9yWWxsNnRWNlNScXpZR3cyTnV4bW9aS3N4U0tlbEVlZHAtN3BKTlo3aHZ5UkVlTkwzVmIyXzNRcmh6UWgxYXlEWmVOM2RYT0dfeDlCM0VGU1BaT2k1SXRwaU8zdUNSYjhqcGhNQnZBbnAyaWdtX0piMUtFbzYzNW1mTHRfZl9KaU5Leg?oc=5</link>
+      <guid isPermaLink="false">5651b002b4df68d99e17050c</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-05 04:56
+ASUSルーターのセキュリティ更新：ファームウェアの確認方法 eSecurity Planet</description>
+      <pubDate>Sat, 05 Dec 2026 11:50:19 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-05T11:50:19.769236Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-04T19:56:34Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を - Yahoo!ニュース</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5TRHVPSHNUd1pwX1U0OGNDUWFWdkxNSkxNUXdzc0Y4anJQR3BYTm9EcHZIZ2lCRGxhZW51cHlhVTJiSjIxT1RrQ2ozYjRQZXdrZmhGWlVMWEdTMmZuS05udHh4QmxwZ3V5bElzUVUxRUU4TzNYbUFteGNRaVBWa0E?oc=5</link>
+      <guid isPermaLink="false">9a8a245fb54654ff5c8e6914</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
 元記事日付: 2026-12-04 13:01
-TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を INTERNET Watch</description>
-      <pubDate>Fri, 04 Dec 2026 13:36:26 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-04T13:36:26.065239Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-04T04:01:01Z</sqm:sourcePublishedDate>
+TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を Yahoo!ニュース</description>
+      <pubDate>Wed, 09 Dec 2026 05:03:13 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-09T05:03:13.221194Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-04T04:01:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -116,20 +116,6 @@ TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェ�
       <pubDate>Fri, 04 Dec 2026 13:36:26 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-04T13:36:26.065239Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-04T04:01:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] NTT西日本、セキュリティサービスなど中堅・中小企業向けITサービスを「ビジネスITおまかせプラン」に統合（クラウド Watch） - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTFB3aFNrdFJRdHlRb2VTU0F5YnpkVVI3c0FIYm0zOThiY3QzazNRVkRUVmxRMjg1LVgwRlMyVFFjVExnV3ZBSlNqUFVEdzVkTlhsNHdjaEhnZHRQZWxZd0VBOWp6bnpOQlpRR2NNRDV2OU5uTjhsOFhLaEVuSDRmRTg?oc=5</link>
-      <guid isPermaLink="false">6fe10304bcaa8885d45c0d2a</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-02 11:00
-NTT西日本、セキュリティサービスなど中堅・中小企業向けITサービスを「ビジネスITおまかせプラン」に統合（クラウド Watch） Yahoo!ニュース</description>
-      <pubDate>Mon, 07 Dec 2026 08:56:20 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-07T08:56:20.869788Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-02T02:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>

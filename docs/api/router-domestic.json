@@ -1,7 +1,7 @@
 {
   "title": "国内ルーター市場ニュース",
   "description": "日本国内向けに、Wi-Fiルーター、ホームルーター、メッシュWi-Fi、ゲーミングルーター、ルーター製品・レビュー・価格関連ニュースを集約します。",
-  "generated_at": "2026-12-08T20:21:15.856743Z",
+  "generated_at": "2026-12-09T05:03:11.122015Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-domestic.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-domestic.json",
@@ -9,15 +9,15 @@
   "errors": [],
   "items": [
     {
-      "id": "862c5a793260aada227a091e",
-      "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 - BCN Retail",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83RDRGTldrV2VpVmJueUJ6eEFtblNqajJrS0syeVFWLUJVa21lc3UzdVdYS0pKUnlsRmlwYlBwODVrQW5vbHBQcHZ6aEVxZndDcmNPcHU4QzJIVWcyeGdGZGRTMUYyYzFnSDhETXRXSVp4UV90NGVyZTZ3?oc=5",
-      "summary": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 BCN Retail",
-      "published_at": "2026-12-07T03:00:00Z",
-      "source": "Google News JP: router vendors",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "id": "69b0ad12ea7f3d0985da84e9",
+      "title": "5G SA/Wi-Fi 7/10GbE対応ホームルーター「home 5G HR03」がドコモから9万円台で発売 - 24Wireless",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wTjByXzg2WWItQ2lyS0w4OWdpS0hzQnk4Sk5BajlXN004OVFSVVRWTVd3bmp3b2NJcXRCRlNLWG5OOFkwMjQ3UVV4T0hXMFFxT2lYYmI4OE9OQzg?oc=5",
+      "summary": "5G SA/Wi-Fi 7/10GbE対応ホームルーター「home 5G HR03」がドコモから9万円台で発売 24Wireless",
+      "published_at": "2026-11-25T08:00:00Z",
+      "source": "Google News JP: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
-      "score": 17
+      "score": 20
     },
     {
       "id": "eb3d97c26ce84545bf69556d",
@@ -31,10 +31,21 @@
       "score": 17
     },
     {
-      "id": "0d15c5b041e2a0fa22214d96",
-      "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 (BCN) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1gxVGF2ME8xdEZVVGpab2NBcDBldl84VGpZX3VzcVRrN2dxQVdpd0hCRmNycGNrVld2WWh0VkJ4MWs1RlRPVkhDZmFkd2JFdHQ3WmJJNjl5RkV4QS0yTjdjbURST1BRU0JibEZKYlo5cGdNQnNicjhoU2VHa29WQzdDanVWUTJ5VDA3NC1n?oc=5",
-      "summary": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 (BCN) Yahoo!ニュース",
+      "id": "862c5a793260aada227a091e",
+      "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 - BCN Retail",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83RDRGTldrV2VpVmJueUJ6eEFtblNqajJrS0syeVFWLUJVa21lc3UzdVdYS0pKUnlsRmlwYlBwODVrQW5vbHBQcHZ6aEVxZndDcmNPcHU4QzJIVWcyeGdGZGRTMUYyYzFnSDhETXRXSVp4UV90NGVyZTZ3?oc=5",
+      "summary": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 BCN Retail",
+      "published_at": "2026-12-07T03:00:00Z",
+      "source": "Google News JP: router vendors",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 17
+    },
+    {
+      "id": "d27164718e4eb2a26f1d20f8",
+      "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 - BCN Retail",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPREtwU250Y296TWVPQUdlZnpfdTlGeGtRaWdiR3FtcGJ2OFdOX19wTFdxUzgyVkgwUF9kd2VvN1pzVk4yWWY1bU5LXzYtRUJpeVBBWXoyX245bW4xRU1GZHhJYnFVYWhDQTdMVGYySnp3N2xjd1R3ckd6UzBvampMcEp4VUU?oc=5",
+      "summary": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 BCN Retail",
       "published_at": "2026-12-07T03:00:00Z",
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
@@ -69,17 +80,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9heDl0YThOUzU2aWczZ09CRnZQUHVnR25xbW5pQkhsQWdKVTd5eUtWN216RXRISVZVaFljNHBGWk5fR2MtandkOWRxa1BZRmkwZXFva1ZLNHRIUXVkUHA1RtIBZkFVX3lxTE5lYVVKV1owMS1HRFV1MXJXdER5SVRWTS16SERxTEJDdmxGMlk1dTVGaHpnT19Tb2NRWnlZLU9JejBZVzdXOG4zUmlDODFxY2djTms3cWJxYzNEbXRCckZSNG9MV0tpZw?oc=5",
       "summary": "ドコモ、5G対応ホームルーター『home 5G HR03』発売 8本アンテナとWi-Fi 7に対応 リアルサウンド",
       "published_at": "2026-11-26T09:22:08Z",
-      "source": "Google News JP: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 15
-    },
-    {
-      "id": "765fc6fdb50eb0458d8a10af",
-      "title": "ドコモ、Wi-Fi 7対応ホームルーター「home 5G HR03」を9万5040円で11月26日発売 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zUF9VNTdtOXllcDIyMW1PV2N5MHNQdHRPOVR6N2V0V0prUFpUT2FDeVptbEw4eC1FSWF5T1E2dGYyOVlNcGpONXh5NEJqeW9jenB6c3FRV1J0QTNIcVN5X3dSYXBXbzJJZlB1WWpOemZNZzRQ?oc=5",
-      "summary": "ドコモ、Wi-Fi 7対応ホームルーター「home 5G HR03」を9万5040円で11月26日発売 BigGo ファイナンス",
-      "published_at": "2026-11-25T03:35:00Z",
       "source": "Google News JP: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",

@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-08T08:09:39.584708Z",
+  "generated_at": "2026-12-09T05:03:12.175691Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -20,17 +20,6 @@
       "score": 22
     },
     {
-      "id": "56f20830721e2b815b880099",
-      "title": "The Best Black Friday Wi-Fi 7 Mesh Router Deals - Yahoo Tech",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRl92UVdZSlJTbGRKNjEtZkFNMTZPN2dnUFZUWW0tWkJfdFlPTE8xMUFDc2ZKOG1NSXZJYXhUYVNIRWNiZlc3bEZ3WC1SSGlwRXVqUDZsSGxiZnl5R0FNcnNOSVQwVENtaEhieDgtR2xLelkzSUxXSUZ0RTBYcHpmdVBQUlQ0eFJ5S29UQTNLRQ?oc=5",
-      "summary": "The Best Black Friday Wi-Fi 7 Mesh Router Deals Yahoo Tech",
-      "published_at": "2026-12-01T23:13:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 17
-    },
-    {
       "id": "6f345d888384bf8d4a4d3f4c",
       "title": "Ubiquiti U7 Mesh Wall Review (vs. U7 Mesh): UniFi Network’s Handy Dual-Band Wi-Fi 7 Extender - Dong Knows Tech",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5UldvejNCMkludmg3c1hHY05jLVhzWjRZSVlROGVGeF9GYkVZTnVfekNIaXl2NTdfdmNiTnNuZGRKRC1sTkxWS1VyRENQMlZBSXBaa3Ewd3IyRWNoNlYybg?oc=5",
@@ -39,7 +28,7 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 13
+      "score": 12
     },
     {
       "id": "26e1cba7562afc5253918980",
@@ -72,7 +61,7 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 12
+      "score": 11
     },
     {
       "id": "a39cd67343866dc0fb644d1f",
@@ -112,7 +101,18 @@
       "title": "These are the best Wi-Fi 7 mesh routers from Asus, TP-Link, Eero, Netgear, and MSI that I found on Black Friday - Tom's Hardware",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcVFUT1NtbmVsU0llSC0ybzNBZnRvZU9ZS2xwTVRBYUNEaTRaTFRTZThybHVUNUNtaVY0Y2pDb3dsQl9Jb3JSY1dqcThvcU1hOS1Bei15MmNrVm1kbU8zLXhNbGozS0RhTjZVN0hNQWZEX2VfQzByRlF4NUIxZUtucmRNOW1JTTI5V2FGelEtOHNINEF0RnhDYjZjVS01d3FXYUpwajhYRmQxbXpXdFhIazRFdktsdnB3Y2hLTEpLRkhmMEx6bzZZLWlBSk91c1NqVU52NGVZZVFaa3ZYSkR1VTNZcWZGN1ZlYTIw?oc=5",
       "summary": "These are the best Wi-Fi 7 mesh routers from Asus, TP-Link, Eero, Netgear, and MSI that I found on Black Friday Tom's Hardware",
-      "published_at": "2026-11-25T22:04:37Z",
+      "published_at": "2026-11-25T08:00:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 11
+    },
+    {
+      "id": "4135a1b92e51c3f1e07de6b4",
+      "title": "NTT Docomo launches Wi-Fi 7 5G home router in Japan - Telecompaper",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUhKN2ZmRTZnek5IZFB4U1ZGZVhEOXN1RjdTUWJwLTBaOVVKMUE4YWZQSXZYb1o0MEFNV3R6U3ZxOVJHM2NMbEg5RVk4NG01M19FNUY1TXRmR0NPaEtPQzhDM3g4dTdYaFdXMXkzU21LS0RRbklNVU8ycnRRUDczOU0wYzJFb0xfY1ZQZFBDTTFCVGRUaE1idU93?oc=5",
+      "summary": "NTT Docomo launches Wi-Fi 7 5G home router in Japan Telecompaper",
+      "published_at": "2026-11-25T06:25:39Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
