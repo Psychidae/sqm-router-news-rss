@@ -1,13 +1,24 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-09T05:03:13.221815Z",
+  "generated_at": "2026-12-09T18:54:09.347872Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
-  "count": 8,
+  "count": 9,
   "errors": [],
   "items": [
+    {
+      "id": "b530e25224280f0f5a3c8211",
+      "title": "同志社大、3万人規模の全学ネット刷新 Wi-Fi 7と簡易SIEMでセキュリティ強化 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wZHV5UURubDJCOEZqaDZVTzh1ck1LNHB2eXlxZU1vaFNLLWdqaGJuZVhiRXhYYjU2UUJXSHJ6aGZPVEpTYVhEMGhhRFRJSXdZRmVCUDI2Rk5CT0JhNkkwWDFNMms2UV9MTFRMY2hoRzRFeVZU?oc=5",
+      "summary": "同志社大、3万人規模の全学ネット刷新 Wi-Fi 7と簡易SIEMでセキュリティ強化 BigGo ファイナンス",
+      "published_at": "2026-12-09T08:55:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 13
+    },
     {
       "id": "46363e480d28304e03e8ccdf",
       "title": "広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能 - GIGAZINE",

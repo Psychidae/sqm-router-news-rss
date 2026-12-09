@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:03:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:54:08 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml</docs>
     <item>
       <title>[海外ルーターニュース] Best Wi-Fi router deals 2026 — nab big discounts on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh routers from TP-Link, Netgear, ASUS and more - Tom's Hardware</title>
@@ -19,6 +19,34 @@ Best Wi-Fi router deals 2026 — nab big discounts on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6
       <sqm:firstSeenDate>2026-12-04T21:38:27.421352Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-03T12:05:20Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
+      <category>海外ルーターニュース</category>
+    </item>
+    <item>
+      <title>[海外ルーターニュース] OpenWrt Cuts Security Support to One Stable Release at a Time - gHacks</title>
+      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTR3bXBVWEoyWjV1LVVyTTlHNjZHbWxvc2pVM2s3OXRfd2tBWDliV2tzWElEdzZQWWFKMGFhb0JET0pFMDk2T1A3UlJvdE92cllRSktrOHpBV3J1S1dtbzRZTmx4Z2RDdWlLYUltWGpsUUdTbzFYMnQ1M3ljRnNtSWcxQlpiY2VEbWpfcDVtVm5aSEdpc1BwZk1aMVg?oc=5</link>
+      <guid isPermaLink="false">f84aa006b1168ea664e17c95</guid>
+      <description>種別: 海外ルーターニュース
+ソース: Google News US: router products
+元記事日付: 2026-12-10 00:33
+OpenWrt Cuts Security Support to One Stable Release at a Time gHacks</description>
+      <pubDate>Wed, 09 Dec 2026 18:54:08 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-09T18:54:08.199372Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-09T15:33:16Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News US: router products</source>
+      <category>海外ルーターニュース</category>
+    </item>
+    <item>
+      <title>[海外ルーターニュース] OpenWrt project updates security support policy for router software - SC Media</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxObzB6RXVaOFM5bXRlSlBwZnMxdUpFOXpfSmJSV0VtSTRkQy1TT3VpQ3k3OGczTzlndFB6V1oyM1c0SWYyMldxc29wTC1aUG85WUxKTzFpODA3UjJKNkh6QTk2THhodnNfdThKcFAzMjc4TThiemk1ZEVadnlCMnRMY2xaQTZZLUx0UTNGa2liYl9vbElpTlV5THVVTkVrUQ?oc=5</link>
+      <guid isPermaLink="false">1d8d330eda31f5c03b8e262f</guid>
+      <description>種別: 海外ルーターニュース
+ソース: Google News US: router products
+元記事日付: 2026-12-09 23:10
+OpenWrt project updates security support policy for router software SC Media</description>
+      <pubDate>Wed, 09 Dec 2026 18:54:08 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-09T18:54:08.199372Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-09T14:10:59Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News US: router products</source>
       <category>海外ルーターニュース</category>
     </item>
     <item>
@@ -116,34 +144,6 @@ Upgrade to a Wi-Fi 7 router for cheaper with this Amazon eero Max 7 Black Friday
       <pubDate>Tue, 08 Dec 2026 08:09:39 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-08T08:09:39.584072Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-11-26T01:50:05Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
-      <category>海外ルーターニュース</category>
-    </item>
-    <item>
-      <title>[海外ルーターニュース] These are the best Wi-Fi 7 mesh routers from Asus, TP-Link, Eero, Netgear, and MSI that I found on Black Friday - Tom's Hardware</title>
-      <link>https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcVFUT1NtbmVsU0llSC0ybzNBZnRvZU9ZS2xwTVRBYUNEaTRaTFRTZThybHVUNUNtaVY0Y2pDb3dsQl9Jb3JSY1dqcThvcU1hOS1Bei15MmNrVm1kbU8zLXhNbGozS0RhTjZVN0hNQWZEX2VfQzByRlF4NUIxZUtucmRNOW1JTTI5V2FGelEtOHNINEF0RnhDYjZjVS01d3FXYUpwajhYRmQxbXpXdFhIazRFdktsdnB3Y2hLTEpLRkhmMEx6bzZZLWlBSk91c1NqVU52NGVZZVFaa3ZYSkR1VTNZcWZGN1ZlYTIw?oc=5</link>
-      <guid isPermaLink="false">b28cef2e76b6b6e125753e51</guid>
-      <description>種別: 海外ルーターニュース
-ソース: Google News Global: home networking
-元記事日付: 2026-11-25 17:00
-These are the best Wi-Fi 7 mesh routers from Asus, TP-Link, Eero, Netgear, and MSI that I found on Black Friday Tom's Hardware</description>
-      <pubDate>Tue, 08 Dec 2026 08:09:39 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-08T08:09:39.584072Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-11-25T08:00:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
-      <category>海外ルーターニュース</category>
-    </item>
-    <item>
-      <title>[海外ルーターニュース] NTT Docomo launches Wi-Fi 7 5G home router in Japan - Telecompaper</title>
-      <link>https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUhKN2ZmRTZnek5IZFB4U1ZGZVhEOXN1RjdTUWJwLTBaOVVKMUE4YWZQSXZYb1o0MEFNV3R6U3ZxOVJHM2NMbEg5RVk4NG01M19FNUY1TXRmR0NPaEtPQzhDM3g4dTdYaFdXMXkzU21LS0RRbklNVU8ycnRRUDczOU0wYzJFb0xfY1ZQZFBDTTFCVGRUaE1idU93?oc=5</link>
-      <guid isPermaLink="false">4135a1b92e51c3f1e07de6b4</guid>
-      <description>種別: 海外ルーターニュース
-ソース: Google News Global: home networking
-元記事日付: 2026-11-25 15:25
-NTT Docomo launches Wi-Fi 7 5G home router in Japan Telecompaper</description>
-      <pubDate>Wed, 09 Dec 2026 05:03:12 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-09T05:03:12.175060Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-11-25T06:25:39Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
       <category>海外ルーターニュース</category>
     </item>
