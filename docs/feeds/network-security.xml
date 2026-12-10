@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:54:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:15:26 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] 同志社大、3万人規模の全学ネット刷新 Wi-Fi 7と簡易SIEMでセキュリティ強化 - BigGo ファイナンス</title>
@@ -64,6 +64,48 @@ Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」�
       <category>セキュリティ</category>
     </item>
     <item>
+      <title>[セキュリティ] セキュリティ製品間の“情報分断”で事故対応に遅れ、業務が全社でストップ！ …どうやったら防げた？ (1/2) - ASCII.jp</title>
+      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kOHlzclpEVGl4OE9PMlZuV1A1eUt6TE1PdTBUT1VIX29rNDYxUjRUMmI3bzh5TzRqNi0yb2NQZE1wQkx4NE9NeGhVX0J1SXFMZkJySQ?oc=5</link>
+      <guid isPermaLink="false">72d0762f583720c8ed1023fa</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-10 11:00
+セキュリティ製品間の“情報分断”で事故対応に遅れ、業務が全社でストップ！ …どうやったら防げた？ (1/2) ASCII.jp</description>
+      <pubDate>Thu, 10 Dec 2026 08:15:26 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-10T08:15:26.174734Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-10T02:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] 【脆弱性速報】Palo Alto PAN-OSのSAML認証不備 ― SAML利用中のファイアウォールは今すぐホットフィックスを（2026年12月10日）｜がちもとさん - Howl.Link</title>
+      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FZ1B2NHBfUlZNLUl3b0NRSE5DRl83V1NWSFNnaVg4Y0EtbXdjTmVVbEhDb1JJY21IWHNF?oc=5</link>
+      <guid isPermaLink="false">deb2512f8b473d66fc20cbca</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-10 10:23
+【脆弱性速報】Palo Alto PAN-OSのSAML認証不備 ― SAML利用中のファイアウォールは今すぐホットフィックスを（2026年12月10日）｜がちもとさん Howl.Link</description>
+      <pubDate>Thu, 10 Dec 2026 08:15:26 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-10T08:15:26.174734Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-10T01:23:53Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] CISA、Cisco製ファイアウォールのゼロデイ脆弱性に緊急パッチを指示 - eSecurity Planet</title>
+      <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxQMUZXbEVicDQ1bWliWDJRdWlnaWNrd3pMVGVVVHlTQ0hfaEFURkMteGNHZl9VVk5tQWp2RTBZc2gydTRBY2VQdWpJUVNUSF9IT3B2ZDBuQWNvTUlzU0dORWpSMUR3UTNnT1NkalM5WjREcE16OGJONUdKaEgyeE9UUDRR?oc=5</link>
+      <guid isPermaLink="false">2d71f4190d46d09c05728340</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-08 17:00
+CISA、Cisco製ファイアウォールのゼロデイ脆弱性に緊急パッチを指示 eSecurity Planet</description>
+      <pubDate>Thu, 10 Dec 2026 08:15:26 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-10T08:15:26.174734Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-08T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
       <title>[セキュリティ] Linuxカーネルに重大な脆弱性、約21年前のコードに起因 ファイアウォール回避の恐れ - マイナビニュース</title>
       <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ba1pBMzczWHVpaGhkaTBnM1RoMlFRbGg4SGJhNnZvMkVXWV91VGZFSGJGZ2duZkpmVGFVdHVvVHYtNVFEZGxsZDAwWGlaZlNkMTFRS2N5R3pkdmo4akI3Sjk3T21IS0Zs?oc=5</link>
       <guid isPermaLink="false">00e3ffe3585d9f0ffa10cba2</guid>
@@ -102,34 +144,6 @@ ASUSルーターのセキュリティ更新：ファームウェアの確認方�
       <pubDate>Sat, 05 Dec 2026 11:50:19 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-05T11:50:19.769236Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-04T19:56:34Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5TRHVPSHNUd1pwX1U0OGNDUWFWdkxNSkxNUXdzc0Y4anJQR3BYTm9EcHZIZ2lCRGxhZW51cHlhVTJiSjIxT1RrQ2ozYjRQZXdrZmhGWlVMWEdTMmZuS05udHh4QmxwZ3V5bElzUVUxRUU4TzNYbUFteGNRaVBWa0E?oc=5</link>
-      <guid isPermaLink="false">9a8a245fb54654ff5c8e6914</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-04 13:01
-TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を Yahoo!ニュース</description>
-      <pubDate>Wed, 09 Dec 2026 05:03:13 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-09T05:03:13.221194Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-04T04:01:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVVxN0c4VVZFN3k3X1Q4c0hSWnVCdndYMzVvRE9KZldmNWNSY3NtdDhQNUdPM2dCRGczNUZSYlVya2hKNlh0Z2hTVzUwcnpHTGJUTjl5WVc0MWYyN1RVUkJHMm9RRHNxSnplcFdlZjRHUlQ5UDIwcE5ja1F4WjBlWVR0cnVOeDQ1WWJLQjdR?oc=5</link>
-      <guid isPermaLink="false">b342cf8aba78c55e2e334fa3</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-04 13:01
-TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を Yahoo!ニュース</description>
-      <pubDate>Fri, 04 Dec 2026 13:36:26 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-04T13:36:26.065239Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-04T04:01:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>

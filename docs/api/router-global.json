@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-09T18:54:08.200086Z",
+  "generated_at": "2026-12-10T08:15:25.246495Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -9,15 +9,15 @@
   "errors": [],
   "items": [
     {
-      "id": "24780df936673f9e4a065091",
-      "title": "Best Wi-Fi router deals 2026 — nab big discounts on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh routers from TP-Link, Netgear, ASUS and more - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0xpS3BGSDQ0aERtUmxRak1ad25zaGtub081aEV1LURWdEJuSEhZTW1jQVNhWWQzYWZyaDhjOGRhX184Rjl1TUtwLW8zaXkxUVR1eHlnZUo1R0E5cUo0cFREbVktWDJTNVVkeGczaGE0aFdMZWpmN1lFakFFbGxQZnQtMHZ2VVB1QUo4c1RGcld0TTFqYlpMRQ?oc=5",
-      "summary": "Best Wi-Fi router deals 2026 — nab big discounts on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh routers from TP-Link, Netgear, ASUS and more Tom's Hardware",
-      "published_at": "2026-12-03T12:05:20Z",
+      "id": "4caba5373fe340a7242e68de",
+      "title": "I tested the Gryphon Atlas Max Wi-Fi 7 mesh router — and its free, built-in security makes it a top pick for networking newbies - Tom's Guide",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wd0NmcDlqVHJBaG1XT2hYZWJTeGVZb1BlX21IckJSMFhYSGpBeG5xQ0RhX1Bkclk5RmpTY3Q3ZU5UdWdBRlhWNWwtSkVDTW8wcGxqN1RaTS1WbWlldWhSVzFjVWY1WE1HS1FoeldtckRhMVlzSVNz?oc=5",
+      "summary": "I tested the Gryphon Atlas Max Wi-Fi 7 mesh router — and its free, built-in security makes it a top pick for networking newbies Tom's Guide",
+      "published_at": "2026-12-09T15:59:27Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 22
+      "score": 19
     },
     {
       "id": "f84aa006b1168ea664e17c95",
@@ -29,6 +29,17 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 14
+    },
+    {
+      "id": "d4f11e3135bd6ffaf6e61908",
+      "title": "OpenWrt cuts security support for older router versions - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOU5SeE9LemthbHZCVFByR2xwMUlIQUN6U3FuRGpHRnNwYndNYmhNUXpYUjY1S0VybEEydDZuX2xYUjFzeG8wc0JsaVJyS0c5b1lPRzBxeW5oX0R2eWVHZmhVenFtOS1sLVgycHBvd1dfRThMU29WSjFKdnNETTAwZFNod3ZXZ29VN3o5X1AzcEVuNkptc2t1V2k5aElkMTVBeTE4ZUttdDVSMkg3SE00NFJtbGNuZG9Fc19JTXhB?oc=5",
+      "summary": "OpenWrt cuts security support for older router versions KarloBag.eu",
+      "published_at": "2026-12-09T20:10:18Z",
+      "source": "Google News US: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 13
     },
     {
       "id": "1d8d330eda31f5c03b8e262f",
@@ -58,17 +69,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmk3N0FsMC1oSjQzMUQyVFBTcXF4M0VxWW5XZDNtLW44empYYThPXzEtZEhTOWtfa0pPMWRDY29teFZHSjlXMDA0VnIyZzNhRmg1ZlhrMzZnZmNwT1hac3JqT1Y0UXZnU0NOV2Q5Rnhtc1l3MEVqTThKWmdxcjVVMFdvTWRlSFZSbVIwTXBuYWQ3azUyT19qNnB0Y2c0NXZia2pTal92cENya0xGVjMyNUkwSXNsOVNORHJjMUwzcw?oc=5",
       "summary": "MSI Roamii Wi-Fi 7 Mesh Routers Now Come With Surfshark VPN For Free Press Start Australia",
       "published_at": "2026-12-04T05:26:04Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 12
-    },
-    {
-      "id": "c161c01582fe32275d5dfeb1",
-      "title": "The Netgear Orbi 870 Series (RBE873) Tri-Band Wi-Fi 7 Mesh System is a pricey, yet superb option for any home - The AU Review",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZmlGMVNGemk4akpZQjhTSjY0SXhncEoyTXFyNUd3RWtVa0xkUkZ6MWJPZUhBa0J2eFIyUUJldDl6dG9OYWlzLWpyVEdpVC1oa1Z0WjVSZmhrUHJaMkdaNVJKUHRJVGZUcUJ2QVMybFI1dldmYnJ4V21TRnZUejVZS084eHlodkVVWFVBdHpoR0g0Zks0VlNmcUhvWUlveW5WanhtdmRBYzI3Xzg1MXNz?oc=5",
-      "summary": "The Netgear Orbi 870 Series (RBE873) Tri-Band Wi-Fi 7 Mesh System is a pricey, yet superb option for any home The AU Review",
-      "published_at": "2026-12-03T20:33:21Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
@@ -108,15 +108,15 @@
       "score": 11
     },
     {
-      "id": "1284e4eb7c52d13c8f46996b",
-      "title": "Upgrade to a Wi-Fi 7 router for cheaper with this Amazon eero Max 7 Black Friday deal - PC Guide",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOU0tWHYyUHY1cnFqazJ6NTJNcFNVcl9TU29CU29MZHVLMkxHdlVSME5XSlM1ZWZlTlcwa3dibi1oa0dnVWNvN0k5VVlvMHVuSFFpMjFUMVpORGdrTThEc2FJa0pXcVN2ZVE4d19jMU9ERVFIdXVMM216YndmVmpBUDV5RmZIYVVfa0dwN2JyVFNoU1JzUkpHZGNjblNoVmRtNU9BODJLSEJBS3M2VTZFMGE2U1VuMjQ?oc=5",
-      "summary": "Upgrade to a Wi-Fi 7 router for cheaper with this Amazon eero Max 7 Black Friday deal PC Guide",
-      "published_at": "2026-11-26T01:50:05Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "id": "fd54c2aef9b458f14a288004",
+      "title": "OpenWrt Security Support Gets Shorter - App Developer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnLW52eWtma0VJdnlmWEt0Uy1QY3gxdFdXV1VVUUZVQ3drRFl2T29seEhndFNLMGwyTzcyN1BMLWE4TVNGYi1qWEFPZ21xU1NLQ19ieXpwWEV4UGtabmRfUXdsaG1OMXdxMVpfQ0RjbzJsVjZ5X2tQVU1Qaw?oc=5",
+      "summary": "OpenWrt Security Support Gets Shorter App Developer Magazine",
+      "published_at": "2026-12-09T21:09:01Z",
+      "source": "Google News US: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 11
+      "score": 9
     }
   ]
 }
