@@ -1,15 +1,35 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-10T08:15:27.290327Z",
+  "generated_at": "2026-12-11T01:33:34.202480Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
-  "count": 4,
-  "errors": [
-    "Google News Global: network performance: HTTP Error 429: Too Many Requests"
-  ],
+  "count": 6,
+  "errors": [],
   "items": [
+    {
+      "id": "1ed7614a2f1f250216a6a14d",
+      "title": "Anova Financial Networks' Ultra-Low Latency Columbus Prediction Market Network Is Now Live - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOV8tUWJyUDI3MG9VVGhCcHZWbkhJbm5Wc3drM3FCSHRZWC1lYV9rcmxJTDlnemUzTG9uNTRXVkd6WHBzZTVEQjZJb3pyQTBJVWVQOW9URDZJTkpLN21qSXQ3cC1jMFBaQkpSc1Zic0xwQ1VnbTI0WEtGdVBTVDhSZ0lYMFo1dlRVQ3VjWU1XTjlnQmNBTFgxM21JUTJNMklUZnB1RXBDMGoyd3YzczlNS2RFLXpoRkxXVWlNSk5RVDFRVmEtXzl3T3B0dk5SZXhTRDlNbnZheXJCMlM3WXc?oc=5",
+      "summary": "Anova Financial Networks' Ultra-Low Latency Columbus Prediction Market Network Is Now Live PR Newswire",
+      "published_at": "2026-12-10T16:25:00Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "性能・障害",
+      "score": 9
+    },
+    {
+      "id": "7957d6d93eb95d9ff29834f9",
+      "title": "Internet outage among some providers not thought to be related to subsea cable - Shetland News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSFZOSlo4RzR1OEhFZlZsdU10QWcyYnVUbXk0cUpOWEY1Mkg0eU5pbkFBbFduV1dGajNLcnQ0NVBqaDl5N2ZEVEVXNGRnQW1XZVZ2WkdxdTROaVJZU2U2NElma0xfR3JhOGFpYmhBb2Y5NjJldEJ4NkViYjVwamZWX0pyZ2E?oc=5",
+      "summary": "Internet outage among some providers not thought to be related to subsea cable Shetland News",
+      "published_at": "2026-12-08T16:45:51Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "性能・障害",
+      "score": 8
+    },
     {
       "id": "8394020012848c5c2738b595",
       "title": "フート省は2023年までに、ネットワーク、システム、インターネットサービスをIPv6のみに移行する予定です。 - Vietnam.vn",
@@ -22,26 +42,26 @@
       "score": 7
     },
     {
-      "id": "b24fd42c620e387cc1c89fdc",
-      "title": "一般のネット回線で超低遅延の遠隔操作 TBS、放送技術を建設・ロボット分野へ - 電波タイムズ",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kS01tMzE2S0lnUmsyOEpDNVdKZW5Ga2QtQXQxdFFHWnlvR1Rfc2wzRWoyTHRCamRnYlkzRWJnNElpbHN2SUVaMUZqMG9zdlplZW0xS3daN210b2xVS1E?oc=5",
-      "summary": "一般のネット回線で超低遅延の遠隔操作 TBS、放送技術を建設・ロボット分野へ 電波タイムズ",
-      "published_at": "2026-12-05T13:01:38Z",
-      "source": "Google News JP: network outage",
-      "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "id": "f0dff40e51f673df22e29fb1",
+      "title": "Weekly Recap: Tokenized-fund lead and internet outage preparations - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQWtMZFJaZjQ4YXY4aTZSNlpVUzUyNHhNUFRreUlVcS1UeXVqVm1vOVZpNlhXeVZuZDY4ZVItY0VtZUF2QmFKaDlrUEVDQWZXNmZMRzdnMVBtQUQ0MjRScDdnWnZpNEoxYXV1dUFxY1lrYkRiaGI5RjJYa1BWaU1ZVzNMVVozLUFGUlZsMUxmZ2tsaGx6akpUa0JFUkdiRFk5dkdjSUt1dmJiS0hGajNJN2dfeHRIOVByRElwX201RnZzZ0owSmc?oc=5",
+      "summary": "Weekly Recap: Tokenized-fund lead and internet outage preparations TradingView",
+      "published_at": "2026-12-07T05:00:00Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
-      "score": 6
+      "score": 7
     },
     {
-      "id": "125956179941d37359232ee1",
-      "title": "IPv6で接続されているか簡単に確認する方法 - セレクトラ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3a2pkVVF0cDl3aEt1aDRPaURpNWtyX0R2YWlRUzQwNV92dkFPQU0tTkt6eWFpaU9wdDloMHJoNUttTGQzamprM05MYVp4SmNieDZHRXV6Z3oyUQ?oc=5",
-      "summary": "IPv6で接続されているか簡単に確認する方法 セレクトラ",
-      "published_at": "2026-12-04T08:00:00Z",
-      "source": "Google News JP: network outage",
-      "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "id": "728aba52eaf4e1fadcb23e3e",
+      "title": "National Weather Service Hit by Internet Outage Nov. 13 as Radar Keeps Working - deeparrival.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1RSX09XazBJeEFaX0trRmVLUjB0d3RjQnpnVWIySkRfSkhDWDRaWkF4NnpwMmx3a01UZ1hqb1BzZ1BLNGQ1Nm5raGd2c01fYUFZRThRUll1RWJUMDAtaEpLM2tGQzJOTjJmV1UxV3JoMG9VMFZQNnFuQ2hHOHFOM3czaGlSUk52TmdpWUFjMmZVdlRIX3RaWVkweG5HYjhyLXc?oc=5",
+      "summary": "National Weather Service Hit by Internet Outage Nov. 13 as Radar Keeps Working deeparrival.com",
+      "published_at": "2026-12-05T23:22:21Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
-      "score": 6
+      "score": 7
     },
     {
       "id": "31ffe0cbb63a4b7be3ed175f",

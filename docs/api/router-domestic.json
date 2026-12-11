@@ -1,13 +1,24 @@
 {
   "title": "国内ルーター市場ニュース",
   "description": "日本国内向けに、Wi-Fiルーター、ホームルーター、メッシュWi-Fi、ゲーミングルーター、ルーター製品・レビュー・価格関連ニュースを集約します。",
-  "generated_at": "2026-12-10T08:15:24.281927Z",
+  "generated_at": "2026-12-11T01:33:30.064619Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-domestic.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-domestic.json",
   "count": 8,
   "errors": [],
   "items": [
+    {
+      "id": "c66c348e0b541882cf27ad29",
+      "title": "【徹底比較】ASUSのメッシュWi-Fiルーターのおすすめ人気ランキング【2026年12月】 - マイベスト",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBhNlRSZXJKdkMxWWNRNThmdVZPaTVWTWlpLW5IVG10YmpsMzlISlNEdnlNTV9RdkYxY2xwUHJn?oc=5",
+      "summary": "【徹底比較】ASUSのメッシュWi-Fiルーターのおすすめ人気ランキング【2026年12月】 マイベスト",
+      "published_at": "2026-12-07T15:00:00Z",
+      "source": "Google News JP: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 16
+    },
     {
       "id": "eb3d97c26ce84545bf69556d",
       "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7（BCN） - Yahoo!ニュース",
@@ -20,21 +31,10 @@
       "score": 16
     },
     {
-      "id": "862c5a793260aada227a091e",
-      "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 - BCN Retail",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83RDRGTldrV2VpVmJueUJ6eEFtblNqajJrS0syeVFWLUJVa21lc3UzdVdYS0pKUnlsRmlwYlBwODVrQW5vbHBQcHZ6aEVxZndDcmNPcHU4QzJIVWcyeGdGZGRTMUYyYzFnSDhETXRXSVp4UV90NGVyZTZ3?oc=5",
-      "summary": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 BCN Retail",
-      "published_at": "2026-12-07T03:00:00Z",
-      "source": "Google News JP: router vendors",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 16
-    },
-    {
-      "id": "d27164718e4eb2a26f1d20f8",
-      "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 - BCN Retail",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPREtwU250Y296TWVPQUdlZnpfdTlGeGtRaWdiR3FtcGJ2OFdOX19wTFdxUzgyVkgwUF9kd2VvN1pzVk4yWWY1bU5LXzYtRUJpeVBBWXoyX245bW4xRU1GZHhJYnFVYWhDQTdMVGYySnp3N2xjd1R3ckd6UzBvampMcEp4VUU?oc=5",
-      "summary": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 BCN Retail",
+      "id": "0d15c5b041e2a0fa22214d96",
+      "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 (BCN) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1gxVGF2ME8xdEZVVGpab2NBcDBldl84VGpZX3VzcVRrN2dxQVdpd0hCRmNycGNrVld2WWh0VkJ4MWs1RlRPVkhDZmFkd2JFdHQ3WmJJNjl5RkV4QS0yTjdjbURST1BRU0JibEZKYlo5cGdNQnNicjhoU2VHa29WQzdDanVWUTJ5VDA3NC1n?oc=5",
+      "summary": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 (BCN) Yahoo!ニュース",
       "published_at": "2026-12-07T03:00:00Z",
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
@@ -53,22 +53,22 @@
       "score": 15
     },
     {
-      "id": "6ab8bef61b0b46f007fc2955",
-      "title": "どれもコスパ優秀なTP-LinkのWi-Fi 7ルーター、自宅回線と広さから最適モデルを選ぼう！[Sponsored] - INTERNET Watch",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lcHNBZVlzdHk4S05idzl1MEJINDNwQ0pHTnluRFZBQUpvNFFfTkpLUHY3UGpkV2F4Y3NUMHJVaEh0Z3BqaEdaYXVKVER6bEE0SDgtd2lpNEVSalFwOV9kT2Y4VFZHajRIOTVuVDRaZmFENFJ3bDFj?oc=5",
-      "summary": "どれもコスパ優秀なTP-LinkのWi-Fi 7ルーター、自宅回線と広さから最適モデルを選ぼう！[Sponsored] INTERNET Watch",
-      "published_at": "2026-12-09T21:00:00Z",
+      "id": "5b1d97c990feb93a5f1d8c78",
+      "title": "27%引き！Wi-Fi 7対応トラベルルーター「ASUS RT-BE3600 Go」【Amazon タイムセール】 - Jetstream",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU21yOGwyRHdiWXMwcDUxbUhnTUFYRXVobXZEaWl5OThDSFJUUmkxVTl4VXpxUEpjeVlDdVlXV3U2VVRXM1RmYmN3Q1RLeGVIcUVqTWpJcmtOcTdRNUFnU015cFVuNUkzS19WdlNtY3BNbHVnOUIwdXhKeDZtTndvWm5kZw?oc=5",
+      "summary": "27%引き！Wi-Fi 7対応トラベルルーター「ASUS RT-BE3600 Go」【Amazon タイムセール】 Jetstream",
+      "published_at": "2026-12-10T22:12:08Z",
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
       "score": 13
     },
     {
-      "id": "6708ba7ee7c14de932d3b924",
-      "title": "最終日！Wi-Fi 7対応トラベルルーター「ASUS RT-BE3600 Go」27%引き【Amazon ブラックフライデー】 - Jetstream",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWlg3X2xKem1VdFA1X3VsRGE0R2gyaVk2LWFzd0JISGxKOWVKeF91NmZMMmR3MG9Eak0yWnFrX1Voa1ZKLTdlT1MxX1NoSS1VaDdCUURfakhfYVp3RGk2bTN2VFVwX3B1RmFBa3FwNTZCSVFGRGNkM016a1kxTGwya3VyVnR5YzZKeVFXWkM3T28?oc=5",
-      "summary": "最終日！Wi-Fi 7対応トラベルルーター「ASUS RT-BE3600 Go」27%引き【Amazon ブラックフライデー】 Jetstream",
-      "published_at": "2026-12-07T10:53:16Z",
+      "id": "6ab8bef61b0b46f007fc2955",
+      "title": "どれもコスパ優秀なTP-LinkのWi-Fi 7ルーター、自宅回線と広さから最適モデルを選ぼう！[Sponsored] - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lcHNBZVlzdHk4S05idzl1MEJINDNwQ0pHTnluRFZBQUpvNFFfTkpLUHY3UGpkV2F4Y3NUMHJVaEh0Z3BqaEdaYXVKVER6bEE0SDgtd2lpNEVSalFwOV9kT2Y4VFZHajRIOTVuVDRaZmFENFJ3bDFj?oc=5",
+      "summary": "どれもコスパ優秀なTP-LinkのWi-Fi 7ルーター、自宅回線と広さから最適モデルを選ぼう！[Sponsored] INTERNET Watch",
+      "published_at": "2026-12-09T21:00:00Z",
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
@@ -83,7 +83,7 @@
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
-      "score": 12
+      "score": 11
     },
     {
       "id": "e45e62f68a181aa91282d034",
@@ -94,7 +94,7 @@
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
-      "score": 12
+      "score": 11
     }
   ]
 }
