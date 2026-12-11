@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:33:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:07:35 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] WatchGuard Firebox・System Managerに46件の脆弱性、最大CVSS 9.9（CVE-2026-142511） 認証回避やVPN経由のRCE、旧型機器は修正版に注意|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</title>
@@ -36,6 +36,20 @@ WatchGuard Firebox・System Managerに46件の脆弱性、最大CVSS 9.9（CVE-2
       <category>セキュリティ</category>
     </item>
     <item>
+      <title>[セキュリティ] 広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能 - GIGAZINE</title>
+      <link>https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneDJVb2s0SGgtZk5LY1RWYzdCVUNFLUNCazR4QUo0dG5xNlBvVUIzaGZuck82RTVxS1U2TEI3a2tDMFpiRVp3cm1GQW01NzVFY2hZckpPSTBJYzQ?oc=5</link>
+      <guid isPermaLink="false">46363e480d28304e03e8ccdf</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-07 09:00
+広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能 GIGAZINE</description>
+      <pubDate>Fri, 11 Dec 2026 17:07:35 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-11T17:07:35.943084Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-07T00:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
       <title>[セキュリティ] Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」、IPv6経由でファイアウォールを回避される恐れ CVSS 9.1、RHELやUbuntuなどに影響|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</title>
       <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1l3NlB3dGdDSkJmdjRTWFdDY3NPWGxtU2xtNnVIWmFfZ2YwX29BNEtOS3NIYVNLYXNPRnkwaENzQ2Vyc0RId3ZsN1VQVWJWRlhLZGROcE9sVmozSW1YVXJHeTNtVklKVWdEYjZ1NWVGZGlGNWZCSEpSSk5CbTdIUGEyUEgwY1lWRXJFR2RmdUN3Nko3NEJWNnJFSGFjZlRLRHhv?oc=5</link>
       <guid isPermaLink="false">3d67dfbc96feab7443d34118</guid>
@@ -46,20 +60,6 @@ Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」�
       <pubDate>Mon, 07 Dec 2026 00:39:14 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-07T00:39:14.620092Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-06T23:00:39Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] ランサムウェア集団がGlobalProtect VPNの脆弱性を悪用――確認すべき点 - eSecurity Planet</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0JWeWdsc1FudjVwa2JlanlkYzVraUZVdkJ0RURYTGQ1XzJOSk41RjZiOFBhajBoQUowS3VmdndYN3hHUkcxNm02cmVFVkhMVzczaVEyT051ODByaENDYXRFdmhHZmg3ZjlBMkx1TUNSdFJ5QXN0eUlRTUV6S0NMYjE1ejltOFROQldOZkxn?oc=5</link>
-      <guid isPermaLink="false">c3c954e8bd6dee3e4d2c90d1</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-05 17:00
-ランサムウェア集団がGlobalProtect VPNの脆弱性を悪用――確認すべき点 eSecurity Planet</description>
-      <pubDate>Sun, 06 Dec 2026 01:53:30 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-06T01:53:30.147552Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-05T08:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -92,20 +92,6 @@ CISA、Cisco製ファイアウォールのゼロデイ脆弱性に緊急パッ�
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] Linuxカーネルに重大な脆弱性、約21年前のコードに起因 ファイアウォール回避の恐れ - マイナビニュース</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Ba1pBMzczWHVpaGhkaTBnM1RoMlFRbGg4SGJhNnZvMkVXWV91VGZFSGJGZ2duZkpmVGFVdHVvVHYtNVFEZGxsZDAwWGlaZlNkMTFRS2N5R3pkdmo4akI3Sjk3T21IS0Zs?oc=5</link>
-      <guid isPermaLink="false">00e3ffe3585d9f0ffa10cba2</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-07 09:13
-Linuxカーネルに重大な脆弱性、約21年前のコードに起因 ファイアウォール回避の恐れ マイナビニュース</description>
-      <pubDate>Mon, 07 Dec 2026 00:39:14 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-07T00:39:14.620092Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-07T00:13:06Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
       <title>[セキュリティ] Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 - eSecurity Planet</title>
       <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZTnZyU3hCbmVGbXJTQWhRSmtDZ3dKRE5ZV2hzOC1nU21FSndkTjlPNEdvU3ZvcmZDb3hKTEJya3NxMVJIT2F6aWY1Q1FwOG1kbWNvNFRRWjU2MlZ4Rms5a0ZEM21RRVhnNF9HM21CaWU2ZnEySVltMGhvMl93RW8?oc=5</link>
       <guid isPermaLink="false">897e1b169f3a1c6383a15014</guid>
@@ -130,20 +116,6 @@ ASUSルーターのセキュリティ更新：ファームウェアの確認方�
       <pubDate>Sat, 05 Dec 2026 11:50:19 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-05T11:50:19.769236Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-04T19:56:34Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOZVVxN0c4VVZFN3k3X1Q4c0hSWnVCdndYMzVvRE9KZldmNWNSY3NtdDhQNUdPM2dCRGczNUZSYlVya2hKNlh0Z2hTVzUwcnpHTGJUTjl5WVc0MWYyN1RVUkJHMm9RRHNxSnplcFdlZjRHUlQ5UDIwcE5ja1F4WjBlWVR0cnVOeDQ1WWJLQjdR?oc=5</link>
-      <guid isPermaLink="false">b342cf8aba78c55e2e334fa3</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-04 13:01
-TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を Yahoo!ニュース</description>
-      <pubDate>Fri, 11 Dec 2026 01:33:32 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-11T01:33:32.843635Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-04T04:01:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>

@@ -1,7 +1,7 @@
 {
   "title": "国内ルーター市場ニュース",
   "description": "日本国内向けに、Wi-Fiルーター、ホームルーター、メッシュWi-Fi、ゲーミングルーター、ルーター製品・レビュー・価格関連ニュースを集約します。",
-  "generated_at": "2026-12-11T01:33:30.064619Z",
+  "generated_at": "2026-12-11T17:07:33.777902Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-domestic.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-domestic.json",
@@ -42,17 +42,6 @@
       "score": 16
     },
     {
-      "id": "5e398ed97dd91c646ed32352",
-      "title": "NEC「Aterm」のWi-Fiルーターが安い！Amazonブラックフライデー Wi-Fi 7対応の「AM-7200D8BE」は3万1000円 - INTERNET Watch",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xNlZINEt1VFN0eW1hMHdLNWVJUURlbllRX3lVWnpId3VfcHhaVk16UHVVVXZ3Um0wcDAzTFFOS2VjWG1rT0o3RXVZYlY3NWpPOEVOeTA5WmpYQlg3QVVCdGlra2tXci1NbGdxLVM5OGI?oc=5",
-      "summary": "NEC「Aterm」のWi-Fiルーターが安い！Amazonブラックフライデー Wi-Fi 7対応の「AM-7200D8BE」は3万1000円 INTERNET Watch",
-      "published_at": "2026-11-27T08:00:00Z",
-      "source": "Google News JP: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 15
-    },
-    {
       "id": "5b1d97c990feb93a5f1d8c78",
       "title": "27%引き！Wi-Fi 7対応トラベルルーター「ASUS RT-BE3600 Go」【Amazon タイムセール】 - Jetstream",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU21yOGwyRHdiWXMwcDUxbUhnTUFYRXVobXZEaWl5OThDSFJUUmkxVTl4VXpxUEpjeVlDdVlXV3U2VVRXM1RmYmN3Q1RLeGVIcUVqTWpJcmtOcTdRNUFnU015cFVuNUkzS19WdlNtY3BNbHVnOUIwdXhKeDZtTndvWm5kZw?oc=5",
@@ -75,26 +64,37 @@
       "score": 12
     },
     {
-      "id": "af3f244531bca923f3598294",
-      "title": "15％オフ！ バッファローの2.5Gbps対応Wi-Fi 7ルーターがブラックフライデーでお得（GetNavi web） - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOekJrOTcyLVlKU3EzQnFtaTZzLTZmaGZIZXRSOHNYY0lUSUcwV0FoLWRsNDFtLW5ieDhEdXpNelVTZm9STy01cC1VMEpQdmlRYlNMVjlKTUUzcVliY2ZSX0JyM1RCRUxHRHVmeGItVlZ3dXdPaUZXQU9TR1lpVGptenNoTnpRcDhaMlEtSUpIUEgyQQ?oc=5",
-      "summary": "15％オフ！ バッファローの2.5Gbps対応Wi-Fi 7ルーターがブラックフライデーでお得（GetNavi web） ｄメニューニュース",
-      "published_at": "2026-12-07T08:45:00Z",
+      "id": "8b7e60c52cb24fe98aa51174",
+      "title": "バッファロー、1536台同時接続可能な法人向けWi-Fi 7アクセスポイント「WAPM-BETRA」の無料モニターキャンペーン - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdHNHUVZaRVRTRjFlbDJPVWdvdzQ0bk5jUHROSnBobFcycmhTMm05eTQtRmxIOEk0dUVpVTUyb3RxSGtwNXczbFhvcnJVR3J3VjJIUEZ5REVtQlpBY2FDR1E0ODdUMVFJLUd5bjJLS0JqN1lYUExyaVJJZnlqUnlOZ0JpVzhxMGZOY0FZdUNn?oc=5",
+      "summary": "バッファロー、1536台同時接続可能な法人向けWi-Fi 7アクセスポイント「WAPM-BETRA」の無料モニターキャンペーン Yahoo!ニュース",
+      "published_at": "2026-12-03T23:53:15Z",
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
-      "score": 11
+      "score": 10
     },
     {
-      "id": "e45e62f68a181aa91282d034",
-      "title": "15％オフ！ バッファローの2.5Gbps対応Wi-Fi 7ルーターがブラックフライデーでお得 - GetNavi web",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxUGItM3FjSzRzTzBOMlZYVDBwU2FxV2JXQmhteG5WeXhkME5sYlY5Z1c3SnQ1ZG9nSDM4R1hfQmFkcFRBQTVOQnRVVQ?oc=5",
-      "summary": "15％オフ！ バッファローの2.5Gbps対応Wi-Fi 7ルーターがブラックフライデーでお得 GetNavi web",
-      "published_at": "2026-12-07T08:28:00Z",
+      "id": "6132af9ab46478d3f7fde099",
+      "title": "バッファロー、1536台同時接続可能な法人向けWi-Fi 7アクセスポイント「WAPM-BETRA」の無料モニターキャンペーン - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sSkNVUFpCUWVKSTdhUE11YzJoR0g4V3Zzek5Pdld4OGE3czJHSmFMTXp3SWpkX2dFSTBvZzZpZEZ1TXg1cGFNN1FraHBfajM4UGI3YXNOaFAyMDUwSVRVZ0tITnRCdkJFU1Fj?oc=5",
+      "summary": "バッファロー、1536台同時接続可能な法人向けWi-Fi 7アクセスポイント「WAPM-BETRA」の無料モニターキャンペーン INTERNET Watch",
+      "published_at": "2026-12-03T23:30:00Z",
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
-      "score": 11
+      "score": 10
+    },
+    {
+      "id": "4169d9b7e3060fc865aacbd4",
+      "title": "早くも「Wi-Fi 8」ルーターが国内に TP-Linkが1月発売 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaXdnWkZyYjZBa2ZSMEpxa1oyZFEtSm15WlN0STlmMS10WXh1aV9Lek1tSmlIdlpVX3FUYmZXMXl4b0xWUzlsY3pSYjhaU0lyVDdvbG9OaUpSTlc3Wk5mVmVEWnBlNk1nTzVGSTBJdkszdXlDTlUwY0RMVWtsSDZFRTF2bmhrczFIWHZQRElR?oc=5",
+      "summary": "早くも「Wi-Fi 8」ルーターが国内に TP-Linkが1月発売 Yahoo!ニュース",
+      "published_at": "2026-12-03T08:33:20Z",
+      "source": "Google News JP: router vendors",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 10
     }
   ]
 }
