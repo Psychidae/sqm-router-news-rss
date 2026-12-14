@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 13:52:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:59:53 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] WatchGuard Firebox・System Managerに46件の脆弱性、最大CVSS 9.9（CVE-2026-142511） 認証回避やVPN経由のRCE、旧型機器は修正版に注意|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</title>
@@ -22,6 +22,20 @@ WatchGuard Firebox・System Managerに46件の脆弱性、最大CVSS 9.9（CVE-2
       <category>セキュリティ</category>
     </item>
     <item>
+      <title>[セキュリティ] MediaTekの脆弱性でAsus、TP-Link、XiaomiのルーターにパスワードなしでWi-Fi接続可能 - Pasquale Pillitteri</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjlESnZkRWJqRFg0S1lwa2J5dG94T0tZSWg2bU5hSGVuMHl6cFpfLVl6dWtnMVJvQUN1cmN5dDZMZTBUN2lBbjlBSjdsZ1FPT1N4QjlWQlltb2hZOHlWRGpDdUtWZTV6b3hjOUp2bzFiQ2UtMlhkSWNUd24tSzNscXNyaDlmVTlYTS1BVlNVY0NQSmhB?oc=5</link>
+      <guid isPermaLink="false">2a8cc3f795ab6a08c047ce0f</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-13 23:23
+MediaTekの脆弱性でAsus、TP-Link、XiaomiのルーターにパスワードなしでWi-Fi接続可能 Pasquale Pillitteri</description>
+      <pubDate>Mon, 14 Dec 2026 04:59:53 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-14T04:59:53.161227Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-13T14:23:47Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
       <title>[セキュリティ] 同志社大、3万人規模の全学ネット刷新 Wi-Fi 7と簡易SIEMでセキュリティ強化 - BigGo ファイナンス</title>
       <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE8wZHV5UURubDJCOEZqaDZVTzh1ck1LNHB2eXlxZU1vaFNLLWdqaGJuZVhiRXhYYjU2UUJXSHJ6aGZPVEpTYVhEMGhhRFRJSXdZRmVCUDI2Rk5CT0JhNkkwWDFNMms2UV9MTFRMY2hoRzRFeVZU?oc=5</link>
       <guid isPermaLink="false">b530e25224280f0f5a3c8211</guid>
@@ -32,62 +46,6 @@ WatchGuard Firebox・System Managerに46件の脆弱性、最大CVSS 9.9（CVE-2
       <pubDate>Wed, 09 Dec 2026 18:54:09 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-09T18:54:09.347151Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-09T08:55:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」、IPv6経由でファイアウォールを回避される恐れ CVSS 9.1、RHELやUbuntuなどに影響|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1l3NlB3dGdDSkJmdjRTWFdDY3NPWGxtU2xtNnVIWmFfZ2YwX29BNEtOS3NIYVNLYXNPRnkwaENzQ2Vyc0RId3ZsN1VQVWJWRlhLZGROcE9sVmozSW1YVXJHeTNtVklKVWdEYjZ1NWVGZGlGNWZCSEpSSk5CbTdIUGEyUEgwY1lWRXJFR2RmdUN3Nko3NEJWNnJFSGFjZlRLRHhv?oc=5</link>
-      <guid isPermaLink="false">3d67dfbc96feab7443d34118</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-07 08:00
-Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」、IPv6経由でファイアウォールを回避される恐れ CVSS 9.1、RHELやUbuntuなどに影響|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ</description>
-      <pubDate>Mon, 07 Dec 2026 00:39:14 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-07T00:39:14.620092Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-06T23:00:39Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] Palo Alto Networksのファイアウォールのゼロデイ脆弱性、実際の攻撃で悪用 - eSecurity Planet</title>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxOdzc2NVIwM2xxSUE2MjJDR21tdWZLZ3dTbENrakRlTjNBeFBWcUVLd3E4RkV6WndEQkdPS2xiSnAtQzNkUm40dzhCNEdxbTNkdUJNUnhrZ3lyVDFMbHBCZlpNV3B4M1k1R0RoQURJZ1dOcTlTQUJmWm96cnJPQmJ2ZGZxcVhieG9laFNmakVUUkNuYTBxaVFuZ3R3cWpSbWV0VVdQVENNZ1Ayem9adWNhOQ?oc=5</link>
-      <guid isPermaLink="false">5b05dd4e23405a658570147b</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-11 20:48
-Palo Alto Networksのファイアウォールのゼロデイ脆弱性、実際の攻撃で悪用 eSecurity Planet</description>
-      <pubDate>Sat, 12 Dec 2026 08:43:47 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-12T08:43:47.782107Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-11T11:48:28Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] CVE-2026-0342: PAN-OS SAMLサービス拒否の脆弱性 - SOC Prime</title>
-      <link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnBEbzZLMm9hWEEyX2tXMkZpcm1UVExacjFOUEd4UEJMS3huQkw3UzRBQXg1ak9WYjZzclY0dFN0c1hxS0tsZ1c4LWs2WVkzNzkzdWtlMFNIdElyNU0xaUZHZzhna1g4NzEyay1aNlVrbFhHS0RUV2NrNXVRcGptOGVmTTRkS1NmX2FWdkJKRUVGRWVRV05lV2dTU01wMERIaFI3RkgxTzFFajExRWVVM2tYYkQ2WWVlaXdyQVRNN2RrRjZWOWsxX2VfckNaQ1NKcExHQ3hsa2RMaDNS?oc=5</link>
-      <guid isPermaLink="false">30204db11262423b23fa761c</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-10 22:23
-CVE-2026-0342: PAN-OS SAMLサービス拒否の脆弱性 SOC Prime</description>
-      <pubDate>Sun, 13 Dec 2026 13:52:20 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-13T13:52:20.630616Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-10T13:23:20Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] CISA、Cisco製ファイアウォールのゼロデイ脆弱性に緊急パッチを指示 - eSecurity Planet</title>
-      <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxQMUZXbEVicDQ1bWliWDJRdWlnaWNrd3pMVGVVVHlTQ0hfaEFURkMteGNHZl9VVk5tQWp2RTBZc2gydTRBY2VQdWpJUVNUSF9IT3B2ZDBuQWNvTUlzU0dORWpSMUR3UTNnT1NkalM5WjREcE16OGJONUdKaEgyeE9UUDRR?oc=5</link>
-      <guid isPermaLink="false">2d71f4190d46d09c05728340</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-10 18:20
-CISA、Cisco製ファイアウォールのゼロデイ脆弱性に緊急パッチを指示 eSecurity Planet</description>
-      <pubDate>Thu, 10 Dec 2026 08:15:26 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-10T08:15:26.174734Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-10T09:20:50Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
