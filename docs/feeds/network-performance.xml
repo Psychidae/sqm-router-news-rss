@@ -5,8 +5,22 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:59:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:26:46 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
+    <item>
+      <title>[性能・障害] Broome County DMV Mobile Unit Closed Due to Unforeseen Internet Outage - wicz.com</title>
+      <link>https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWHpHUGhBZE5JMllXRVZXQUpmcVFBanhFU2xTcXlTenREUnNxbTZ1VXJVNXhvQkcyUzVHUnpUTFFkV3ZPZlBsM29WdTNSYVZhQTZZMlpOcXp1QWZzbldHalJLamVrRFJLWGJKQWlHVHdyRlV5ZGdYUEMtY3BoS1JHTVVzc3FMSG5mamdZTjJNbG03VHg5X0VucVJMaHpPM2pidGl2SnBsVWFTUEhMNkprY0kwcTRETUpwRmkwa2dhRFhRTldBZ0Rwa0ZkZDVOUVZtUGk2OGdNRjBqVkdKWDQw?oc=5</link>
+      <guid isPermaLink="false">59fe3479b8cac3ceac51fd1c</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-14 22:54
+Broome County DMV Mobile Unit Closed Due to Unforeseen Internet Outage wicz.com</description>
+      <pubDate>Mon, 14 Dec 2026 22:26:46 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-14T22:26:46.839776Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-14T13:54:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
     <item>
       <title>[性能・障害] This outdoor router could save your small business from its next internet outage - ZDNET</title>
       <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDRrWWtSMDIzRlhUbXVGWHI4N0ZzTU9Da0htXzhpZ0tGSUliZWpSUUtRTEtMeEtQSW9QOVI1dzRpdFJaVFhDZnlGTUdDS0VESFlCX2pjblNleE9zZzNTcWMwdVI5cTFGNGtOYlVleVdTNUdrV0tCWEpsZWItTTVqTVV5T2hpUlE1LW80VjNn?oc=5</link>
@@ -32,34 +46,6 @@ Anova Financial Networks' Ultra-Low Latency Columbus Prediction Market Network I
       <pubDate>Sun, 13 Dec 2026 00:33:32 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-13T00:33:32.164420Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-10T16:25:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Internet outage among some providers not thought to be related to subsea cable - Shetland News</title>
-      <link>https://news.google.com/rss/articles/CBMihAFBVV95cUxOSFZOSlo4RzR1OEhFZlZsdU10QWcyYnVUbXk0cUpOWEY1Mkg0eU5pbkFBbFduV1dGajNLcnQ0NVBqaDl5N2ZEVEVXNGRnQW1XZVZ2WkdxdTROaVJZU2U2NElma0xfR3JhOGFpYmhBb2Y5NjJldEJ4NkViYjVwamZWX0pyZ2E?oc=5</link>
-      <guid isPermaLink="false">7957d6d93eb95d9ff29834f9</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-09 01:45
-Internet outage among some providers not thought to be related to subsea cable Shetland News</description>
-      <pubDate>Fri, 11 Dec 2026 01:33:34 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-11T01:33:34.202090Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-08T16:45:51Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Weekly Recap: Tokenized-fund lead and internet outage preparations - TradingView</title>
-      <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxQQWtMZFJaZjQ4YXY4aTZSNlpVUzUyNHhNUFRreUlVcS1UeXVqVm1vOVZpNlhXeVZuZDY4ZVItY0VtZUF2QmFKaDlrUEVDQWZXNmZMRzdnMVBtQUQ0MjRScDdnWnZpNEoxYXV1dUFxY1lrYkRiaGI5RjJYa1BWaU1ZVzNMVVozLUFGUlZsMUxmZ2tsaGx6akpUa0JFUkdiRFk5dkdjSUt1dmJiS0hGajNJN2dfeHRIOVByRElwX201RnZzZ0owSmc?oc=5</link>
-      <guid isPermaLink="false">f0dff40e51f673df22e29fb1</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-07 14:00
-Weekly Recap: Tokenized-fund lead and internet outage preparations TradingView</description>
-      <pubDate>Fri, 11 Dec 2026 01:33:34 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-11T01:33:34.202090Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-07T05:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>

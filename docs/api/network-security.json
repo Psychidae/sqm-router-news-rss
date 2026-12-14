@@ -1,11 +1,11 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-14T04:59:53.161695Z",
+  "generated_at": "2026-12-14T22:26:45.160741Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
-  "count": 4,
+  "count": 7,
   "errors": [],
   "items": [
     {
@@ -20,6 +20,17 @@
       "score": 16
     },
     {
+      "id": "de32839f8006abf2389a00cd",
+      "title": "パスワードなしでWi-Fiにアクセスできる脆弱性が発見されました。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWEdPZDNfQ2ZIUU1tTTRWaTY0emZ2NnRtVzlLUk1YRXRtSWZ3QzJiWFh2eWN0UTBITWt2aGhYQ3RKS1VxUWtfTjRhU2ZXcnU3V3FydXUySXlUbnlickV6TnFSOEcwVWJ3WFFJVDNaelY1NU5JdU4xdEVUSzFkdndqMlBmMFFZWWp0TWNuX0lQTQ?oc=5",
+      "summary": "パスワードなしでWi-Fiにアクセスできる脆弱性が発見されました。 Vietnam.vn",
+      "published_at": "2026-12-14T09:43:17Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 13
+    },
+    {
       "id": "2a8cc3f795ab6a08c047ce0f",
       "title": "MediaTekの脆弱性でAsus、TP-Link、XiaomiのルーターにパスワードなしでWi-Fi接続可能 - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjlESnZkRWJqRFg0S1lwa2J5dG94T0tZSWg2bU5hSGVuMHl6cFpfLVl6dWtnMVJvQUN1cmN5dDZMZTBUN2lBbjlBSjdsZ1FPT1N4QjlWQlltb2hZOHlWRGpDdUtWZTV6b3hjOUp2bzFiQ2UtMlhkSWNUd24tSzNscXNyaDlmVTlYTS1BVlNVY0NQSmhB?oc=5",
@@ -28,7 +39,7 @@
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 13
+      "score": 12
     },
     {
       "id": "b530e25224280f0f5a3c8211",
@@ -40,6 +51,28 @@
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
       "score": 11
+    },
+    {
+      "id": "5cd7c74bc7547d614b22c99e",
+      "title": "【脆弱性速報】TRENDnet TEW-635BRMルーターほか1件 ― 管理画面を外に開けず買い替えを検討（2026年12月14日） - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1maWQ5SThxUEpqRWJxQjBZUE0tdU9TTDZJNGdVVkdSVU5Cb0lDcnVGRlVZMkEzRG5wWWpJ?oc=5",
+      "summary": "【脆弱性速報】TRENDnet TEW-635BRMルーターほか1件 ― 管理画面を外に開けず買い替えを検討（2026年12月14日） Howl.Link",
+      "published_at": "2026-12-14T14:19:05Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 8
+    },
+    {
+      "id": "30204db11262423b23fa761c",
+      "title": "CVE-2026-0342: PAN-OS SAMLサービス拒否の脆弱性 - SOC Prime",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnBEbzZLMm9hWEEyX2tXMkZpcm1UVExacjFOUEd4UEJMS3huQkw3UzRBQXg1ak9WYjZzclY0dFN0c1hxS0tsZ1c4LWs2WVkzNzkzdWtlMFNIdElyNU0xaUZHZzhna1g4NzEyay1aNlVrbFhHS0RUV2NrNXVRcGptOGVmTTRkS1NmX2FWdkJKRUVGRWVRV05lV2dTU01wMERIaFI3RkgxTzFFajExRWVVM2tYYkQ2WWVlaXdyQVRNN2RrRjZWOWsxX2VfckNaQ1NKcExHQ3hsa2RMaDNS?oc=5",
+      "summary": "CVE-2026-0342: PAN-OS SAMLサービス拒否の脆弱性 SOC Prime",
+      "published_at": "2026-12-10T13:23:20Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 6
     },
     {
       "id": "72d0762f583720c8ed1023fa",
