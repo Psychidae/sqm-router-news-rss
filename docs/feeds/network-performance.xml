@@ -5,19 +5,61 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:26:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:41:40 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
-      <title>[性能・障害] Broome County DMV Mobile Unit Closed Due to Unforeseen Internet Outage - wicz.com</title>
-      <link>https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWHpHUGhBZE5JMllXRVZXQUpmcVFBanhFU2xTcXlTenREUnNxbTZ1VXJVNXhvQkcyUzVHUnpUTFFkV3ZPZlBsM29WdTNSYVZhQTZZMlpOcXp1QWZzbldHalJLamVrRFJLWGJKQWlHVHdyRlV5ZGdYUEMtY3BoS1JHTVVzc3FMSG5mamdZTjJNbG03VHg5X0VucVJMaHpPM2pidGl2SnBsVWFTUEhMNkprY0kwcTRETUpwRmkwa2dhRFhRTldBZ0Rwa0ZkZDVOUVZtUGk2OGdNRjBqVkdKWDQw?oc=5</link>
-      <guid isPermaLink="false">59fe3479b8cac3ceac51fd1c</guid>
+      <title>[性能・障害] Douglas County Schools face internet outage Tuesday - Denver Gazette</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2ItVHRlMUFWSmFNRU5IMW5VV19rM2N4eGRRNmRFanZIX0pySFplOC04MnUyQ3JYcDVEX0ZwZmN0QW1pOEgzdXVoOVVoRlltQktyNUd1Rk9aLXQ0SWNaV2J6aUlPZnQwQi1BT0FZdVFxTWJUZldseXJpdzM3TzZnTWJYMlVoRkYwMTRpYVRnZDRDcjRWZWVCNw?oc=5</link>
+      <guid isPermaLink="false">75b766bcdfe74c456ac29c20</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
-元記事日付: 2026-12-14 22:54
-Broome County DMV Mobile Unit Closed Due to Unforeseen Internet Outage wicz.com</description>
-      <pubDate>Mon, 14 Dec 2026 22:26:46 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-14T22:26:46.839776Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-14T13:54:00Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-16 02:12
+Douglas County Schools face internet outage Tuesday Denver Gazette</description>
+      <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-15T17:12:41Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] Bell internet outage affects Fort Erie, Ridgeway and beyond - Fort Erie Radio</title>
+      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG1hWUhnbHlrdVlWaGROa1JHQkVTczFnNUFQMHJkZ0ZlODYzNzdEN3VDVkJqalNxczhfUEhaN2xJRlp6dk54RGQxYkxvQVM1MURMMTRkMnNJZjZNRnZYM1Atam5iNkJuS0FMUjVtOTh3dnRpdTBmOGJhcFd1S19wd3MwX3A2aVVVYUV4bw?oc=5</link>
+      <guid isPermaLink="false">71ceb857c8741d6a69146b90</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-16 02:12
+Bell internet outage affects Fort Erie, Ridgeway and beyond Fort Erie Radio</description>
+      <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-15T17:12:36Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] Bell Restores Niagara Internet Outage After Cable Theft - iPhone in Canada</title>
+      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxQNko3VTJVRzRNeUhXcEhHc2Nxd1VFb0Z0QUFBc3p3M29ZbEtZRXlTMW9lblJNZXJCQVFSVnFFWlZmc1RvSU9tb1dsQmd3dnJTRlVnRm5iN0paREFqMjN4VmlpNnc3QmxlalpnejEzXzAyWVhfUUtBTTJ3OXY1N2d6enctTQ?oc=5</link>
+      <guid isPermaLink="false">a55401ba6e9fed53c4260b20</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-16 01:50
+Bell Restores Niagara Internet Outage After Cable Theft iPhone in Canada</description>
+      <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-15T16:50:37Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] Douglas County Schools face internet outage Tuesday - 9News</title>
+      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVVpdW4zaS03dHlDQ2FjWUs1ak11U3VPMXZSbDdjNEVsMHlfXzFseUVhdHZUNE5zQjlKR04teW5zelAwdEFxNEMzSTktUmVWM2Q0Ykg1dWhnZXcyOUo4ZUZkbUxtUGlqLTdubzRMYXVIWjhsSXdDeWdxRF9TZUdCSVhxd3dxbTN3YVRPZWQ5bkpaUjhnSkY4WkFEZFVyTzVWeTVuTWQ5ZUgyRkNiT1E5MG9mZGRQdHVhMXdnXzJVZ00?oc=5</link>
+      <guid isPermaLink="false">ce6f17ba1d71a307e2c32a87</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-16 01:15
+Douglas County Schools face internet outage Tuesday 9News</description>
+      <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-15T16:15:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
@@ -36,15 +78,15 @@ This outdoor router could save your small business from its next internet outage
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] Anova Financial Networks' Ultra-Low Latency Columbus Prediction Market Network Is Now Live - Yahoo Finance</title>
-      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNZmRVN2R0djV0Qkg2WG4wYVAwMXlpcmJ0YTRIU1JGOEtsb2RqN25JeDN6MDhKbXoxWVFCZnUyOTNoLTI2TzI5eTc3aURIUUdRbnRiYjBEOHBPWnNZZUI0N3dzaFdiaW1rZm12dU9FZWNRMXZwbWlHOXBsalA5SFgtQnktd3F1eTBzZmFjTkxiOFZxcFhoMDVkLUNrYWw5TE1nbnc?oc=5</link>
-      <guid isPermaLink="false">40958241bd0d7c0ff406c933</guid>
+      <title>[性能・障害] Anova Financial Networks' Ultra-Low Latency Columbus Prediction Market Network Is Now Live - PR Newswire</title>
+      <link>https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOV8tUWJyUDI3MG9VVGhCcHZWbkhJbm5Wc3drM3FCSHRZWC1lYV9rcmxJTDlnemUzTG9uNTRXVkd6WHBzZTVEQjZJb3pyQTBJVWVQOW9URDZJTkpLN21qSXQ3cC1jMFBaQkpSc1Zic0xwQ1VnbTI0WEtGdVBTVDhSZ0lYMFo1dlRVQ3VjWU1XTjlnQmNBTFgxM21JUTJNMklUZnB1RXBDMGoyd3YzczlNS2RFLXpoRkxXVWlNSk5RVDFRVmEtXzl3T3B0dk5SZXhTRDlNbnZheXJCMlM3WXc?oc=5</link>
+      <guid isPermaLink="false">1ed7614a2f1f250216a6a14d</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
 元記事日付: 2026-12-11 01:25
-Anova Financial Networks' Ultra-Low Latency Columbus Prediction Market Network Is Now Live Yahoo Finance</description>
-      <pubDate>Sun, 13 Dec 2026 00:33:32 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-13T00:33:32.164420Z</sqm:firstSeenDate>
+Anova Financial Networks' Ultra-Low Latency Columbus Prediction Market Network Is Now Live PR Newswire</description>
+      <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-10T16:25:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
@@ -60,20 +102,6 @@ IPv6で接続されているか簡単に確認する方法 セレクトラ</desc
       <pubDate>Sun, 13 Dec 2026 13:52:21 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-13T13:52:21.602994Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-10T08:00:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] フート省は2023年までに、ネットワーク、システム、インターネットサービスをIPv6のみに移行する予定です。 - Vietnam.vn</title>
-      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3kwc1lOLXNIN19HV3psTGc3eDktTWxaTDJkRXFIdzc4N0NINmtzQm5LN3M2Y2Y2Y291TENzVVZtRjRlRURZeUJOU0NuWXVqZzhjX1RMSm04YjFzRk5RMkxOREIxbC1tazZpZ19ZT1Y3SFFfR3M5U0F5YS1jaW0zWndVd1BhX0hMcndUYXV2UWpKVzVBWlF2aUZtTTZGbUdGeUFycjJpVnhaQQ?oc=5</link>
-      <guid isPermaLink="false">8394020012848c5c2738b595</guid>
-      <description>種別: 性能・障害
-ソース: Google News JP: network outage
-元記事日付: 2026-12-08 11:21
-フート省は2023年までに、ネットワーク、システム、インターネットサービスをIPv6のみに移行する予定です。 Vietnam.vn</description>
-      <pubDate>Wed, 09 Dec 2026 05:03:14 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-09T05:03:14.200499Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-08T02:21:19Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
