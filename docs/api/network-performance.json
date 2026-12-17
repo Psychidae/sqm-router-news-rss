@@ -1,11 +1,11 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-17T18:39:50.033214Z",
+  "generated_at": "2026-12-17T22:28:41.130446Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
-  "count": 7,
+  "count": 6,
   "errors": [],
   "items": [
     {
@@ -17,18 +17,7 @@
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
-      "score": 9
-    },
-    {
-      "id": "16b16cb2ec7a819236d892f2",
-      "title": "Major internet outage impacting Knox County Public Library system - WATE 6 On Your Side",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3pLYm02dzhFQUhYN214QUNxRzk1LXRoRE1HbGM1cVJFbHllV2NHd2ZaTHBYTnZPSW1LZDFSN21HMW9KQ0QyT0xUTUFEa29OVzZEMmwtdzJHR3pObU5ucERlcVdSNUltZWdJVzdLZW5Gd3Q3b1ROd1plUjRwSWl5ZERqUTQ3UnfSAYwBQVVfeXFMTzd3SF9nRGVoRFFSZV9NekdxRGxLdlhrejZJc2NySjYyRWRHbG5pbjMyUWdkWWFxM3dqZEI4Vm9ORldQTjhfUVE5MHFCTEtLS0FXN253SnlhNEFrTmQ0Zm0xcWpBTVlrT1JFTlBzQkoxYTVCV3JCMXN6WEo2Vkw2XzhjMjhzcGZpVnhKZmE?oc=5",
-      "summary": "Major internet outage impacting Knox County Public Library system WATE 6 On Your Side",
-      "published_at": "2026-12-16T21:40:40Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 9
+      "score": 8
     },
     {
       "id": "75b766bcdfe74c456ac29c20",

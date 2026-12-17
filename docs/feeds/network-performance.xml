@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:39:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:28:41 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] Knox County libraries see ‘major internet outage’ - WVLT</title>
@@ -18,20 +18,6 @@ Knox County libraries see ‘major internet outage’ WVLT</description>
       <pubDate>Thu, 17 Dec 2026 00:35:49 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-17T00:35:49.033993Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-16T21:52:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Major internet outage impacting Knox County Public Library system - WATE 6 On Your Side</title>
-      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3pLYm02dzhFQUhYN214QUNxRzk1LXRoRE1HbGM1cVJFbHllV2NHd2ZaTHBYTnZPSW1LZDFSN21HMW9KQ0QyT0xUTUFEa29OVzZEMmwtdzJHR3pObU5ucERlcVdSNUltZWdJVzdLZW5Gd3Q3b1ROd1plUjRwSWl5ZERqUTQ3UnfSAYwBQVVfeXFMTzd3SF9nRGVoRFFSZV9NekdxRGxLdlhrejZJc2NySjYyRWRHbG5pbjMyUWdkWWFxM3dqZEI4Vm9ORldQTjhfUVE5MHFCTEtLS0FXN253SnlhNEFrTmQ0Zm0xcWpBTVlrT1JFTlBzQkoxYTVCV3JCMXN6WEo2Vkw2XzhjMjhzcGZpVnhKZmE?oc=5</link>
-      <guid isPermaLink="false">16b16cb2ec7a819236d892f2</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-17 06:40
-Major internet outage impacting Knox County Public Library system WATE 6 On Your Side</description>
-      <pubDate>Thu, 17 Dec 2026 06:36:48 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-17T06:36:48.265419Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-16T21:40:40Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
