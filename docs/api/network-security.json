@@ -1,12 +1,14 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-17T06:36:47.198661Z",
+  "generated_at": "2026-12-17T13:46:02.221322Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
   "count": 10,
-  "errors": [],
+  "errors": [
+    "Google News Global: router security: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
     {
       "id": "d8da3015ffb0c63521ecebe1",
@@ -31,26 +33,26 @@
       "score": 16
     },
     {
-      "id": "25e44b08c0003c26e92b5753",
-      "title": "Active exploitation of Cisco ASA and FTD VPN vulnerability - Field Effect",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZlJRdXNFZ2plZDVXekE1MVRoTUowUlFHbEpmQU1OWDVFMV9kQktIcF9GdEZkR3NjYktCdzFzb1FwMkpidjlRYTE2X2twVlM2ZUI3NlptbURISzVJQ21rSmYyUlBHRUFJTHdVNHlienljMUtvMVl0QW1RMEVjanlFcng2SVUyV0dsc0E?oc=5",
-      "summary": "Active exploitation of Cisco ASA and FTD VPN vulnerability Field Effect",
-      "published_at": "2026-12-17T02:44:23Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "id": "e49c16e08579d4c7ddbe4273",
+      "title": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BZkt5NV8wTkFtLXo5UW5MRXdHWkN2X2xXZXJnb0FCR3BwS3lZVVEtNE1ITTVGV1dVREZHbmN2VzBTbUdDTVcwWkdyNml3cXdtbzBiNzI3V3MycFRmdnpZVVVCcUJpdjRsRGZB?oc=5",
+      "summary": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを INTERNET Watch",
+      "published_at": "2026-12-17T07:36:15Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 14
+      "score": 13
     },
     {
-      "id": "7a460fd5afccb2b2acaa5d8d",
-      "title": "Critical Cisco firewall vulnerability under active exploitation - Australian Cyber Security Magazine",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXFQcThlNXVtNnJhUXkyaENhR1BrZzZOUXJaeFZKSmdVak02al9PdXN0cDM3Y1d5Y1ZuamV5OUU0RTE2ZHp1T3RWSFBuTFNmXzNiczZjN2tmclB2TWtJSE15TTlhNUxwMXR3M2VfQkZOd2JrLVV5bjFIMFR4cFdyWnhCdy1FT1FYcUJnUjhwN3oxX1pSRzNGZzhoWHpsRXJmejJKV0EwdGlZdmdwLXk2bg?oc=5",
-      "summary": "Critical Cisco firewall vulnerability under active exploitation Australian Cyber Security Magazine",
-      "published_at": "2026-12-16T23:40:43Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "id": "25d44eda15561d10e3765fc7",
+      "title": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを (INTERNET Watch) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2g2SUh6U3BiWUdERDFQbFUyWHJyYVZoNm5GV3RfazROS3gxU1pkQ0ZRTUFmbGN2OWVtV1ZyZkpXd3FhaUtselVZN2RicGt6ZWlZZEw2c0swT0pJdXAwSUNSQTg4RktTeXNhcGNobXJSTGoxZ2I3eklkWWtOUnU0dEw5VFlXNDBHck1YNnN3?oc=5",
+      "summary": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを (INTERNET Watch) Yahoo!ニュース",
+      "published_at": "2026-12-17T07:36:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 14
+      "score": 13
     },
     {
       "id": "73332c57d452624184f00afd",
@@ -72,7 +74,7 @@
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 12
+      "score": 11
     },
     {
       "id": "2a8cc3f795ab6a08c047ce0f",
@@ -84,6 +86,17 @@
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
       "score": 11
+    },
+    {
+      "id": "8e2eeae033ce7b5b647df4eb",
+      "title": "CVE-2026-131524 Cisco ASA・FTD、CVSS 10の悪用済み脆弱性 - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUlI1Z1ZmTy1WeDM4eldxSjYtMzBmNTdoQ2JYOWxSRlJKQVBNU1M1bzRucFhyeENCSHEwWnY2R1RrNVlqanpreDhhb0lJeWVrWWlmNmtvR2R5aU1lU0hHUzhhTjdubFd3LWYzcjM0ekhHbnFjczBsLXNMaUZsZw?oc=5",
+      "summary": "CVE-2026-131524 Cisco ASA・FTD、CVSS 10の悪用済み脆弱性 Meteora Web",
+      "published_at": "2026-12-17T05:17:20Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 8
     },
     {
       "id": "aba60cf2f69305ba68fc0565",
@@ -102,17 +115,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZTnZyU3hCbmVGbXJTQWhRSmtDZ3dKRE5ZV2hzOC1nU21FSndkTjlPNEdvU3ZvcmZDb3hKTEJya3NxMVJIT2F6aWY1Q1FwOG1kbWNvNFRRWjU2MlZ4Rms5a0ZEM21RRVhnNF9HM21CaWU2ZnEySVltMGhvMl93RW8?oc=5",
       "summary": "Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 eSecurity Planet",
       "published_at": "2026-12-11T08:00:00Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 6
-    },
-    {
-      "id": "30204db11262423b23fa761c",
-      "title": "CVE-2026-0342: PAN-OS SAMLサービス拒否の脆弱性 - SOC Prime",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnBEbzZLMm9hWEEyX2tXMkZpcm1UVExacjFOUEd4UEJMS3huQkw3UzRBQXg1ak9WYjZzclY0dFN0c1hxS0tsZ1c4LWs2WVkzNzkzdWtlMFNIdElyNU0xaUZHZzhna1g4NzEyay1aNlVrbFhHS0RUV2NrNXVRcGptOGVmTTRkS1NmX2FWdkJKRUVGRWVRV05lV2dTU01wMERIaFI3RkgxTzFFajExRWVVM2tYYkQ2WWVlaXdyQVRNN2RrRjZWOWsxX2VfckNaQ1NKcExHQ3hsa2RMaDNS?oc=5",
-      "summary": "CVE-2026-0342: PAN-OS SAMLサービス拒否の脆弱性 SOC Prime",
-      "published_at": "2026-12-10T13:23:20Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
