@@ -1,11 +1,11 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-16T07:41:39.591829Z",
+  "generated_at": "2026-12-17T00:35:47.738958Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
-  "count": 8,
+  "count": 7,
   "errors": [],
   "items": [
     {
@@ -31,6 +31,17 @@
       "score": 16
     },
     {
+      "id": "73332c57d452624184f00afd",
+      "title": "Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際の攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGQ0a1gwSmtFZW5sNkxHSVlvZ2FfQTZJSEozRXQwMlNaaTZwM2F1bFVnX3hMVzZQUVYwWEI0RnZLTEFydkJmQXN0LWE5RzZZX1JnTVFuSEpIaTVTTGUzUmxvdDBFejVSVWp4QWNyaU5FeXg3aHZRR1E5R3AxV3diVTBpS1l4SzV4dnNTVFRudVgxakdlWVE?oc=5",
+      "summary": "Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際の攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ",
+      "published_at": "2026-12-16T23:05:14Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 13
+    },
+    {
       "id": "de32839f8006abf2389a00cd",
       "title": "パスワードなしでWi-Fiにアクセスできる脆弱性が発見されました。 - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWEdPZDNfQ2ZIUU1tTTRWaTY0emZ2NnRtVzlLUk1YRXRtSWZ3QzJiWFh2eWN0UTBITWt2aGhYQ3RKS1VxUWtfTjRhU2ZXcnU3V3FydXUySXlUbnlickV6TnFSOEcwVWJ3WFFJVDNaelY1NU5JdU4xdEVUSzFkdndqMlBmMFFZWWp0TWNuX0lQTQ?oc=5",
@@ -50,40 +61,18 @@
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 12
-    },
-    {
-      "id": "b530e25224280f0f5a3c8211",
-      "title": "同志社大、3万人規模の全学ネット刷新 Wi-Fi 7と簡易SIEMでセキュリティ強化 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wZHV5UURubDJCOEZqaDZVTzh1ck1LNHB2eXlxZU1vaFNLLWdqaGJuZVhiRXhYYjU2UUJXSHJ6aGZPVEpTYVhEMGhhRFRJSXdZRmVCUDI2Rk5CT0JhNkkwWDFNMms2UV9MTFRMY2hoRzRFeVZU?oc=5",
-      "summary": "同志社大、3万人規模の全学ネット刷新 Wi-Fi 7と簡易SIEMでセキュリティ強化 BigGo ファイナンス",
-      "published_at": "2026-12-09T08:55:00Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
       "score": 11
     },
     {
-      "id": "adc70d8ec9d44ef9fecb5b31",
-      "title": "【脆弱性速報】DrayTek Vigorルーターほか3件 ― 4.4.6.4へ更新し旧型ルーターの管理画面を閉じる（2026年12月15日） - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWWDhWTlVlUWtuM3VwUXB1TG1STWlpVC1XdGdnYjYwQXViWDZXUHRsOTZpaXBWVXkxaGZv?oc=5",
-      "summary": "【脆弱性速報】DrayTek Vigorルーターほか3件 ― 4.4.6.4へ更新し旧型ルーターの管理画面を閉じる（2026年12月15日） Howl.Link",
-      "published_at": "2026-12-15T13:21:24Z",
+      "id": "897e1b169f3a1c6383a15014",
+      "title": "Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZTnZyU3hCbmVGbXJTQWhRSmtDZ3dKRE5ZV2hzOC1nU21FSndkTjlPNEdvU3ZvcmZDb3hKTEJya3NxMVJIT2F6aWY1Q1FwOG1kbWNvNFRRWjU2MlZ4Rms5a0ZEM21RRVhnNF9HM21CaWU2ZnEySVltMGhvMl93RW8?oc=5",
+      "summary": "Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 eSecurity Planet",
+      "published_at": "2026-12-11T08:00:00Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 8
-    },
-    {
-      "id": "224b92cdbef043ae843a01b0",
-      "title": "【脆弱性速報】D-Link DIR-505L／DIR-651ルーターほか4件 ― 管理画面を外に開けず買い替えを検討（2026年12月15日） - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqWi1pbVF3RlNMSGhnenZhdHI0a0djOFNxN2IzN29xLVVVZi1qWENnaF9GbTA0LXB0NDV3?oc=5",
-      "summary": "【脆弱性速報】D-Link DIR-505L／DIR-651ルーターほか4件 ― 管理画面を外に開けず買い替えを検討（2026年12月15日） Howl.Link",
-      "published_at": "2026-12-15T11:21:36Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 8
+      "score": 6
     },
     {
       "id": "30204db11262423b23fa761c",

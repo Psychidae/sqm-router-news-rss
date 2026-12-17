@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:41:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:35:47 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] VPN機器の脆弱性対策はなぜ後回しになるのか—人を増やさずに侵入リスクを抑える、国産フルマネージドSASE「Verona」 - サイバーセキュリティ.com</title>
@@ -32,6 +32,20 @@ WatchGuard Firebox・System Managerに46件の脆弱性、最大CVSS 9.9（CVE-2
       <pubDate>Fri, 11 Dec 2026 01:33:32 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-11T01:33:32.843635Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-10T22:15:20Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際の攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGQ0a1gwSmtFZW5sNkxHSVlvZ2FfQTZJSEozRXQwMlNaaTZwM2F1bFVnX3hMVzZQUVYwWEI0RnZLTEFydkJmQXN0LWE5RzZZX1JnTVFuSEpIaTVTTGUzUmxvdDBFejVSVWp4QWNyaU5FeXg3aHZRR1E5R3AxV3diVTBpS1l4SzV4dnNTVFRudVgxakdlWVE?oc=5</link>
+      <guid isPermaLink="false">73332c57d452624184f00afd</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-17 08:05
+Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際の攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ</description>
+      <pubDate>Thu, 17 Dec 2026 00:35:47 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-17T00:35:47.738149Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T23:05:14Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -64,44 +78,16 @@ MediaTekの脆弱性でAsus、TP-Link、Xiaomiのルーターにパスワード�
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] 同志社大、3万人規模の全学ネット刷新 Wi-Fi 7と簡易SIEMでセキュリティ強化 - BigGo ファイナンス</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE8wZHV5UURubDJCOEZqaDZVTzh1ck1LNHB2eXlxZU1vaFNLLWdqaGJuZVhiRXhYYjU2UUJXSHJ6aGZPVEpTYVhEMGhhRFRJSXdZRmVCUDI2Rk5CT0JhNkkwWDFNMms2UV9MTFRMY2hoRzRFeVZU?oc=5</link>
-      <guid isPermaLink="false">b530e25224280f0f5a3c8211</guid>
+      <title>[セキュリティ] Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 - eSecurity Planet</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZTnZyU3hCbmVGbXJTQWhRSmtDZ3dKRE5ZV2hzOC1nU21FSndkTjlPNEdvU3ZvcmZDb3hKTEJya3NxMVJIT2F6aWY1Q1FwOG1kbWNvNFRRWjU2MlZ4Rms5a0ZEM21RRVhnNF9HM21CaWU2ZnEySVltMGhvMl93RW8?oc=5</link>
+      <guid isPermaLink="false">897e1b169f3a1c6383a15014</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
-元記事日付: 2026-12-09 17:55
-同志社大、3万人規模の全学ネット刷新 Wi-Fi 7と簡易SIEMでセキュリティ強化 BigGo ファイナンス</description>
-      <pubDate>Wed, 09 Dec 2026 18:54:09 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-09T18:54:09.347151Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-09T08:55:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] 【脆弱性速報】DrayTek Vigorルーターほか3件 ― 4.4.6.4へ更新し旧型ルーターの管理画面を閉じる（2026年12月15日） - Howl.Link</title>
-      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWWDhWTlVlUWtuM3VwUXB1TG1STWlpVC1XdGdnYjYwQXViWDZXUHRsOTZpaXBWVXkxaGZv?oc=5</link>
-      <guid isPermaLink="false">adc70d8ec9d44ef9fecb5b31</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-15 22:21
-【脆弱性速報】DrayTek Vigorルーターほか3件 ― 4.4.6.4へ更新し旧型ルーターの管理画面を閉じる（2026年12月15日） Howl.Link</description>
-      <pubDate>Wed, 16 Dec 2026 07:41:39 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-16T07:41:39.591029Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-15T13:21:24Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] 【脆弱性速報】D-Link DIR-505L／DIR-651ルーターほか4件 ― 管理画面を外に開けず買い替えを検討（2026年12月15日） - Howl.Link</title>
-      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqWi1pbVF3RlNMSGhnenZhdHI0a0djOFNxN2IzN29xLVVVZi1qWENnaF9GbTA0LXB0NDV3?oc=5</link>
-      <guid isPermaLink="false">224b92cdbef043ae843a01b0</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-15 20:21
-【脆弱性速報】D-Link DIR-505L／DIR-651ルーターほか4件 ― 管理画面を外に開けず買い替えを検討（2026年12月15日） Howl.Link</description>
-      <pubDate>Wed, 16 Dec 2026 07:41:39 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-16T07:41:39.591029Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-15T11:21:36Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-11 17:00
+Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 eSecurity Planet</description>
+      <pubDate>Thu, 17 Dec 2026 00:35:47 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-17T00:35:47.738149Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-11T08:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>

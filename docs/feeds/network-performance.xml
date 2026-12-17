@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:22:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:35:49 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] BIGLOBE福岡ネットワーク拠点で DNSの本格運用を開始 ～九州・沖縄エリアの通信を地域内で最適化、 通信遅延を低減し大容量配信の混雑を緩和～ | ビッグローブ株式会社 - アットプレス</title>
@@ -19,6 +19,20 @@ BIGLOBE福岡ネットワーク拠点で DNSの本格運用を開始 ～九州�
       <sqm:firstSeenDate>2026-12-16T18:22:06.217883Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-16T02:15:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] Knox County libraries see ‘major internet outage’ - WVLT</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUJUeUJGbnplRVAxdElvcDREdUp4UGJLa2ZZZTUtTHhhNDdjUllySTRpUkNJRjBlOWdfdGVLX3hkVjdRQXZ5Wi13bDVMdWVFMTY0UW1TeFhrMmUwVzlESU9ROURVTGNTZnFMWEtVeXBvVUhRel9RX3Z5N0xpVXoyUmVCUmhGQQ?oc=5</link>
+      <guid isPermaLink="false">0cff8739bf51a3f912e1f714</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-17 06:52
+Knox County libraries see ‘major internet outage’ WVLT</description>
+      <pubDate>Thu, 17 Dec 2026 00:35:49 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-17T00:35:49.033993Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T21:52:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
     <item>
@@ -74,20 +88,6 @@ Bell internet outage affects Fort Erie, Ridgeway and beyond Fort Erie Radio</des
       <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-15T17:12:36Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Bell Restores Niagara Internet Outage After Cable Theft - iPhone in Canada</title>
-      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxQNko3VTJVRzRNeUhXcEhHc2Nxd1VFb0Z0QUFBc3p3M29ZbEtZRXlTMW9lblJNZXJCQVFSVnFFWlZmc1RvSU9tb1dsQmd3dnJTRlVnRm5iN0paREFqMjN4VmlpNnc3QmxlalpnejEzXzAyWVhfUUtBTTJ3OXY1N2d6enctTQ?oc=5</link>
-      <guid isPermaLink="false">a55401ba6e9fed53c4260b20</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-16 01:50
-Bell Restores Niagara Internet Outage After Cable Theft iPhone in Canada</description>
-      <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-15T16:50:37Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
