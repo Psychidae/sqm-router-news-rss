@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:51:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:44:11 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] Internet outage closes North Syracuse district schools - Spectrum News</title>
@@ -27,11 +27,25 @@ Internet outage closes North Syracuse district schools Spectrum News</descriptio
       <guid isPermaLink="false">ab3bd6f8611e6a8420614371</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
-元記事日付: 2026-12-17 21:56
+元記事日付: 2026-12-17 22:25
 North Syracuse Central School District closed today due to internet outage Syracuse.com</description>
       <pubDate>Fri, 18 Dec 2026 07:14:28 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-18T07:14:28.357868Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-17T12:56:00Z</sqm:sourcePublishedDate>
+      <sqm:sourcePublishedDate>2026-12-17T13:25:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] Internet outage affecting operations at McGhee Tyson Airport, Knox County libraries - WVLT</title>
+      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd0QzUmhnS3dBMGwxU255a2EycVNMQ0NTQ1JubE9ZR2p0SklKOW9pOWhNYW5PWnRsZEpQa3U3VUdidzNsUm5ucTVtYy1xWk9BVlQyMUtPdDZqbUZCLVlpYnRXeGR6bm9NVTZQTkMzeWlTNWFzQ3NNcmZadTYyby11VHJwb0IwTnhnQTNWSS01UGpMWGxKb1BqVVpidGdjMllEME93NVFGV3F1SUdhdlhZRGRmYWpkZlRo?oc=5</link>
+      <guid isPermaLink="false">4a1bf74f1586d87eb166fc37</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-17 13:16
+Internet outage affecting operations at McGhee Tyson Airport, Knox County libraries WVLT</description>
+      <pubDate>Fri, 18 Dec 2026 22:44:11 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-18T22:44:11.509735Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-17T04:16:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
@@ -61,20 +75,6 @@ KDDIの5G“普及期”戦略 屋内・低遅延・AI Impress Watch</descriptio
       <sqm:firstSeenDate>2026-12-16T18:22:06.217883Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-16T09:36:08Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Douglas County Schools face internet outage Tuesday - Denver Gazette</title>
-      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2ItVHRlMUFWSmFNRU5IMW5VV19rM2N4eGRRNmRFanZIX0pySFplOC04MnUyQ3JYcDVEX0ZwZmN0QW1pOEgzdXVoOVVoRlltQktyNUd1Rk9aLXQ0SWNaV2J6aUlPZnQwQi1BT0FZdVFxTWJUZldseXJpdzM3TzZnTWJYMlVoRkYwMTRpYVRnZDRDcjRWZWVCNw?oc=5</link>
-      <guid isPermaLink="false">75b766bcdfe74c456ac29c20</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-16 02:12
-Douglas County Schools face internet outage Tuesday Denver Gazette</description>
-      <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-15T17:12:41Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
     <item>
