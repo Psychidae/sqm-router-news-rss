@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-18T13:51:37.099996Z",
+  "generated_at": "2026-12-18T18:51:24.250829Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -39,7 +39,7 @@
       "source": "Google News US: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 17
+      "score": 16
     },
     {
       "id": "73728ff91b4dc82befed801a",
@@ -75,11 +75,11 @@
       "score": 13
     },
     {
-      "id": "7bc34521dc36e49ce71de5e1",
-      "title": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - PCMag UK",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGo2WlJRcnM0bXhKT0RpaTU0Y3NKWldBd29NT09KOTBTX3Z6NTJBVDlrVUZjV1hpYTdKSTVMWEZmZ0l1eWdoX1lsbXhtWEQzdVFWUWxjckFkWDdUZFJRQXhuUXJkMjNvR1ZSakV4TzZUczJwa2pWZlRQZXdrdV9hRkFlZ3dDVlFyRVdjemtfa05TZ0lYT0xqMEZXcGF2bEJwa3dySkhTaHB0blpDM3FfVlRSMA?oc=5",
-      "summary": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC PCMag UK",
-      "published_at": "2026-12-13T17:00:00Z",
+      "id": "bd3fcf10570702b807de193e",
+      "title": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xVENhNmFDVXhrRC1OR2QxZVp0bVBFSUViekpRZTZnVWlQX05hRkVQZ3FLc3ZmemFRektnQjJ4TTkwMHpWMk5mMGU4VXlUWkF3Q0E1a2h6eDlZZms?oc=5",
+      "summary": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC PCMag",
+      "published_at": "2026-12-13T17:00:21Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
