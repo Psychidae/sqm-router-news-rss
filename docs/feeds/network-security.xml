@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:14:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:51:38 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access - GBHackers News</title>
@@ -22,6 +22,34 @@ Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access GB
       <category>セキュリティ</category>
     </item>
     <item>
+      <title>[セキュリティ] VPN機器の脆弱性対策はなぜ後回しになるのか—人を増やさずに侵入リスクを抑える、国産フルマネージドSASE「Verona」 - サイバーセキュリティ.com</title>
+      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UX3M3YThRSWtTeWZRWXlFS0dfUktZNVJvNW5CNlBMb2w0a2FEUnNqMTU4NFpqSHlrQVRfdFN4WXdSc2Q3bUlveFNEUU55VER3N2prRHJJZGM?oc=5</link>
+      <guid isPermaLink="false">d8da3015ffb0c63521ecebe1</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-16 13:04
+VPN機器の脆弱性対策はなぜ後回しになるのか—人を増やさずに侵入リスクを抑える、国産フルマネージドSASE「Verona」 サイバーセキュリティ.com</description>
+      <pubDate>Fri, 18 Dec 2026 13:51:38 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-18T13:51:38.106485Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T04:04:13Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] Cisco Warns Hackers Are Actively Exploiting Maximum-Severity Firewall Vulnerability Allowing Complete Device Takeover - LinkedIn</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzN2ai12RVFQSFUyVjR0WUdiS1FOUnJNR08ybEsyMllqcl9aTmFXaVkzRU95ZldZdW9NUXg2SHRGMTBLUThBYzlMUjRNbTNDTWEzVGhKZm1GX1VtVWZnYnRIWlMzMGZVbzF3MWk2clpNT2d5R0ZueXRveVBuUDdubU5Yb3V5MTJHVnJiR1hEZUxad1NsRllpTw?oc=5</link>
+      <guid isPermaLink="false">b5f6cf39012af7ab13a5adb7</guid>
+      <description>種別: セキュリティ
+ソース: Google News Global: router security
+元記事日付: 2026-12-18 19:00
+Cisco Warns Hackers Are Actively Exploiting Maximum-Severity Firewall Vulnerability Allowing Complete Device Takeover LinkedIn</description>
+      <pubDate>Fri, 18 Dec 2026 13:51:38 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-18T13:51:38.106485Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-18T10:00:29Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
       <title>[セキュリティ] Cisco VPN vulnerability: ASA and FTD fixed versions - NeoTeo</title>
       <link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVJHNk5HcTF4X2p5bHQtQ0dMNzlKTTFqUWt3S1JaX1lwbUF5T2RfUFZIY3Q5QlZ2R3FwOXR0RDduTkdUMkktYXRQMmhtSFM4Nm85TEl4MzRXdmowQmVibEpfWXlLY05oZFA1ckV4cFZYMjR2ZW5ERE5uYW93MHcwc1gxVUZSYl83aHBvdU1UcF9Rdw?oc=5</link>
       <guid isPermaLink="false">adca3a7b65f1f0ee51c6330a</guid>
@@ -33,6 +61,20 @@ Cisco VPN vulnerability: ASA and FTD fixed versions NeoTeo</description>
       <sqm:firstSeenDate>2026-12-18T07:14:27.303385Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-18T02:51:35Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] Surfshark、完全な耐量子セキュリティを備えたVPNプロトコル「Dausos」をオープンソース化 - ニコニコニュース</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYZXpkbEhrelRzbjVCS3FraXlHZTFjMzdFS3hLbUNFZU5yRnNvakQ3UVQzWjFUYnd4WlBOTnQ4bU5Lbm9qaUlVLVU1OWd5c1ZXQWtZcUUxaUJxMDZzTXdtb3BzOWdDaGV1?oc=5</link>
+      <guid isPermaLink="false">1a43e249d0baf203912c550d</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-18 10:30
+Surfshark、完全な耐量子セキュリティを備えたVPNプロトコル「Dausos」をオープンソース化 ニコニコニュース</description>
+      <pubDate>Fri, 18 Dec 2026 13:51:38 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-18T13:51:38.106485Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-18T01:30:18Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
     <item>
@@ -61,6 +103,48 @@ Critical Cisco firewall vulnerability under active exploitation Australian Cyber
       <sqm:firstSeenDate>2026-12-17T18:39:48.703912Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-16T23:40:43Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを（INTERNET Watch） - Yahoo!ニュース</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE8tdXBtQTN3cTNWM1E3c2MybmxOMm1QSXhBcDhSSnpTeDhRNF9ZVVBtNkwwSTQ5MnVYcFB0YkpjV0V2VW5PMnYzVGFVWGNmSGkxX2gzMmZCaE1nNTdYa0sxcm5yb1E0TmVxZl9CMDRzX2h2ZlB0THRzV25RTDV2TDA?oc=5</link>
+      <guid isPermaLink="false">83aff46c817c1fb4144b1e2b</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-17 16:36
+ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを（INTERNET Watch） Yahoo!ニュース</description>
+      <pubDate>Fri, 18 Dec 2026 13:51:38 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-18T13:51:38.106485Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-17T07:36:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを (INTERNET Watch) - Yahoo!ニュース</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2g2SUh6U3BiWUdERDFQbFUyWHJyYVZoNm5GV3RfazROS3gxU1pkQ0ZRTUFmbGN2OWVtV1ZyZkpXd3FhaUtselVZN2RicGt6ZWlZZEw2c0swT0pJdXAwSUNSQTg4RktTeXNhcGNobXJSTGoxZ2I3eklkWWtOUnU0dEw5VFlXNDBHck1YNnN3?oc=5</link>
+      <guid isPermaLink="false">25d44eda15561d10e3765fc7</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-17 16:36
+ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを (INTERNET Watch) Yahoo!ニュース</description>
+      <pubDate>Fri, 18 Dec 2026 13:51:38 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-18T13:51:38.106485Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-17T07:36:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際のサイバー攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</title>
+      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGQ0a1gwSmtFZW5sNkxHSVlvZ2FfQTZJSEozRXQwMlNaaTZwM2F1bFVnX3hMVzZQUVYwWEI0RnZLTEFydkJmQXN0LWE5RzZZX1JnTVFuSEpIaTVTTGUzUmxvdDBFejVSVWp4QWNyaU5FeXg3aHZRR1E5R3AxV3diVTBpS1l4SzV4dnNTVFRudVgxakdlWVE?oc=5</link>
+      <guid isPermaLink="false">73332c57d452624184f00afd</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-17 08:05
+Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際のサイバー攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ</description>
+      <pubDate>Fri, 18 Dec 2026 13:51:38 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-18T13:51:38.106485Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T23:05:14Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
   </channel>

@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:14:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:51:39 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] Internet outage closes North Syracuse district schools - Spectrum News</title>
@@ -106,16 +106,16 @@ KDDIの5G“普及期”戦略 屋内・低遅延・AI Impress Watch</descriptio
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] This outdoor router could save your small business from its next internet outage - ZDNET</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDRrWWtSMDIzRlhUbXVGWHI4N0ZzTU9Da0htXzhpZ0tGSUliZWpSUUtRTEtMeEtQSW9QOVI1dzRpdFJaVFhDZnlGTUdDS0VESFlCX2pjblNleE9zZzNTcWMwdVI5cTFGNGtOYlVleVdTNUdrV0tCWEpsZWItTTVqTVV5T2hpUlE1LW80VjNn?oc=5</link>
-      <guid isPermaLink="false">8b00d87d8dd50c6120ba313f</guid>
+      <title>[性能・障害] Kīlauea Eruption Episode 58 Occurs During USGS Internet Outage - Big Island Video News</title>
+      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNTklOMk9CcVlBN0RHamMwMHpwZEJvZjhwOTVDZnFVNTlsMjFtUV95YjQ5eHExUlB1Yml2azY0YkNwTnQ1djRzTW9nWnEtWUpFR2pzc2NKYmJNQlFYNmMtTlBUd3o0UnpFUEhyN0dHalNYWXhHRlpyMlRwVVYtM0dxUmVvSkd2X1d2a3Jic3lZOXMtVGdwMEFZRTZHNlpfVG44SDlENUZwZDdSTEMzanc?oc=5</link>
+      <guid isPermaLink="false">aeebd80928b3f12514f6a0b0</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
-元記事日付: 2026-12-13 20:00
-This outdoor router could save your small business from its next internet outage ZDNET</description>
-      <pubDate>Mon, 14 Dec 2026 04:59:54 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-14T04:59:54.249229Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-13T11:00:05Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-15 12:31
+Kīlauea Eruption Episode 58 Occurs During USGS Internet Outage Big Island Video News</description>
+      <pubDate>Fri, 18 Dec 2026 13:51:39 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-18T13:51:39.167324Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-15T03:31:49Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
