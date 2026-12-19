@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:30:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:30:51 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] Internet outage closes North Syracuse schools as $140M capital project vote continues - WSTM</title>
@@ -92,13 +92,13 @@ Bell internet outage affects Fort Erie, Ridgeway and beyond Fort Erie Radio</des
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] Douglas County Schools face internet outage Tuesday - 9News</title>
+      <title>[性能・障害] Douglas County Schools face internet outage Tuesday - 9NEWS</title>
       <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVVpdW4zaS03dHlDQ2FjWUs1ak11U3VPMXZSbDdjNEVsMHlfXzFseUVhdHZUNE5zQjlKR04teW5zelAwdEFxNEMzSTktUmVWM2Q0Ykg1dWhnZXcyOUo4ZUZkbUxtUGlqLTdubzRMYXVIWjhsSXdDeWdxRF9TZUdCSVhxd3dxbTN3YVRPZWQ5bkpaUjhnSkY4WkFEZFVyTzVWeTVuTWQ5ZUgyRkNiT1E5MG9mZGRQdHVhMXdnXzJVZ00?oc=5</link>
       <guid isPermaLink="false">ce6f17ba1d71a307e2c32a87</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
 元記事日付: 2026-12-16 01:15
-Douglas County Schools face internet outage Tuesday 9News</description>
+Douglas County Schools face internet outage Tuesday 9NEWS</description>
       <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-15T16:15:00Z</sqm:sourcePublishedDate>
@@ -117,6 +117,20 @@ Kīlauea Eruption Episode 58 Occurs During USGS Internet Outage Big Island Video
       <sqm:firstSeenDate>2026-12-18T13:51:39.167324Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-15T03:31:49Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] KDDIの5G“普及期”戦略 屋内・低遅延・AI - Impress Watch</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oVFdTN3Y4ZExUMWlOTkttdDJNb2xsY1lHQzRXYVJ4Z3RZR0NPcDJIMTd1SjVGTzBDTWxrbF9KeWFZSHhhQmVKc2ZsSnp4UkktU0JQeTkwQnBzbmpFRWZteXZSTHU?oc=5</link>
+      <guid isPermaLink="false">a226d5fc1cd55930115a949d</guid>
+      <description>種別: 性能・障害
+ソース: Google News JP: network outage
+元記事日付: 2026-12-16 18:36
+KDDIの5G“普及期”戦略 屋内・低遅延・AI Impress Watch</description>
+      <pubDate>Sat, 19 Dec 2026 23:30:51 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-19T23:30:51.090098Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T09:36:08Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
   </channel>
