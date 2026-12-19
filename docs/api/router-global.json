@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-19T13:11:48.081223Z",
+  "generated_at": "2026-12-19T17:35:48.684547Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -29,17 +29,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 22
-    },
-    {
-      "id": "e79777f6dd90a4ca678882e0",
-      "title": "Gryphon Atlas Max AI-powered Wi-Fi 7 Router Review - Controlled Network Coverage - TweakTown",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON2VKNUkwdU5XOTVvRDQ2WmFsakNxS05pS1QydVBDazhCdk9ZV19CTVU1TUJyYzJlTVlLLVZJUU40X0RfQ0ZmelJLLVlPZ1k3d1FDdDZZam15TmZrT0FEaHRLT3drZ0R2YnlXNUxDa2hFMlZrbFFScFpKbDJUZWU3OUg1YWVJMVA4eXhYR0pUMXFaSms3ZktfYmtlSVNLYUlRMUh4ZzVOMnNyb084STNjWlRteXNucHFCMExLZ3hQQQ?oc=5",
-      "summary": "Gryphon Atlas Max AI-powered Wi-Fi 7 Router Review - Controlled Network Coverage TweakTown",
-      "published_at": "2026-12-16T15:20:02Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 18
     },
     {
       "id": "ea69f1b8aa6bd58d2036ae2e",
@@ -113,6 +102,17 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQblhGdlFacndkakxVUlFjUmc4WVRCZHhnNkFwV2c3OFZVZFFYV2loOEhDckNReFJldmpNUVVXY2p1WHhWQUZNUi1TdUlxS253UGkxbGVqcVZVTnpBRWxiQWFqU1g5Q1YtTGdTN3FPOEVLY1lKdjRoQklQM0VJeXg5T2g0N2pRRzV1dU5sTw?oc=5",
       "summary": "EnGenius ECW515 Wi-Fi 7 wall-plate access point review TechRadar",
       "published_at": "2026-12-16T11:52:36Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 12
+    },
+    {
+      "id": "bd3fcf10570702b807de193e",
+      "title": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - PCMag",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xVENhNmFDVXhrRC1OR2QxZVp0bVBFSUViekpRZTZnVWlQX05hRkVQZ3FLc3ZmemFRektnQjJ4TTkwMHpWMk5mMGU4VXlUWkF3Q0E1a2h6eDlZZms?oc=5",
+      "summary": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC PCMag",
+      "published_at": "2026-12-13T17:00:21Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",

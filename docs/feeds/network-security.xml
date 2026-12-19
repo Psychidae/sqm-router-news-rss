@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:11:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:35:49 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access - GBHackers News</title>
@@ -134,16 +134,16 @@ Critical Cisco firewall vulnerability under active exploitation Australian Cyber
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際のサイバー攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ</title>
-      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGQ0a1gwSmtFZW5sNkxHSVlvZ2FfQTZJSEozRXQwMlNaaTZwM2F1bFVnX3hMVzZQUVYwWEI0RnZLTEFydkJmQXN0LWE5RzZZX1JnTVFuSEpIaTVTTGUzUmxvdDBFejVSVWp4QWNyaU5FeXg3aHZRR1E5R3AxV3diVTBpS1l4SzV4dnNTVFRudVgxakdlWVE?oc=5</link>
-      <guid isPermaLink="false">73332c57d452624184f00afd</guid>
+      <title>[セキュリティ] Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 - JPCERT コーディネーションセンター</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3NlVwUDRBR0ZrakJiejc2V2ZTa2lteW00RUZJSFdOSnQ5R0o3Z0Y5UEFuNmZYYmpiakhoSlUtenFtWTgzTlZHNEVTOVRzVkdQeGpaT0RsRlFEZw?oc=5</link>
+      <guid isPermaLink="false">aa736bc7eb078c97df5944f4</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
-元記事日付: 2026-12-17 08:05
-Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際のサイバー攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ</description>
-      <pubDate>Sat, 19 Dec 2026 13:11:49 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-19T13:11:49.148655Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-16T23:05:14Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-17 16:08
+Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 JPCERT コーディネーションセンター</description>
+      <pubDate>Sat, 19 Dec 2026 17:35:49 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-19T17:35:49.827324Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-17T07:08:38Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
