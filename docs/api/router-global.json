@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-19T06:57:36.066623Z",
+  "generated_at": "2026-12-19T13:11:48.081223Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -28,18 +28,7 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 23
-    },
-    {
-      "id": "ea69f1b8aa6bd58d2036ae2e",
-      "title": "ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review - Root-Nation.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWR2N3dENGVZWlB2dDFoY0JnOVhpNG5oTTViQTNJVHdaOHNEcndVYk4zaDYyVDJTcWdpdkpwSnFCLVg2dDY0Qm54MDhoOHZNM1ZsUWkzM0d0alVhU2Z2XzBIcTluVHdZUlpUTm83VVJLODI3cFhsOFIyWlZELVlUeUhMbTM?oc=5",
-      "summary": "ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review Root-Nation.com",
-      "published_at": "2026-12-18T12:37:30Z",
-      "source": "Google News US: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 18
+      "score": 22
     },
     {
       "id": "e79777f6dd90a4ca678882e0",
@@ -51,6 +40,17 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 18
+    },
+    {
+      "id": "ea69f1b8aa6bd58d2036ae2e",
+      "title": "ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review - Root-Nation.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWR2N3dENGVZWlB2dDFoY0JnOVhpNG5oTTViQTNJVHdaOHNEcndVYk4zaDYyVDJTcWdpdkpwSnFCLVg2dDY0Qm54MDhoOHZNM1ZsUWkzM0d0alVhU2Z2XzBIcTluVHdZUlpUTm83VVJLODI3cFhsOFIyWlZELVlUeUhMbTM?oc=5",
+      "summary": "ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review Root-Nation.com",
+      "published_at": "2026-12-18T12:37:30Z",
+      "source": "Google News US: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 17
     },
     {
       "id": "e663d5abf3dce67b8129ae55",
@@ -116,7 +116,7 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 13
+      "score": 12
     }
   ]
 }

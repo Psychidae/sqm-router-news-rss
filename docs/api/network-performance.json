@@ -1,7 +1,7 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-19T06:57:37.995415Z",
+  "generated_at": "2026-12-19T13:11:50.400064Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
@@ -64,17 +64,6 @@
       "score": 8
     },
     {
-      "id": "a226d5fc1cd55930115a949d",
-      "title": "KDDIの5G“普及期”戦略 屋内・低遅延・AI - Impress Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oVFdTN3Y4ZExUMWlOTkttdDJNb2xsY1lHQzRXYVJ4Z3RZR0NPcDJIMTd1SjVGTzBDTWxrbF9KeWFZSHhhQmVKc2ZsSnp4UkktU0JQeTkwQnBzbmpFRWZteXZSTHU?oc=5",
-      "summary": "KDDIの5G“普及期”戦略 屋内・低遅延・AI Impress Watch",
-      "published_at": "2026-12-16T09:36:08Z",
-      "source": "Google News JP: network outage",
-      "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "性能・障害",
-      "score": 7
-    },
-    {
       "id": "71ceb857c8741d6a69146b90",
       "title": "Bell internet outage affects Fort Erie, Ridgeway and beyond - Fort Erie Radio",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG1hWUhnbHlrdVlWaGROa1JHQkVTczFnNUFQMHJkZ0ZlODYzNzdEN3VDVkJqalNxczhfUEhaN2xJRlp6dk54RGQxYkxvQVM1MURMMTRkMnNJZjZNRnZYM1Atam5iNkJuS0FMUjVtOTh3dnRpdTBmOGJhcFd1S19wd3MwX3A2aVVVYUV4bw?oc=5",
@@ -87,9 +76,9 @@
     },
     {
       "id": "ce6f17ba1d71a307e2c32a87",
-      "title": "Douglas County Schools face internet outage Tuesday - 9NEWS",
+      "title": "Douglas County Schools face internet outage Tuesday - 9News",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVVpdW4zaS03dHlDQ2FjWUs1ak11U3VPMXZSbDdjNEVsMHlfXzFseUVhdHZUNE5zQjlKR04teW5zelAwdEFxNEMzSTktUmVWM2Q0Ykg1dWhnZXcyOUo4ZUZkbUxtUGlqLTdubzRMYXVIWjhsSXdDeWdxRF9TZUdCSVhxd3dxbTN3YVRPZWQ5bkpaUjhnSkY4WkFEZFVyTzVWeTVuTWQ5ZUgyRkNiT1E5MG9mZGRQdHVhMXdnXzJVZ00?oc=5",
-      "summary": "Douglas County Schools face internet outage Tuesday 9NEWS",
+      "summary": "Douglas County Schools face internet outage Tuesday 9News",
       "published_at": "2026-12-15T16:15:00Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
@@ -106,6 +95,17 @@
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
       "score": 7
+    },
+    {
+      "id": "a226d5fc1cd55930115a949d",
+      "title": "KDDIの5G“普及期”戦略 屋内・低遅延・AI - Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oVFdTN3Y4ZExUMWlOTkttdDJNb2xsY1lHQzRXYVJ4Z3RZR0NPcDJIMTd1SjVGTzBDTWxrbF9KeWFZSHhhQmVKc2ZsSnp4UkktU0JQeTkwQnBzbmpFRWZteXZSTHU?oc=5",
+      "summary": "KDDIの5G“普及期”戦略 屋内・低遅延・AI Impress Watch",
+      "published_at": "2026-12-16T09:36:08Z",
+      "source": "Google News JP: network outage",
+      "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "性能・障害",
+      "score": 6
     }
   ]
 }

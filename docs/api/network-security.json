@@ -1,7 +1,7 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-19T06:57:37.019676Z",
+  "generated_at": "2026-12-19T13:11:49.149225Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
@@ -18,17 +18,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",
       "score": 24
-    },
-    {
-      "id": "d8da3015ffb0c63521ecebe1",
-      "title": "VPN機器の脆弱性対策はなぜ後回しになるのか—人を増やさずに侵入リスクを抑える、国産フルマネージドSASE「Verona」 - サイバーセキュリティ.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UX3M3YThRSWtTeWZRWXlFS0dfUktZNVJvNW5CNlBMb2w0a2FEUnNqMTU4NFpqSHlrQVRfdFN4WXdSc2Q3bUlveFNEUU55VER3N2prRHJJZGM?oc=5",
-      "summary": "VPN機器の脆弱性対策はなぜ後回しになるのか—人を増やさずに侵入リスクを抑える、国産フルマネージドSASE「Verona」 サイバーセキュリティ.com",
-      "published_at": "2026-12-16T04:04:13Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 16
     },
     {
       "id": "369d9ccb775c9cc86b2da4b5",
@@ -61,7 +50,7 @@
       "source": "Google News Global: router security",
       "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",
-      "score": 14
+      "score": 13
     },
     {
       "id": "adca3a7b65f1f0ee51c6330a",
@@ -97,22 +86,33 @@
       "score": 13
     },
     {
-      "id": "6f642072abb56553f6242a21",
-      "title": "Surfshark、完全な耐量子セキュリティを備えたVPNプロトコル「Dausos」をオープンソース化 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4ZG1MOWdaWnhOTFo1UjZqNW81UzI0ejB2Ynd5WWpfdjUzaFIwR1FTdks4MVF4UWRWOEtLOW1ILVFxVEV3NjgyRDJPWXNYUGM1ZzZhdXNubkNXd0JSSmgtcWUzTWpGSGctcmZKMHJoMmo4dw?oc=5",
-      "summary": "Surfshark、完全な耐量子セキュリティを備えたVPNプロトコル「Dausos」をオープンソース化 Infoseek",
-      "published_at": "2026-12-17T22:30:00Z",
+      "id": "83aff46c817c1fb4144b1e2b",
+      "title": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを（INTERNET Watch） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tdXBtQTN3cTNWM1E3c2MybmxOMm1QSXhBcDhSSnpTeDhRNF9ZVVBtNkwwSTQ5MnVYcFB0YkpjV0V2VW5PMnYzVGFVWGNmSGkxX2gzMmZCaE1nNTdYa0sxcm5yb1E0TmVxZl9CMDRzX2h2ZlB0THRzV25RTDV2TDA?oc=5",
+      "summary": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを（INTERNET Watch） Yahoo!ニュース",
+      "published_at": "2026-12-17T07:36:00Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
       "score": 12
     },
     {
-      "id": "83aff46c817c1fb4144b1e2b",
-      "title": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを（INTERNET Watch） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tdXBtQTN3cTNWM1E3c2MybmxOMm1QSXhBcDhSSnpTeDhRNF9ZVVBtNkwwSTQ5MnVYcFB0YkpjV0V2VW5PMnYzVGFVWGNmSGkxX2gzMmZCaE1nNTdYa0sxcm5yb1E0TmVxZl9CMDRzX2h2ZlB0THRzV25RTDV2TDA?oc=5",
-      "summary": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを（INTERNET Watch） Yahoo!ニュース",
+      "id": "25d44eda15561d10e3765fc7",
+      "title": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを (INTERNET Watch) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2g2SUh6U3BiWUdERDFQbFUyWHJyYVZoNm5GV3RfazROS3gxU1pkQ0ZRTUFmbGN2OWVtV1ZyZkpXd3FhaUtselVZN2RicGt6ZWlZZEw2c0swT0pJdXAwSUNSQTg4RktTeXNhcGNobXJSTGoxZ2I3eklkWWtOUnU0dEw5VFlXNDBHck1YNnN3?oc=5",
+      "summary": "ヤマハのWi-Fiアクセスポイント7製品に複数の脆弱性、対策ファームウェアへのアップデートを (INTERNET Watch) Yahoo!ニュース",
       "published_at": "2026-12-17T07:36:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 12
+    },
+    {
+      "id": "73332c57d452624184f00afd",
+      "title": "Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際のサイバー攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGQ0a1gwSmtFZW5sNkxHSVlvZ2FfQTZJSEozRXQwMlNaaTZwM2F1bFVnX3hMVzZQUVYwWEI0RnZLTEFydkJmQXN0LWE5RzZZX1JnTVFuSEpIaTVTTGUzUmxvdDBFejVSVWp4QWNyaU5FeXg3aHZRR1E5R3AxV3diVTBpS1l4SzV4dnNTVFRudVgxakdlWVE?oc=5",
+      "summary": "Cisco ASA・FTDにCVSS 10.0の重大な脆弱性「CVE-2026-131524」、実際のサイバー攻撃で悪用 認証不要でroot権限を奪取される恐れ|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ",
+      "published_at": "2026-12-16T23:05:14Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
