@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:35:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:30:45 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access - GBHackers News</title>
@@ -13,11 +13,11 @@
       <guid isPermaLink="false">d1e7cc1bddcd75a6b2ec81a4</guid>
       <description>種別: セキュリティ
 ソース: Google News Global: router security
-元記事日付: 2026-12-19 02:26
+元記事日付: 2026-12-17 15:15
 Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access GBHackers News</description>
       <pubDate>Thu, 17 Dec 2026 18:39:48 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-17T18:39:48.703912Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-18T17:26:16Z</sqm:sourcePublishedDate>
+      <sqm:sourcePublishedDate>2026-12-17T06:15:49Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
       <category>セキュリティ</category>
     </item>
