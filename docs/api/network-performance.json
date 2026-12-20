@@ -1,7 +1,7 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-20T08:44:08.405435Z",
+  "generated_at": "2026-12-20T14:51:46.017128Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
@@ -21,9 +21,9 @@
     },
     {
       "id": "f72a81d5a5725e2b57b59f0c",
-      "title": "Internet outage closes North Syracuse district schools - Spectrum News",
+      "title": "Internet outage closes North Syracuse district schools - Spectrum News NY1",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3lEM2dPT1Y4LWNTMWlZRjc3b3lUZzVHRWZTTWZTTGdjWkFwWEtabms1ekdUQ0ExdVNMWjZTeDNBRktwUWFNMF9iOC14VURIN01vNTh2Y0lvd0NDWEZieXZMOU9uNjFtWWlZR1dXdGhFeVhhWmV1bGg3ZW43RVZmelhlUExGSzJCSFhMc1pPYW5RajFRc2VIdkgzblBOc0lRWmk1NzdCOTFqb2JuTXNsTmlQZEpEVWFV?oc=5",
-      "summary": "Internet outage closes North Syracuse district schools Spectrum News",
+      "summary": "Internet outage closes North Syracuse district schools Spectrum News NY1",
       "published_at": "2026-12-17T21:15:00Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
@@ -39,7 +39,7 @@
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
-      "score": 8
+      "score": 7
     },
     {
       "id": "4a1bf74f1586d87eb166fc37",
