@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:17:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:27:14 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] ベトナムは、インターネット資源管理における中国との協力を強化し、IPv6、IPv6専用ネットワーク、AI、IoT、RPKI、および5G/6Gの展開を推進している。 - Vietnam.vn</title>
@@ -78,27 +78,27 @@ Internet outage affecting operations at McGhee Tyson Airport, Knox County librar
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] Bell internet outage affects Fort Erie, Ridgeway and beyond - Fort Erie Radio</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG1hWUhnbHlrdVlWaGROa1JHQkVTczFnNUFQMHJkZ0ZlODYzNzdEN3VDVkJqalNxczhfUEhaN2xJRlp6dk54RGQxYkxvQVM1MURMMTRkMnNJZjZNRnZYM1Atam5iNkJuS0FMUjVtOTh3dnRpdTBmOGJhcFd1S19wd3MwX3A2aVVVYUV4bw?oc=5</link>
-      <guid isPermaLink="false">71ceb857c8741d6a69146b90</guid>
+      <title>[性能・障害] Knox County libraries see ‘major internet outage’ - WVLT</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUJUeUJGbnplRVAxdElvcDREdUp4UGJLa2ZZZTUtTHhhNDdjUllySTRpUkNJRjBlOWdfdGVLX3hkVjdRQXZ5Wi13bDVMdWVFMTY0UW1TeFhrMmUwVzlESU9ROURVTGNTZnFMWEtVeXBvVUhRel9RX3Z5N0xpVXoyUmVCUmhGQQ?oc=5</link>
+      <guid isPermaLink="false">0cff8739bf51a3f912e1f714</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
-元記事日付: 2026-12-16 02:12
-Bell internet outage affects Fort Erie, Ridgeway and beyond Fort Erie Radio</description>
-      <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-15T17:12:36Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-17 06:52
+Knox County libraries see ‘major internet outage’ WVLT</description>
+      <pubDate>Sun, 20 Dec 2026 22:27:14 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-20T22:27:14.844330Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T21:52:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] Douglas County Schools face internet outage Tuesday - 9NEWS</title>
+      <title>[性能・障害] Douglas County Schools face internet outage Tuesday - 9News</title>
       <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVVpdW4zaS03dHlDQ2FjWUs1ak11U3VPMXZSbDdjNEVsMHlfXzFseUVhdHZUNE5zQjlKR04teW5zelAwdEFxNEMzSTktUmVWM2Q0Ykg1dWhnZXcyOUo4ZUZkbUxtUGlqLTdubzRMYXVIWjhsSXdDeWdxRF9TZUdCSVhxd3dxbTN3YVRPZWQ5bkpaUjhnSkY4WkFEZFVyTzVWeTVuTWQ5ZUgyRkNiT1E5MG9mZGRQdHVhMXdnXzJVZ00?oc=5</link>
       <guid isPermaLink="false">ce6f17ba1d71a307e2c32a87</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
 元記事日付: 2026-12-16 01:15
-Douglas County Schools face internet outage Tuesday 9NEWS</description>
+Douglas County Schools face internet outage Tuesday 9News</description>
       <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-15T16:15:00Z</sqm:sourcePublishedDate>

@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-20T19:17:11.586951Z",
+  "generated_at": "2026-12-20T22:27:12.645749Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -108,15 +108,15 @@
       "score": 12
     },
     {
-      "id": "7bc34521dc36e49ce71de5e1",
-      "title": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - Review 2026 - PCMag UK",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbGo2WlJRcnM0bXhKT0RpaTU0Y3NKWldBd29NT09KOTBTX3Z6NTJBVDlrVUZjV1hpYTdKSTVMWEZmZ0l1eWdoX1lsbXhtWEQzdVFWUWxjckFkWDdUZFJRQXhuUXJkMjNvR1ZSakV4TzZUczJwa2pWZlRQZXdrdV9hRkFlZ3dDVlFyRVdjemtfa05TZ0lYT0xqMEZXcGF2bEJwa3dySkhTaHB0blpDM3FfVlRSMA?oc=5",
-      "summary": "Asus ROG USB-BE92 Review: A Simple Way to Add Wi-Fi 7 to a Windows PC - Review 2026 PCMag UK",
-      "published_at": "2026-12-13T17:00:00Z",
+      "id": "e757f83d7b0d2d2a718450a3",
+      "title": "Asus puts seven 2.5GbE LAN ports on its ROG Strix Wi-Fi 7 router, and Amazon has it for $125 off - MIXED News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzBGLUw3MUUweC1GUnRaVzhpbGs2SVZqVVhlYmp5QUItcXZvQWk0ekU1aG9iQW9xRkVnZG5JWjI4dTJRVDUwdVhwTkJxNFIzdVZCcU94ZEpDMmJfRGZGeXZTY3FkaWxYaDg5YVJWMUpHWnRnN1NMMnpTT05HUDIzTWF0SkhVMU1aUkJBM3hCU2RKa3Zha2NUdGdR?oc=5",
+      "summary": "Asus puts seven 2.5GbE LAN ports on its ROG Strix Wi-Fi 7 router, and Amazon has it for $125 off MIXED News",
+      "published_at": "2026-12-14T09:09:27Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 11
+      "score": 12
     }
   ]
 }
