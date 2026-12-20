@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:51:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:17:12 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access - GBHackers News</title>
@@ -134,16 +134,16 @@ Surfshark、完全な耐量子セキュリティを備えたVPNプロトコル�
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] Active exploitation of Cisco ASA and FTD VPN vulnerability - Field Effect</title>
-      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOZlJRdXNFZ2plZDVXekE1MVRoTUowUlFHbEpmQU1OWDVFMV9kQktIcF9GdEZkR3NjYktCdzFzb1FwMkpidjlRYTE2X2twVlM2ZUI3NlptbURISzVJQ21rSmYyUlBHRUFJTHdVNHlienljMUtvMVl0QW1RMEVjanlFcng2SVUyV0dsc0E?oc=5</link>
-      <guid isPermaLink="false">25e44b08c0003c26e92b5753</guid>
+      <title>[セキュリティ] Critical Cisco firewall vulnerability under active exploitation - Australian Cyber Security Magazine</title>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXFQcThlNXVtNnJhUXkyaENhR1BrZzZOUXJaeFZKSmdVak02al9PdXN0cDM3Y1d5Y1ZuamV5OUU0RTE2ZHp1T3RWSFBuTFNmXzNiczZjN2tmclB2TWtJSE15TTlhNUxwMXR3M2VfQkZOd2JrLVV5bjFIMFR4cFdyWnhCdy1FT1FYcUJnUjhwN3oxX1pSRzNGZzhoWHpsRXJmejJKV0EwdGlZdmdwLXk2bg?oc=5</link>
+      <guid isPermaLink="false">7a460fd5afccb2b2acaa5d8d</guid>
       <description>種別: セキュリティ
 ソース: Google News Global: router security
-元記事日付: 2026-12-17 16:55
-Active exploitation of Cisco ASA and FTD VPN vulnerability Field Effect</description>
-      <pubDate>Sun, 20 Dec 2026 02:21:52 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-20T02:21:52.650059Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-17T07:55:30Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-17 08:40
+Critical Cisco firewall vulnerability under active exploitation Australian Cyber Security Magazine</description>
+      <pubDate>Sun, 20 Dec 2026 19:17:12 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-20T19:17:12.632178Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T23:40:43Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
       <category>セキュリティ</category>
     </item>
