@@ -1,7 +1,7 @@
 {
   "title": "国内ルーター市場ニュース",
   "description": "日本国内向けに、Wi-Fiルーター、ホームルーター、メッシュWi-Fi、ゲーミングルーター、ルーター製品・レビュー・価格関連ニュースを集約します。",
-  "generated_at": "2026-12-21T07:53:50.674737Z",
+  "generated_at": "2026-12-21T17:52:15.368617Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-domestic.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-domestic.json",
@@ -53,28 +53,6 @@
       "score": 15
     },
     {
-      "id": "862c5a793260aada227a091e",
-      "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 - BCN Retail",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83RDRGTldrV2VpVmJueUJ6eEFtblNqajJrS0syeVFWLUJVa21lc3UzdVdYS0pKUnlsRmlwYlBwODVrQW5vbHBQcHZ6aEVxZndDcmNPcHU4QzJIVWcyeGdGZGRTMUYyYzFnSDhETXRXSVp4UV90NGVyZTZ3?oc=5",
-      "summary": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 BCN Retail",
-      "published_at": "2026-12-07T08:00:00Z",
-      "source": "Google News JP: router vendors",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 15
-    },
-    {
-      "id": "0d15c5b041e2a0fa22214d96",
-      "title": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 (BCN) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1gxVGF2ME8xdEZVVGpab2NBcDBldl84VGpZX3VzcVRrN2dxQVdpd0hCRmNycGNrVld2WWh0VkJ4MWs1RlRPVkhDZmFkd2JFdHQ3WmJJNjl5RkV4QS0yTjdjbURST1BRU0JibEZKYlo5cGdNQnNicjhoU2VHa29WQzdDanVWUTJ5VDA3NC1n?oc=5",
-      "summary": "バッファローのWi-Fi 6対応モデルとWi-Fi 7対応モデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/7 (BCN) Yahoo!ニュース",
-      "published_at": "2026-12-07T08:00:00Z",
-      "source": "Google News JP: router vendors",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 15
-    },
-    {
       "id": "de8722869e18fe3e56797e5d",
       "title": "ネットギア、屋外対応Wi-Fi 7アクセスポイント「WBE700Y」とProAV向けモデル「WBE708Y」発売 - ｄメニューニュース",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOWItQ29vQ0xQQUhuU2xwOEVTVEhfV2hzZkZ0OGw4Q1RINFAxMGZQS3loc3BJSFVQU0lqNkxYVmtjdkwyYVRKd09fWkVsVU94dmNOUHpNekRYR1hEc2ZqT1I4QkxUaWc5UzJmNEVNNVE0UHZBNlA2NVg4YnkzajVVQjhWa0F6QXhoZWN4Mkx1WkpzbUtsLWp6b1k5bm4xN25tMTBTUnRyYVhPNy04bzNCN3h1ZmxvNUlVSzJvT3VUTC1VQ0VEVi0wSHpMblduREFOT2dnNW5FZ3dIZVJUOHdyY9IBkAFBVV95cUxNQUJCNTIyVDdMaDVxUzR3YWNJTkt4Ti1UNlNEZmsxQlpiNDY5Vi0xZjJvVzlkdzFDME9JQ3AzcXFhU2QzcExIOEpiT0pEZTFuLVM4TThvTy1MWVhwd2dPNkh3R1hvYXFua1FtWFJXdmVvRjNnZzJRZjNvNEJsd3B0NFJUSThkVTdkakkxY3V4cVA?oc=5",
@@ -94,7 +72,29 @@
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
-      "score": 12
+      "score": 11
+    },
+    {
+      "id": "d02510ddf5fb68319aecb526",
+      "title": "バッファローがTOP3まで独占 無線LANルーター人気ランキングTOP10 2026/12/14 - BCN Retail",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RZ1FwVERyVklFTi1PWGRwNEQ3MkRfenBKU01ocU13bHIweElkUHZQeE1LMHVZUXMyS0hPTW9wU1VWM0VPemtDMVVaUzNEckNmRk5QTkFqSWxYRzFhT3J3MWUwNGVFZkFWT0U5ZXVGWVQ4OFpaY3psQXR3?oc=5",
+      "summary": "バッファローがTOP3まで独占 無線LANルーター人気ランキングTOP10 2026/12/14 BCN Retail",
+      "published_at": "2026-12-14T03:00:00Z",
+      "source": "Google News JP: router vendors",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 10
+    },
+    {
+      "id": "6d1971c65b30552bc714edde",
+      "title": "バッファローがTOP3まで独占 無線LANルーター人気ランキングTOP10 2026/12/14 (BCN) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlBZaDdrNktYVGVETmlkY0FRTFpLZFk3M1UweUg5NmpJVXJGTUw4b2RoVEwyMkhyLTkyOTE0TTl4UndobmJralJKTGxnWlZQWF9PRFNidkx2VEI1LVM3ZTd5WTRoa3p3Mlh2c1RoRXk4QVVUSW4tMVlpTWVwdVdnS2U3cUJITnRIeERCdU9R?oc=5",
+      "summary": "バッファローがTOP3まで独占 無線LANルーター人気ランキングTOP10 2026/12/14 (BCN) Yahoo!ニュース",
+      "published_at": "2026-12-14T03:00:00Z",
+      "source": "Google News JP: router vendors",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 10
     }
   ]
 }

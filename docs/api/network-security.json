@@ -1,7 +1,7 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-21T07:53:52.752891Z",
+  "generated_at": "2026-12-21T17:52:18.248818Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
@@ -31,48 +31,15 @@
       "score": 18
     },
     {
-      "id": "d8da3015ffb0c63521ecebe1",
-      "title": "VPN機器の脆弱性対策はなぜ後回しになるのか—人を増やさずに侵入リスクを抑える、国産フルマネージドSASE「Verona」 - サイバーセキュリティ.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UX3M3YThRSWtTeWZRWXlFS0dfUktZNVJvNW5CNlBMb2w0a2FEUnNqMTU4NFpqSHlrQVRfdFN4WXdSc2Q3bUlveFNEUU55VER3N2prRHJJZGM?oc=5",
-      "summary": "VPN機器の脆弱性対策はなぜ後回しになるのか—人を増やさずに侵入リスクを抑える、国産フルマネージドSASE「Verona」 サイバーセキュリティ.com",
-      "published_at": "2026-12-16T04:04:13Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 16
-    },
-    {
-      "id": "369d9ccb775c9cc86b2da4b5",
-      "title": "Cisco confirms active exploitation of critical firewall vulnerability - MSSP Alert",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmFzZWl0bzk4TlF5U2xQWXB1UlZQNUVCOF9oWkt3ZVZKb1hqRjJFOVdaWExXMVJKT1N2cVRlb0gzaWNoZS1BQi1UYVBOdEk2QXYybkgxUG1WWHNLeUo3NmVWdmRzQzI4UnVkb0lfVkpHTVI4ZE14NklySjBTd2E1NkpieDhZYWRlVlEtVTlCbVBYTjVPZlVBMEJpdnY2TnRadDVB?oc=5",
-      "summary": "Cisco confirms active exploitation of critical firewall vulnerability MSSP Alert",
-      "published_at": "2026-12-18T15:02:05Z",
+      "id": "b6c01d9190f32d51e7d64955",
+      "title": "Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3FxQjI2S0Z6V25hTTFTejBqS2hwa3pkeHpZSWt1NWMtVThiclJPUmZaX2h2TUUzX0JCTXF2YU04d09OT1VUUk04TmppVnotSV9JV3pHV3dWMGNTRHFZUW1RbkNOY2psRlJ5LTRZSXhtcGF2dlRxOHFoT0xxRUloWTVfc0xuTXFNYURNOG9nQ2VfQnpFSGdLV0EwYWY3TW5fejVjQzMtV1I?oc=5",
+      "summary": "Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now Security Boulevard",
+      "published_at": "2026-12-21T10:12:10Z",
       "source": "Google News Global: router security",
       "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",
-      "score": 13
-    },
-    {
-      "id": "38c6f237914c5630f12fa78c",
-      "title": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability that could allow malicious actors to bypass security mechanisms and gain full control of devices - Hellasjournal.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOVmxqTEowcE43eUFXSW1ZUUJwSUVkZG5WeUdKc3JaRTlrZXBFa2NXeFJlczFZWm5Ub2Z6dTc5dzlVelNrYXQyOHpjeVlfUVl1OElRaWxHZzdCQjh0dkVzeEVtdnBmM0xXMjBOMm5veUw0ajZQOE8xOXA0WWRRb0JJVDJIWGtPTXFONXF5Umdrc2dGZzJLWmpsRmlEMnNFU29KY1NlMnNiUld6VEhpT05OYUF5RFNxZkxtdjVRV2FiUHVkUE1wZTkyQ2JtSjJreHZ2ZVM0TnRWUGE0OVUwbDltV1BNaGloWUVTWjNyQm9UTzBqZ09uamhoWmo3dm9vdENDVkFybW1qeGRpUmU0U2l1MGk5aEJkaHE1akdjREJ3amFJQ0VVR3daMzFfYXNHWlZETUQ2TU1vdlpYUmVtMDNtNlAxMFQtUjVvaW85TE81blVTYWF3Nnc?oc=5",
-      "summary": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability that could allow malicious actors to bypass security mechanisms and gain full control of devices Hellasjourna...",
-      "published_at": "2026-12-18T14:35:08Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "セキュリティ",
-      "score": 13
-    },
-    {
-      "id": "b5f6cf39012af7ab13a5adb7",
-      "title": "Cisco Warns Hackers Are Actively Exploiting Maximum-Severity Firewall Vulnerability Allowing Complete Device Takeover - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzN2ai12RVFQSFUyVjR0WUdiS1FOUnJNR08ybEsyMllqcl9aTmFXaVkzRU95ZldZdW9NUXg2SHRGMTBLUThBYzlMUjRNbTNDTWEzVGhKZm1GX1VtVWZnYnRIWlMzMGZVbzF3MWk2clpNT2d5R0ZueXRveVBuUDdubU5Yb3V5MTJHVnJiR1hEZUxad1NsRllpTw?oc=5",
-      "summary": "Cisco Warns Hackers Are Actively Exploiting Maximum-Severity Firewall Vulnerability Allowing Complete Device Takeover LinkedIn",
-      "published_at": "2026-12-18T10:00:29Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "セキュリティ",
-      "score": 13
+      "score": 14
     },
     {
       "id": "6d0540675845437a24c7e49f",
@@ -97,13 +64,35 @@
       "score": 12
     },
     {
-      "id": "c3c954e8bd6dee3e4d2c90d1",
-      "title": "ランサムウェア集団がGlobalProtect VPNの脆弱性を悪用――確認すべき点 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0JWeWdsc1FudjVwa2JlanlkYzVraUZVdkJ0RURYTGQ1XzJOSk41RjZiOFBhajBoQUowS3VmdndYN3hHUkcxNm02cmVFVkhMVzczaVEyT051ODByaENDYXRFdmhHZmg3ZjlBMkx1TUNSdFJ5QXN0eUlRTUV6S0NMYjE1ejltOFROQldOZkxn?oc=5",
-      "summary": "ランサムウェア集団がGlobalProtect VPNの脆弱性を悪用――確認すべき点 eSecurity Planet",
-      "published_at": "2026-12-18T08:00:00Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "id": "369d9ccb775c9cc86b2da4b5",
+      "title": "Cisco confirms active exploitation of critical firewall vulnerability - MSSP Alert",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmFzZWl0bzk4TlF5U2xQWXB1UlZQNUVCOF9oWkt3ZVZKb1hqRjJFOVdaWExXMVJKT1N2cVRlb0gzaWNoZS1BQi1UYVBOdEk2QXYybkgxUG1WWHNLeUo3NmVWdmRzQzI4UnVkb0lfVkpHTVI4ZE14NklySjBTd2E1NkpieDhZYWRlVlEtVTlCbVBYTjVPZlVBMEJpdnY2TnRadDVB?oc=5",
+      "summary": "Cisco confirms active exploitation of critical firewall vulnerability MSSP Alert",
+      "published_at": "2026-12-18T15:02:05Z",
+      "source": "Google News Global: router security",
+      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "セキュリティ",
+      "score": 12
+    },
+    {
+      "id": "38c6f237914c5630f12fa78c",
+      "title": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability that could allow malicious actors to bypass security mechanisms and gain full control of devices - Hellasjournal.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOVmxqTEowcE43eUFXSW1ZUUJwSUVkZG5WeUdKc3JaRTlrZXBFa2NXeFJlczFZWm5Ub2Z6dTc5dzlVelNrYXQyOHpjeVlfUVl1OElRaWxHZzdCQjh0dkVzeEVtdnBmM0xXMjBOMm5veUw0ajZQOE8xOXA0WWRRb0JJVDJIWGtPTXFONXF5Umdrc2dGZzJLWmpsRmlEMnNFU29KY1NlMnNiUld6VEhpT05OYUF5RFNxZkxtdjVRV2FiUHVkUE1wZTkyQ2JtSjJreHZ2ZVM0TnRWUGE0OVUwbDltV1BNaGloWUVTWjNyQm9UTzBqZ09uamhoWmo3dm9vdENDVkFybW1qeGRpUmU0U2l1MGk5aEJkaHE1akdjREJ3amFJQ0VVR3daMzFfYXNHWlZETUQ2TU1vdlpYUmVtMDNtNlAxMFQtUjVvaW85TE81blVTYWF3Nnc?oc=5",
+      "summary": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability that could allow malicious actors to bypass security mechanisms and gain full control of devices Hellasjourna...",
+      "published_at": "2026-12-18T14:35:08Z",
+      "source": "Google News Global: router security",
+      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "セキュリティ",
+      "score": 12
+    },
+    {
+      "id": "b5f6cf39012af7ab13a5adb7",
+      "title": "Cisco Warns Hackers Are Actively Exploiting Maximum-Severity Firewall Vulnerability Allowing Complete Device Takeover - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzN2ai12RVFQSFUyVjR0WUdiS1FOUnJNR08ybEsyMllqcl9aTmFXaVkzRU95ZldZdW9NUXg2SHRGMTBLUThBYzlMUjRNbTNDTWEzVGhKZm1GX1VtVWZnYnRIWlMzMGZVbzF3MWk2clpNT2d5R0ZueXRveVBuUDdubU5Yb3V5MTJHVnJiR1hEZUxad1NsRllpTw?oc=5",
+      "summary": "Cisco Warns Hackers Are Actively Exploiting Maximum-Severity Firewall Vulnerability Allowing Complete Device Takeover LinkedIn",
+      "published_at": "2026-12-18T10:00:29Z",
+      "source": "Google News Global: router security",
+      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",
       "score": 12
     },
@@ -113,6 +102,17 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVJHNk5HcTF4X2p5bHQtQ0dMNzlKTTFqUWt3S1JaX1lwbUF5T2RfUFZIY3Q5QlZ2R3FwOXR0RDduTkdUMkktYXRQMmhtSFM4Nm85TEl4MzRXdmowQmVibEpfWXlLY05oZFA1ckV4cFZYMjR2ZW5ERE5uYW93MHcwc1gxVUZSYl83aHBvdU1UcF9Rdw?oc=5",
       "summary": "Cisco VPN vulnerability: ASA and FTD fixed versions NeoTeo",
       "published_at": "2026-12-18T02:51:35Z",
+      "source": "Google News Global: router security",
+      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "セキュリティ",
+      "score": 12
+    },
+    {
+      "id": "25e44b08c0003c26e92b5753",
+      "title": "Active exploitation of Cisco ASA and FTD VPN vulnerability - Field Effect",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZlJRdXNFZ2plZDVXekE1MVRoTUowUlFHbEpmQU1OWDVFMV9kQktIcF9GdEZkR3NjYktCdzFzb1FwMkpidjlRYTE2X2twVlM2ZUI3NlptbURISzVJQ21rSmYyUlBHRUFJTHdVNHlienljMUtvMVl0QW1RMEVjanlFcng2SVUyV0dsc0E?oc=5",
+      "summary": "Active exploitation of Cisco ASA and FTD VPN vulnerability Field Effect",
+      "published_at": "2026-12-17T07:55:30Z",
       "source": "Google News Global: router security",
       "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",
