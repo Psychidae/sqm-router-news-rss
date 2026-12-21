@@ -1,11 +1,11 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-20T22:27:14.847221Z",
+  "generated_at": "2026-12-21T01:32:45.882832Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
-  "count": 9,
+  "count": 10,
   "errors": [],
   "items": [
     {
@@ -69,6 +69,17 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUJUeUJGbnplRVAxdElvcDREdUp4UGJLa2ZZZTUtTHhhNDdjUllySTRpUkNJRjBlOWdfdGVLX3hkVjdRQXZ5Wi13bDVMdWVFMTY0UW1TeFhrMmUwVzlESU9ROURVTGNTZnFMWEtVeXBvVUhRel9RX3Z5N0xpVXoyUmVCUmhGQQ?oc=5",
       "summary": "Knox County libraries see ‘major internet outage’ WVLT",
       "published_at": "2026-12-16T21:52:00Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "性能・障害",
+      "score": 7
+    },
+    {
+      "id": "71ceb857c8741d6a69146b90",
+      "title": "Bell internet outage affects Fort Erie, Ridgeway and beyond - Fort Erie Radio",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUG1hWUhnbHlrdVlWaGROa1JHQkVTczFnNUFQMHJkZ0ZlODYzNzdEN3VDVkJqalNxczhfUEhaN2xJRlp6dk54RGQxYkxvQVM1MURMMTRkMnNJZjZNRnZYM1Atam5iNkJuS0FMUjVtOTh3dnRpdTBmOGJhcFd1S19wd3MwX3A2aVVVYUV4bw?oc=5",
+      "summary": "Bell internet outage affects Fort Erie, Ridgeway and beyond Fort Erie Radio",
+      "published_at": "2026-12-15T17:12:36Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",

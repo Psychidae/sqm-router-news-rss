@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:27:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:32:44 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access - GBHackers News</title>
@@ -32,20 +32,6 @@ VPN機器の脆弱性対策はなぜ後回しになるのか—人を増やさ�
       <pubDate>Sat, 19 Dec 2026 23:30:50 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-19T23:30:50.132186Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-16T04:04:13Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] シスコのファイアウォールVPNにCVSS10.0の脆弱性 11月から悪用確認、回避策なし (ビジネス＋IT) - Yahoo!ニュース</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQRGo5NUVNR3hEU1J3Vnd3RU9HUi1ISmhrZU5rS21yWGFRaTJSNktoV0IzVzN4S1lVM3VJQjcxb19jZVJ2bk5tYVVMZzJZcXQ2dWVRNnd2TENZdHFFV0d4aE9LYlhQeFl4ZVI2YmVmTm43aGxSRXpxOVZRM2RBUVhEVkJCVTdMU1pJX0k2NXRn?oc=5</link>
-      <guid isPermaLink="false">6d0540675845437a24c7e49f</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-20 08:12
-シスコのファイアウォールVPNにCVSS10.0の脆弱性 11月から悪用確認、回避策なし (ビジネス＋IT) Yahoo!ニュース</description>
-      <pubDate>Sun, 20 Dec 2026 08:44:07 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-20T08:44:07.250639Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-19T23:12:41Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -106,6 +92,20 @@ Cisco VPN vulnerability: ASA and FTD fixed versions NeoTeo</description>
       <category>セキュリティ</category>
     </item>
     <item>
+      <title>[セキュリティ] シスコのファイアウォールVPNにCVSS10.0の脆弱性 11月から悪用確認、回避策なし (ビジネス＋IT) - Yahoo!ニュース</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQRGo5NUVNR3hEU1J3Vnd3RU9HUi1ISmhrZU5rS21yWGFRaTJSNktoV0IzVzN4S1lVM3VJQjcxb19jZVJ2bk5tYVVMZzJZcXQ2dWVRNnd2TENZdHFFV0d4aE9LYlhQeFl4ZVI2YmVmTm43aGxSRXpxOVZRM2RBUVhEVkJCVTdMU1pJX0k2NXRn?oc=5</link>
+      <guid isPermaLink="false">6d0540675845437a24c7e49f</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-20 08:12
+シスコのファイアウォールVPNにCVSS10.0の脆弱性 11月から悪用確認、回避策なし (ビジネス＋IT) Yahoo!ニュース</description>
+      <pubDate>Sun, 20 Dec 2026 08:44:07 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-20T08:44:07.250639Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-19T23:12:41Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
       <title>[セキュリティ] シスコのファイアウォールVPNにCVSS10.0の脆弱性 11月から悪用確認、回避策なし - ビジネス+IT</title>
       <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBaFZfaGlGeTRPcThPeTdMdHNhbWFqbzJaVWstRnl3Q2F2WGFzc1ctejhqR3BDeWh1MVRSSUZYdnBSSzlLMjZKRUt3ajFPVHhMV29r?oc=5</link>
       <guid isPermaLink="false">9641d23e106d5caff6cba8b1</guid>
@@ -134,17 +134,17 @@ Cisco VPN vulnerability: ASA and FTD fixed versions NeoTeo</description>
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] Surfshark、完全な耐量子セキュリティを備えたVPNプロトコル「Dausos」をオープンソース化 - PR TIMES</title>
-      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE4yTGRYc2wyUEk2N1haVnJFb2JwLS1DbnlrdTdYYkpNWUsxSlVVWWxTMUdNdlJIWE9hX0oxZkVBV0tUMUtBZ2tmSFNZelk0cWlvanphODhXSjZRblVWLUVwVE8ycmd3WWpWWmU4?oc=5</link>
-      <guid isPermaLink="false">0ac6714b77a10506c8138df6</guid>
+      <title>[セキュリティ] Critical Cisco firewall vulnerability under active exploitation - Australian Cyber Security Magazine</title>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXFQcThlNXVtNnJhUXkyaENhR1BrZzZOUXJaeFZKSmdVak02al9PdXN0cDM3Y1d5Y1ZuamV5OUU0RTE2ZHp1T3RWSFBuTFNmXzNiczZjN2tmclB2TWtJSE15TTlhNUxwMXR3M2VfQkZOd2JrLVV5bjFIMFR4cFdyWnhCdy1FT1FYcUJnUjhwN3oxX1pSRzNGZzhoWHpsRXJmejJKV0EwdGlZdmdwLXk2bg?oc=5</link>
+      <guid isPermaLink="false">7a460fd5afccb2b2acaa5d8d</guid>
       <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-18 07:30
-Surfshark、完全な耐量子セキュリティを備えたVPNプロトコル「Dausos」をオープンソース化 PR TIMES</description>
-      <pubDate>Sun, 20 Dec 2026 14:51:45 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-20T14:51:45.029704Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-17T22:30:02Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+ソース: Google News Global: router security
+元記事日付: 2026-12-17 08:40
+Critical Cisco firewall vulnerability under active exploitation Australian Cyber Security Magazine</description>
+      <pubDate>Mon, 21 Dec 2026 01:32:44 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-21T01:32:44.772782Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T23:40:43Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
       <category>セキュリティ</category>
     </item>
   </channel>
