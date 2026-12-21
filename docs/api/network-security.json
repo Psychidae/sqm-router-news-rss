@@ -1,7 +1,7 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-21T01:32:44.773693Z",
+  "generated_at": "2026-12-21T07:53:52.752891Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
@@ -18,6 +18,17 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",
       "score": 22
+    },
+    {
+      "id": "0b50a224c548f0703ca789f4",
+      "title": "Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策なし - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GT0RZeVVrRzVieC1DVFZ4QVA0MThYZmdIam9WUFZMN0xLNi1rR0prR0dyTEJTdG80amE0RFRHcDFkMTduSmtVc1lEV01pbXIwZEE?oc=5",
+      "summary": "Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策なし サイバーセキュリティ.com",
+      "published_at": "2026-12-21T04:42:16Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 18
     },
     {
       "id": "d8da3015ffb0c63521ecebe1",
@@ -64,17 +75,6 @@
       "score": 13
     },
     {
-      "id": "adca3a7b65f1f0ee51c6330a",
-      "title": "Cisco VPN vulnerability: ASA and FTD fixed versions - NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVJHNk5HcTF4X2p5bHQtQ0dMNzlKTTFqUWt3S1JaX1lwbUF5T2RfUFZIY3Q5QlZ2R3FwOXR0RDduTkdUMkktYXRQMmhtSFM4Nm85TEl4MzRXdmowQmVibEpfWXlLY05oZFA1ckV4cFZYMjR2ZW5ERE5uYW93MHcwc1gxVUZSYl83aHBvdU1UcF9Rdw?oc=5",
-      "summary": "Cisco VPN vulnerability: ASA and FTD fixed versions NeoTeo",
-      "published_at": "2026-12-18T02:51:35Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "セキュリティ",
-      "score": 13
-    },
-    {
       "id": "6d0540675845437a24c7e49f",
       "title": "シスコのファイアウォールVPNにCVSS10.0の脆弱性 11月から悪用確認、回避策なし (ビジネス＋IT) - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRGo5NUVNR3hEU1J3Vnd3RU9HUi1ISmhrZU5rS21yWGFRaTJSNktoV0IzVzN4S1lVM3VJQjcxb19jZVJ2bk5tYVVMZzJZcXQ2dWVRNnd2TENZdHFFV0d4aE9LYlhQeFl4ZVI2YmVmTm43aGxSRXpxOVZRM2RBUVhEVkJCVTdMU1pJX0k2NXRn?oc=5",
@@ -108,11 +108,11 @@
       "score": 12
     },
     {
-      "id": "7a460fd5afccb2b2acaa5d8d",
-      "title": "Critical Cisco firewall vulnerability under active exploitation - Australian Cyber Security Magazine",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXFQcThlNXVtNnJhUXkyaENhR1BrZzZOUXJaeFZKSmdVak02al9PdXN0cDM3Y1d5Y1ZuamV5OUU0RTE2ZHp1T3RWSFBuTFNmXzNiczZjN2tmclB2TWtJSE15TTlhNUxwMXR3M2VfQkZOd2JrLVV5bjFIMFR4cFdyWnhCdy1FT1FYcUJnUjhwN3oxX1pSRzNGZzhoWHpsRXJmejJKV0EwdGlZdmdwLXk2bg?oc=5",
-      "summary": "Critical Cisco firewall vulnerability under active exploitation Australian Cyber Security Magazine",
-      "published_at": "2026-12-16T23:40:43Z",
+      "id": "adca3a7b65f1f0ee51c6330a",
+      "title": "Cisco VPN vulnerability: ASA and FTD fixed versions - NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYVJHNk5HcTF4X2p5bHQtQ0dMNzlKTTFqUWt3S1JaX1lwbUF5T2RfUFZIY3Q5QlZ2R3FwOXR0RDduTkdUMkktYXRQMmhtSFM4Nm85TEl4MzRXdmowQmVibEpfWXlLY05oZFA1ckV4cFZYMjR2ZW5ERE5uYW93MHcwc1gxVUZSYl83aHBvdU1UcF9Rdw?oc=5",
+      "summary": "Cisco VPN vulnerability: ASA and FTD fixed versions NeoTeo",
+      "published_at": "2026-12-18T02:51:35Z",
       "source": "Google News Global: router security",
       "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",

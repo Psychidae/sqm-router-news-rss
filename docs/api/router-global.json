@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-21T01:32:43.624962Z",
+  "generated_at": "2026-12-21T07:53:51.697410Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -42,6 +42,17 @@
       "score": 17
     },
     {
+      "id": "e79777f6dd90a4ca678882e0",
+      "title": "Gryphon Atlas Max AI-powered Wi-Fi 7 Router Review - Controlled Network Coverage - TweakTown",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON2VKNUkwdU5XOTVvRDQ2WmFsakNxS05pS1QydVBDazhCdk9ZV19CTVU1TUJyYzJlTVlLLVZJUU40X0RfQ0ZmelJLLVlPZ1k3d1FDdDZZam15TmZrT0FEaHRLT3drZ0R2YnlXNUxDa2hFMlZrbFFScFpKbDJUZWU3OUg1YWVJMVA4eXhYR0pUMXFaSms3ZktfYmtlSVNLYUlRMUh4ZzVOMnNyb084STNjWlRteXNucHFCMExLZ3hQQQ?oc=5",
+      "summary": "Gryphon Atlas Max AI-powered Wi-Fi 7 Router Review - Controlled Network Coverage TweakTown",
+      "published_at": "2026-12-16T15:20:02Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 17
+    },
+    {
       "id": "e663d5abf3dce67b8129ae55",
       "title": "ASUS ZenWiFi BN12 Mesh Router Review - BN19000 Wi-Fi 8 provides superb range - TweakTown",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0hNTHd3U0xVMmZ0NUg2ODNaMVZjUEhZWVVJSHJXMTF4UVdTV0hqeG1UcVhOZWh4THhzaV91VXVhdk1FeWRoRFNQdG1JZzBONnhvWWViX2FoTC1haEJGMmwzLXZBOW5PbG90THFwMEp1ZzRyRHhSRkhYZHRZbjkzVlJUUWNjZWpycy0tV01XdndBSE54bGRKMTRCWDBpR3NCSWtGanJSaDN2bkNMWjlNXzB6azNyblR0TkE?oc=5",
@@ -69,17 +80,6 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wd0NmcDlqVHJBaG1XT2hYZWJTeGVZb1BlX21IckJSMFhYSGpBeG5xQ0RhX1Bkclk5RmpTY3Q3ZU5UdWdBRlhWNWwtSkVDTW8wcGxqN1RaTS1WbWlldWhSVzFjVWY1WE1HS1FoeldtckRhMVlzSVNz?oc=5",
       "summary": "I tested the Gryphon Atlas Max Wi-Fi 7 mesh router — and its free, built-in security makes it a top pick for networking newbies Tom's Guide",
       "published_at": "2026-12-09T08:00:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 16
-    },
-    {
-      "id": "6fc456c84cd40421da8b3c70",
-      "title": "Asus ROG Rapture GT-BN98 Review: Wi-Fi 7 PC Hits 2.1 Gbps on Draft Wi-Fi 8 Router - Windows Forum",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNXRnRTA2ZmRnMUYyR05nd1NIbzV1REdkZEl0M1RmMFNCcEc4Y29Jb1M4TGVKRXctQ0drSjZPdFJJU2duMlhUSmZZbmVGdEVHZ1l3TWlMVE9MWnlaVmxCam1aeExoODF4NlY0U2xocTZpNm9PNnhjZzBqaHdKQTh0ZnNXUXdNc0hpYzJPd0MzY19NTjRianJVd2NkdVJWVURWb3Rwam9zam9hbi1LR3V4eGVncFcwdlZjNXc?oc=5",
-      "summary": "Asus ROG Rapture GT-BN98 Review: Wi-Fi 7 PC Hits 2.1 Gbps on Draft Wi-Fi 8 Router Windows Forum",
-      "published_at": "2026-12-07T03:12:49Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
