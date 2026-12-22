@@ -5,8 +5,22 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:57:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:49:45 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
+    <item>
+      <title>[性能・障害] Computational Study Prioritizes Fungal Metabolites for HIV Latency Research - Bioengineer.org</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlFrcy05aDl5aElFWUw5SUNDNUZZQWl3WWRBS2hxbjNTOHo3czR2SEUxSmpSMmJiUEZBekJ5aC05WFNDdDdiQmZGbHJ2bzMyYmhpc3VlbmcySl9kNF9hbEEyZHQzUG81LUUwNTYyMWxIa1JlTGd2LUhIQVc4OXNPVUVNUnRWek9FRkpYRDN4ZFRqVWZLS2w4Sk5aNEQ3V1VocHc?oc=5</link>
+      <guid isPermaLink="false">a9c3de0d77b6e4a495bb7633</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-23 05:07
+Computational Study Prioritizes Fungal Metabolites for HIV Latency Research Bioengineer.org</description>
+      <pubDate>Tue, 22 Dec 2026 20:49:45 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-22T20:49:45.315193Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-22T20:07:06Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
     <item>
       <title>[性能・障害] ベトナムは、インターネット資源管理における中国との協力を強化し、IPv6、IPv6専用ネットワーク、AI、IoT、RPKI、および5G/6Gの展開を推進している。 - Vietnam.vn</title>
       <link>https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWVM3dUZNQjVJTnJUdVkwbFBDQ1M0Q2Jhc2J0aVJDR0I0MjE0TFNEYnJZbGtvR1g2NjAtV05vS0R4c191TGUzWEVVbEQ1dUIydWEwanBvNHBoYVhqSUotMFdPUXVNYVB3TVZjV1NoVHo3NGh1MF80QVUwaVNvZ2V6RjBvamc0d0RsNnJldnd5VF9Qd3BTQlFtR2ZjT0VhVHN1UFhOdXlpX3VOOEtwRTdNdU9ma0xndGI5TUxQSGtveTZ4VUtmbHVWellqUzdRQUFDQzU3VEdncFJ1S2cydW5aVHVWOTNjYXlRaE04?oc=5</link>
@@ -74,20 +88,6 @@ Internet outage affecting operations at McGhee Tyson Airport, Knox County librar
       <pubDate>Fri, 18 Dec 2026 22:44:11 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-18T22:44:11.509735Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-17T04:16:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Douglas County Schools face internet outage Tuesday - 9News</title>
-      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVVpdW4zaS03dHlDQ2FjWUs1ak11U3VPMXZSbDdjNEVsMHlfXzFseUVhdHZUNE5zQjlKR04teW5zelAwdEFxNEMzSTktUmVWM2Q0Ykg1dWhnZXcyOUo4ZUZkbUxtUGlqLTdubzRMYXVIWjhsSXdDeWdxRF9TZUdCSVhxd3dxbTN3YVRPZWQ5bkpaUjhnSkY4WkFEZFVyTzVWeTVuTWQ5ZUgyRkNiT1E5MG9mZGRQdHVhMXdnXzJVZ00?oc=5</link>
-      <guid isPermaLink="false">ce6f17ba1d71a307e2c32a87</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-16 01:15
-Douglas County Schools face internet outage Tuesday 9News</description>
-      <pubDate>Wed, 16 Dec 2026 07:41:40 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-16T07:41:40.701991Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-15T16:15:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>

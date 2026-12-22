@@ -1,7 +1,7 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-22T14:57:16.808928Z",
+  "generated_at": "2026-12-22T20:49:44.179696Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
@@ -31,6 +31,17 @@
       "score": 17
     },
     {
+      "id": "971b4828c0801a6412a06669",
+      "title": "Cisco orders emergency fix as hackers exploit max-severity firewall VPN flaw, CISA sets Dec. 19 deadline - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR1ZNSzNtSlRiandickplNWw3aDAtdmFlcEV6WGV6dzFDNlJoNGwyZ2oySUZ6a1pfckxWTUZqNVk1VUduNm9ERjMyazRtYzh3UUd0TlAxSnRtZThwdVk3WlhNV21ZQWFtZnh5ckt3SkhtTnUtMUN0VU5sbjdCdVhkUGJvd3NDeVlfRW9RVEwyTzNMcE05WFFobXVIOXpJd1h1NEFR?oc=5",
+      "summary": "Cisco orders emergency fix as hackers exploit max-severity firewall VPN flaw, CISA sets Dec. 19 deadline CEO Economy",
+      "published_at": "2026-12-17T15:26:39Z",
+      "source": "Google News Global: router security",
+      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "セキュリティ",
+      "score": 17
+    },
+    {
       "id": "ae5646cb17fa2aeeecc4a644",
       "title": "フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 - ASCII.jp",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VWXBLVmpNUDhlcTYwdGZ4dmJPa05vU1p5eUJFQ3E0aHNsZ1BJRDJXUUV4SHlWMjVZQ25PUDVjc0pPQmFhM2FTeUttNExpOFpmeHd4WQ?oc=5",
@@ -49,17 +60,6 @@
       "published_at": "2026-12-22T01:00:00Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 13
-    },
-    {
-      "id": "b6c01d9190f32d51e7d64955",
-      "title": "Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now - Security Boulevard",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3FxQjI2S0Z6V25hTTFTejBqS2hwa3pkeHpZSWt1NWMtVThiclJPUmZaX2h2TUUzX0JCTXF2YU04d09OT1VUUk04TmppVnotSV9JV3pHV3dWMGNTRHFZUW1RbkNOY2psRlJ5LTRZSXhtcGF2dlRxOHFoT0xxRUloWTVfc0xuTXFNYURNOG9nQ2VfQnpFSGdLV0EwYWY3TW5fejVjQzMtV1I?oc=5",
-      "summary": "Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now Security Boulevard",
-      "published_at": "2026-12-21T10:12:10Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",
       "score": 13
     },
