@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:19:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:50:07 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] Hackers Exploit Critical Cisco Firewall VPN Vulnerability to Gain Root Access - GBHackers News</title>
@@ -50,20 +50,6 @@ Cisco orders emergency fix as hackers exploit max-severity firewall VPN flaw, CI
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 - ASCII.jp</title>
-      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VWXBLVmpNUDhlcTYwdGZ4dmJPa05vU1p5eUJFQ3E0aHNsZ1BJRDJXUUV4SHlWMjVZQ25PUDVjc0pPQmFhM2FTeUttNExpOFpmeHd4WQ?oc=5</link>
-      <guid isPermaLink="false">ae5646cb17fa2aeeecc4a644</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-22 11:58
-フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 ASCII.jp</description>
-      <pubDate>Tue, 22 Dec 2026 14:57:16 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-22T14:57:16.808022Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-22T02:58:46Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
       <title>[セキュリティ] Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now - Security Boulevard</title>
       <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3FxQjI2S0Z6V25hTTFTejBqS2hwa3pkeHpZSWt1NWMtVThiclJPUmZaX2h2TUUzX0JCTXF2YU04d09OT1VUUk04TmppVnotSV9JV3pHV3dWMGNTRHFZUW1RbkNOY2psRlJ5LTRZSXhtcGF2dlRxOHFoT0xxRUloWTVfc0xuTXFNYURNOG9nQ2VfQnpFSGdLV0EwYWY3TW5fejVjQzMtV1I?oc=5</link>
       <guid isPermaLink="false">b6c01d9190f32d51e7d64955</guid>
@@ -75,6 +61,20 @@ Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now Security Bou
       <sqm:firstSeenDate>2026-12-23T01:19:53.280995Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-21T10:12:10Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 - ASCII.jp</title>
+      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VWXBLVmpNUDhlcTYwdGZ4dmJPa05vU1p5eUJFQ3E0aHNsZ1BJRDJXUUV4SHlWMjVZQ25PUDVjc0pPQmFhM2FTeUttNExpOFpmeHd4WQ?oc=5</link>
+      <guid isPermaLink="false">ae5646cb17fa2aeeecc4a644</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-22 11:58
+フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 ASCII.jp</description>
+      <pubDate>Tue, 22 Dec 2026 14:57:16 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-22T14:57:16.808022Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-22T02:58:46Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
     <item>
