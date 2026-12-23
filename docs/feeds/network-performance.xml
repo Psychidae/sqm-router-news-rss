@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:49:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:19:54 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] Computational Study Prioritizes Fungal Metabolites for HIV Latency Research - Bioengineer.org</title>
@@ -78,16 +78,16 @@ North Syracuse Central School District closed today due to internet outage Syrac
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] Internet outage affecting operations at McGhee Tyson Airport, Knox County libraries - WVLT</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd0QzUmhnS3dBMGwxU255a2EycVNMQ0NTQ1JubE9ZR2p0SklKOW9pOWhNYW5PWnRsZEpQa3U3VUdidzNsUm5ucTVtYy1xWk9BVlQyMUtPdDZqbUZCLVlpYnRXeGR6bm9NVTZQTkMzeWlTNWFzQ3NNcmZadTYyby11VHJwb0IwTnhnQTNWSS01UGpMWGxKb1BqVVpidGdjMllEME93NVFGV3F1SUdhdlhZRGRmYWpkZlRo?oc=5</link>
-      <guid isPermaLink="false">4a1bf74f1586d87eb166fc37</guid>
+      <title>[性能・障害] Knox County libraries see ‘major internet outage’ - WVLT</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUJUeUJGbnplRVAxdElvcDREdUp4UGJLa2ZZZTUtTHhhNDdjUllySTRpUkNJRjBlOWdfdGVLX3hkVjdRQXZ5Wi13bDVMdWVFMTY0UW1TeFhrMmUwVzlESU9ROURVTGNTZnFMWEtVeXBvVUhRel9RX3Z5N0xpVXoyUmVCUmhGQQ?oc=5</link>
+      <guid isPermaLink="false">0cff8739bf51a3f912e1f714</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
-元記事日付: 2026-12-17 13:16
-Internet outage affecting operations at McGhee Tyson Airport, Knox County libraries WVLT</description>
-      <pubDate>Fri, 18 Dec 2026 22:44:11 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-18T22:44:11.509735Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-17T04:16:00Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-17 06:52
+Knox County libraries see ‘major internet outage’ WVLT</description>
+      <pubDate>Wed, 23 Dec 2026 01:19:54 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-23T01:19:54.394455Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T21:52:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>

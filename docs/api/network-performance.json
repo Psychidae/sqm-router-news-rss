@@ -1,7 +1,7 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-22T20:49:45.315919Z",
+  "generated_at": "2026-12-23T01:19:54.395130Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
@@ -64,11 +64,11 @@
       "score": 7
     },
     {
-      "id": "4a1bf74f1586d87eb166fc37",
-      "title": "Internet outage affecting operations at McGhee Tyson Airport, Knox County libraries - WVLT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd0QzUmhnS3dBMGwxU255a2EycVNMQ0NTQ1JubE9ZR2p0SklKOW9pOWhNYW5PWnRsZEpQa3U3VUdidzNsUm5ucTVtYy1xWk9BVlQyMUtPdDZqbUZCLVlpYnRXeGR6bm9NVTZQTkMzeWlTNWFzQ3NNcmZadTYyby11VHJwb0IwTnhnQTNWSS01UGpMWGxKb1BqVVpidGdjMllEME93NVFGV3F1SUdhdlhZRGRmYWpkZlRo?oc=5",
-      "summary": "Internet outage affecting operations at McGhee Tyson Airport, Knox County libraries WVLT",
-      "published_at": "2026-12-17T04:16:00Z",
+      "id": "0cff8739bf51a3f912e1f714",
+      "title": "Knox County libraries see ‘major internet outage’ - WVLT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTUJUeUJGbnplRVAxdElvcDREdUp4UGJLa2ZZZTUtTHhhNDdjUllySTRpUkNJRjBlOWdfdGVLX3hkVjdRQXZ5Wi13bDVMdWVFMTY0UW1TeFhrMmUwVzlESU9ROURVTGNTZnFMWEtVeXBvVUhRel9RX3Z5N0xpVXoyUmVCUmhGQQ?oc=5",
+      "summary": "Knox County libraries see ‘major internet outage’ WVLT",
+      "published_at": "2026-12-16T21:52:00Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
