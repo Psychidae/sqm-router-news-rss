@@ -5,8 +5,22 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:50:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:45:30 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
+    <item>
+      <title>[性能・障害] 1.2 cr users hit after Indian Bank internet outage persists - Rediff.com</title>
+      <link>https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNnN0azlSNWxvbklsU25NdlJMWGJMTnNnQ0l5YXNRVzdFa2ZINWNna0cybG9iM3NFX29QeWNEaWFnbnNZemRZd3R1UzZCVGZEdGRrM3d6LTZ4MUI4czVnUVpIb1FLT3pSVDdIMkdTSzRuT3ZBMmhvbUktS0h6SGdNVkVPZ0p1eDF1cmlwekhEelZ0VndYMDBKMEhjd1duTUcyRzktWDJZTjFRMHJvMTJxMUg1a0xEOTVNcmJJd0FDdTcyZDZNRVpFNWlUQmxMSE9TZFJsejhwbkRXLTA?oc=5</link>
+      <guid isPermaLink="false">429dd1c973a83bb2e29032a7</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-23 18:10
+1.2 cr users hit after Indian Bank internet outage persists Rediff.com</description>
+      <pubDate>Wed, 23 Dec 2026 15:45:30 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-23T15:45:30.259230Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-23T09:10:16Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
     <item>
       <title>[性能・障害] Computational Study Prioritizes Fungal Metabolites for HIV Latency Research - Bioengineer.org</title>
       <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlFrcy05aDl5aElFWUw5SUNDNUZZQWl3WWRBS2hxbjNTOHo3czR2SEUxSmpSMmJiUEZBekJ5aC05WFNDdDdiQmZGbHJ2bzMyYmhpc3VlbmcySl9kNF9hbEEyZHQzUG81LUUwNTYyMWxIa1JlTGd2LUhIQVc4OXNPVUVNUnRWek9FRkpYRDN4ZFRqVWZLS2w4Sk5aNEQ3V1VocHc?oc=5</link>
@@ -19,20 +33,6 @@ Computational Study Prioritizes Fungal Metabolites for HIV Latency Research Bioe
       <sqm:firstSeenDate>2026-12-22T20:49:45.315193Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-22T20:07:06Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] ベトナムは、インターネット資源管理における中国との協力を強化し、IPv6、IPv6専用ネットワーク、AI、IoT、RPKI、および5G/6Gの展開を推進している。 - Vietnam.vn</title>
-      <link>https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWVM3dUZNQjVJTnJUdVkwbFBDQ1M0Q2Jhc2J0aVJDR0I0MjE0TFNEYnJZbGtvR1g2NjAtV05vS0R4c191TGUzWEVVbEQ1dUIydWEwanBvNHBoYVhqSUotMFdPUXVNYVB3TVZjV1NoVHo3NGh1MF80QVUwaVNvZ2V6RjBvamc0d0RsNnJldnd5VF9Qd3BTQlFtR2ZjT0VhVHN1UFhOdXlpX3VOOEtwRTdNdU9ma0xndGI5TUxQSGtveTZ4VUtmbHVWellqUzdRQUFDQzU3VEdncFJ1S2cydW5aVHVWOTNjYXlRaE04?oc=5</link>
-      <guid isPermaLink="false">22b7531a545fa5b8db76bdf9</guid>
-      <description>種別: 性能・障害
-ソース: Google News JP: network outage
-元記事日付: 2026-12-20 23:11
-ベトナムは、インターネット資源管理における中国との協力を強化し、IPv6、IPv6専用ネットワーク、AI、IoT、RPKI、および5G/6Gの展開を推進している。 Vietnam.vn</description>
-      <pubDate>Tue, 22 Dec 2026 14:57:17 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-22T14:57:17.816482Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-20T14:11:01Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
     <item>
@@ -89,6 +89,20 @@ Knox County libraries see ‘major internet outage’ WVLT</description>
       <sqm:firstSeenDate>2026-12-23T01:19:54.394455Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-16T21:52:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] ベトナムは、インターネット資源管理における中国との協力を強化し、IPv6、IPv6専用ネットワーク、AI、IoT、RPKI、5G/6Gの展開を推進している。 - Vietnam.vn</title>
+      <link>https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWVM3dUZNQjVJTnJUdVkwbFBDQ1M0Q2Jhc2J0aVJDR0I0MjE0TFNEYnJZbGtvR1g2NjAtV05vS0R4c191TGUzWEVVbEQ1dUIydWEwanBvNHBoYVhqSUotMFdPUXVNYVB3TVZjV1NoVHo3NGh1MF80QVUwaVNvZ2V6RjBvamc0d0RsNnJldnd5VF9Qd3BTQlFtR2ZjT0VhVHN1UFhOdXlpX3VOOEtwRTdNdU9ma0xndGI5TUxQSGtveTZ4VUtmbHVWellqUzdRQUFDQzU3VEdncFJ1S2cydW5aVHVWOTNjYXlRaE04?oc=5</link>
+      <guid isPermaLink="false">22b7531a545fa5b8db76bdf9</guid>
+      <description>種別: 性能・障害
+ソース: Google News JP: network outage
+元記事日付: 2026-12-20 23:11
+ベトナムは、インターネット資源管理における中国との協力を強化し、IPv6、IPv6専用ネットワーク、AI、IoT、RPKI、5G/6Gの展開を推進している。 Vietnam.vn</description>
+      <pubDate>Tue, 22 Dec 2026 14:57:17 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-22T14:57:17.816482Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-20T14:11:01Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
     <item>
