@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:23:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:52:02 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml</docs>
     <item>
       <title>[海外ルーターニュース] D-Link DPN-BE7212GR BE7200 10G Wi-Fi 7 Mesh Router Review - SMBtech</title>
@@ -19,20 +19,6 @@ D-Link DPN-BE7212GR BE7200 10G Wi-Fi 7 Mesh Router Review SMBtech</description>
       <sqm:firstSeenDate>2026-12-19T06:57:36.065647Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-19T01:56:55Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News US: router products</source>
-      <category>海外ルーターニュース</category>
-    </item>
-    <item>
-      <title>[海外ルーターニュース] Best Wi-Fi router deals 2026 — nab big discounts on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh routers from TP-Link, Netgear, ASUS and more - Tom's Hardware</title>
-      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0xpS3BGSDQ0aERtUmxRak1ad25zaGtub081aEV1LURWdEJuSEhZTW1jQVNhWWQzYWZyaDhjOGRhX184Rjl1TUtwLW8zaXkxUVR1eHlnZUo1R0E5cUo0cFREbVktWDJTNVVkeGczaGE0aFdMZWpmN1lFakFFbGxQZnQtMHZ2VVB1QUo4c1RGcld0TTFqYlpMRQ?oc=5</link>
-      <guid isPermaLink="false">24780df936673f9e4a065091</guid>
-      <description>種別: 海外ルーターニュース
-ソース: Google News Global: home networking
-元記事日付: 2026-12-16 20:58
-Best Wi-Fi router deals 2026 — nab big discounts on Wi-Fi 7, Wi-Fi 6E, Wi-Fi 6, and mesh routers from TP-Link, Netgear, ASUS and more Tom's Hardware</description>
-      <pubDate>Thu, 24 Dec 2026 01:23:58 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-24T01:23:58.313417Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-16T11:58:55Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
       <category>海外ルーターニュース</category>
     </item>
     <item>
@@ -144,6 +130,20 @@ OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Ro
       <pubDate>Wed, 23 Dec 2026 15:45:28 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-23T15:45:28.204615Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-22T08:51:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News US: router products</source>
+      <category>海外ルーターニュース</category>
+    </item>
+    <item>
+      <title>[海外ルーターニュース] Home Wi-Fi Security Checklist: Update Router Firmware, Disable WPS and Isolate IoT Devices - Windows Forum</title>
+      <link>https://news.google.com/rss/articles/CBMizAFBVV95cUxOa1NpNjBFVDBnWVZZVy05bG9CbWhxXzVVRnhMYUlkUm13c24tWnVSRzZqREwyVlFQYmpLOWF6Zk5yNGxvLV9NQzkybXV2WjR0LXE4OGNwSV9iSzZTbEFmQkZ0UTJKNXlRQUtqeGxnakxJV3NIdnlheXFWaWNLb1VDN2R1bTlRRkl0MEk0X1AtUmhySm1aLWszMHcxWTJQYmxUYThRRUc5Tm82eTRGVFF5bHRoRWkzQ05SY2VzcFQxMmQ2cW5zS2J2TFpXMG8?oc=5</link>
+      <guid isPermaLink="false">f9f6713309aae29dc16eea5d</guid>
+      <description>種別: 海外ルーターニュース
+ソース: Google News US: router products
+元記事日付: 2026-12-22 05:02
+Home Wi-Fi Security Checklist: Update Router Firmware, Disable WPS and Isolate IoT Devices Windows Forum</description>
+      <pubDate>Thu, 24 Dec 2026 07:52:02 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-24T07:52:02.735568Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-21T20:02:14Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News US: router products</source>
       <category>海外ルーターニュース</category>
     </item>
