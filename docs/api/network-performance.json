@@ -1,24 +1,13 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-24T07:52:04.868678Z",
+  "generated_at": "2026-12-24T15:39:51.588602Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
-  "count": 8,
+  "count": 7,
   "errors": [],
   "items": [
-    {
-      "id": "429dd1c973a83bb2e29032a7",
-      "title": "1.2 cr users hit after Indian Bank internet outage persists - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNnN0azlSNWxvbklsU25NdlJMWGJMTnNnQ0l5YXNRVzdFa2ZINWNna0cybG9iM3NFX29QeWNEaWFnbnNZemRZd3R1UzZCVGZEdGRrM3d6LTZ4MUI4czVnUVpIb1FLT3pSVDdIMkdTSzRuT3ZBMmhvbUktS0h6SGdNVkVPZ0p1eDF1cmlwekhEelZ0VndYMDBKMEhjd1duTUcyRzktWDJZTjFRMHJvMTJxMUg1a0xEOTVNcmJJd0FDdTcyZDZNRVpFNWlUQmxMSE9TZFJsejhwbkRXLTA?oc=5",
-      "summary": "1.2 cr users hit after Indian Bank internet outage persists Rediff.com",
-      "published_at": "2026-12-23T09:10:16Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 9
-    },
     {
       "id": "0a74be28af6fb33448421fdd",
       "title": "ドコモ回線、4人に1人が乗り換え検討！ 通信障害・流出不安・料金改定で離脱する？！ - DXマガジン",
@@ -27,6 +16,17 @@
       "published_at": "2026-12-24T03:42:20Z",
       "source": "Google News JP: network outage",
       "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "性能・障害",
+      "score": 8
+    },
+    {
+      "id": "429dd1c973a83bb2e29032a7",
+      "title": "1.2 cr users hit after Indian Bank internet outage persists - Rediff.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNnN0azlSNWxvbklsU25NdlJMWGJMTnNnQ0l5YXNRVzdFa2ZINWNna0cybG9iM3NFX29QeWNEaWFnbnNZemRZd3R1UzZCVGZEdGRrM3d6LTZ4MUI4czVnUVpIb1FLT3pSVDdIMkdTSzRuT3ZBMmhvbUktS0h6SGdNVkVPZ0p1eDF1cmlwekhEelZ0VndYMDBKMEhjd1duTUcyRzktWDJZTjFRMHJvMTJxMUg1a0xEOTVNcmJJd0FDdTcyZDZNRVpFNWlUQmxMSE9TZFJsejhwbkRXLTA?oc=5",
+      "summary": "1.2 cr users hit after Indian Bank internet outage persists Rediff.com",
+      "published_at": "2026-12-23T09:10:16Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
       "score": 8
     },
@@ -58,17 +58,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3lEM2dPT1Y4LWNTMWlZRjc3b3lUZzVHRWZTTWZTTGdjWkFwWEtabms1ekdUQ0ExdVNMWjZTeDNBRktwUWFNMF9iOC14VURIN01vNTh2Y0lvd0NDWEZieXZMOU9uNjFtWWlZR1dXdGhFeVhhWmV1bGg3ZW43RVZmelhlUExGSzJCSFhMc1pPYW5RajFRc2VIdkgzblBOc0lRWmk1NzdCOTFqb2JuTXNsTmlQZEpEVWFV?oc=5",
       "summary": "Internet outage closes North Syracuse district schools Spectrum News",
       "published_at": "2026-12-17T21:15:00Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 7
-    },
-    {
-      "id": "ab3bd6f8611e6a8420614371",
-      "title": "North Syracuse Central School District closed today due to internet outage - Syracuse.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZzBSTWJkWlc4V1JPdTBkemxZa2tySWNMcXJTNUpoNkU3WjNWMWtfaERGV1lONk9nMVRuaUhiMENta2hGWEVhdl9HS0l6RFF4M1JCa05RX2tXcl9NRVllWUVaTjc5YWhETXBXR3F4dTIxT0k0TXk3VHRGXzA2NHQ0emRVbEx5QkNRYXBzN1czcUlkbW5iZVExMTE4bkZpMUNrYmhrMENNSzF6QUhJNEJpNXFIRjRDdk5oLXZFMkh6Tlc3azNB?oc=5",
-      "summary": "North Syracuse Central School District closed today due to internet outage Syracuse.com",
-      "published_at": "2026-12-17T13:25:00Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
