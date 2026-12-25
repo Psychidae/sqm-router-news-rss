@@ -1,13 +1,24 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-25T01:16:46.076450Z",
+  "generated_at": "2026-12-25T07:41:23.399051Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
   "count": 10,
   "errors": [],
   "items": [
+    {
+      "id": "0b50a224c548f0703ca789f4",
+      "title": "Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策なし - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GT0RZeVVrRzVieC1DVFZ4QVA0MThYZmdIam9WUFZMN0xLNi1rR0prR0dyTEJTdG80amE0RFRHcDFkMTduSmtVc1lEV01pbXIwZEE?oc=5",
+      "summary": "Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策なし サイバーセキュリティ.com",
+      "published_at": "2026-12-21T04:42:16Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 16
+    },
     {
       "id": "c73625e5f9cc1e0fd8667ff3",
       "title": "GL.iNet router vulnerability rated 10/10, update your firmware - Pasquale Pillitteri",
@@ -90,7 +101,7 @@
       "title": "シスコのファイアウォールVPNにCVSS10.0の脆弱性 11月から悪用確認、回避策なし (ビジネス＋IT) - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRGo5NUVNR3hEU1J3Vnd3RU9HUi1ISmhrZU5rS21yWGFRaTJSNktoV0IzVzN4S1lVM3VJQjcxb19jZVJ2bk5tYVVMZzJZcXQ2dWVRNnd2TENZdHFFV0d4aE9LYlhQeFl4ZVI2YmVmTm43aGxSRXpxOVZRM2RBUVhEVkJCVTdMU1pJX0k2NXRn?oc=5",
       "summary": "シスコのファイアウォールVPNにCVSS10.0の脆弱性 11月から悪用確認、回避策なし (ビジネス＋IT) Yahoo!ニュース",
-      "published_at": "2026-12-19T23:12:41Z",
+      "published_at": "2026-12-19T22:05:06Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
@@ -102,17 +113,6 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBaFZfaGlGeTRPcThPeTdMdHNhbWFqbzJaVWstRnl3Q2F2WGFzc1ctejhqR3BDeWh1MVRSSUZYdnBSSzlLMjZKRUt3ajFPVHhMV29r?oc=5",
       "summary": "シスコのファイアウォールVPNにCVSS10.0の脆弱性 11月から悪用確認、回避策なし ビジネス+IT",
       "published_at": "2026-12-19T21:54:00Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 11
-    },
-    {
-      "id": "5b278f3e41f56de1a6d258fc",
-      "title": "WatchGuard Firewareの脆弱性により、悪意あるVPNサーバーがroot権限を取得可能に - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZlE3ZEprRERrWWJrbkx6RmRFTWI1bk5IdEtvaHlTY21zQzcxaEQ3RVZHU3dFdk5XTUJNSlBoOW1BUE5EemlhRHhwYUxPVUdGcXhtZm9QSUJUeHJnSHpIdlZvM3lWQlFrSXdLUlpiSE1XOXJsWFY3WTVhWXlNazctOTJCMzI?oc=5",
-      "summary": "WatchGuard Firewareの脆弱性により、悪意あるVPNサーバーがroot権限を取得可能に eSecurity Planet",
-      "published_at": "2026-12-18T08:00:00Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
