@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:11:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:31:07 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] 1.2 cr users hit after Indian Bank internet outage persists - Rediff.com</title>
@@ -22,34 +22,6 @@
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] Computational Study Prioritizes Fungal Metabolites for HIV Latency Research - Bioengineer.org</title>
-      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlFrcy05aDl5aElFWUw5SUNDNUZZQWl3WWRBS2hxbjNTOHo3czR2SEUxSmpSMmJiUEZBekJ5aC05WFNDdDdiQmZGbHJ2bzMyYmhpc3VlbmcySl9kNF9hbEEyZHQzUG81LUUwNTYyMWxIa1JlTGd2LUhIQVc4OXNPVUVNUnRWek9FRkpYRDN4ZFRqVWZLS2w4Sk5aNEQ3V1VocHc?oc=5</link>
-      <guid isPermaLink="false">a9c3de0d77b6e4a495bb7633</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-23 05:07
-Computational Study Prioritizes Fungal Metabolites for HIV Latency Research Bioengineer.org</description>
-      <pubDate>Tue, 22 Dec 2026 20:49:45 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-22T20:49:45.315193Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-22T20:07:06Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] 通信障害は今起きてる？日本のリアルタイムマップ - GeoBlackout</title>
-      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLSklSd2VWb1JycGd0cHVJQm1PMXc4NGx6cFM0eHhsQTF5TFAxUjB2X21fcWdkbFlBYnRjLU50TTlpLV84XzViWVdYMnFOYkFrZ2NiNQ?oc=5</link>
-      <guid isPermaLink="false">baca65720c1473e5097dba68</guid>
-      <description>種別: 性能・障害
-ソース: Google News JP: network outage
-元記事日付: 2026-12-24 14:02
-通信障害は今起きてる？日本のリアルタイムマップ GeoBlackout</description>
-      <pubDate>Fri, 25 Dec 2026 07:41:24 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-25T07:41:24.502486Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-24T05:02:01Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
       <title>[性能・障害] ドコモ回線、4人に1人が乗り換え検討！ 通信障害・流出不安・料金改定で離脱する？！ - DXマガジン</title>
       <link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NSXFFdGg2alBpc3FFaUYxM2YxbXBJRE1NZ1BDbkh6YmJZZ21vYkw0UGh2Mk5fd1pTdmxQVlBFV3l5MVhETURKRGFOSGdVZw?oc=5</link>
       <guid isPermaLink="false">0a74be28af6fb33448421fdd</guid>
@@ -61,6 +33,20 @@ Computational Study Prioritizes Fungal Metabolites for HIV Latency Research Bioe
       <sqm:firstSeenDate>2026-12-24T07:52:04.867832Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-24T03:42:20Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] Computational Study Prioritizes Fungal Metabolites for HIV Latency Research - Bioengineer.org</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlFrcy05aDl5aElFWUw5SUNDNUZZQWl3WWRBS2hxbjNTOHo3czR2SEUxSmpSMmJiUEZBekJ5aC05WFNDdDdiQmZGbHJ2bzMyYmhpc3VlbmcySl9kNF9hbEEyZHQzUG81LUUwNTYyMWxIa1JlTGd2LUhIQVc4OXNPVUVNUnRWek9FRkpYRDN4ZFRqVWZLS2w4Sk5aNEQ3V1VocHc?oc=5</link>
+      <guid isPermaLink="false">a9c3de0d77b6e4a495bb7633</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-23 05:07
+Computational Study Prioritizes Fungal Metabolites for HIV Latency Research Bioengineer.org</description>
+      <pubDate>Tue, 22 Dec 2026 20:49:45 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-22T20:49:45.315193Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-22T20:07:06Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
     <item>
