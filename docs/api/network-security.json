@@ -1,7 +1,7 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-25T07:41:23.399051Z",
+  "generated_at": "2026-12-25T15:11:04.508662Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
@@ -28,7 +28,7 @@
       "source": "Google News Global: router security",
       "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",
-      "score": 13
+      "score": 12
     },
     {
       "id": "28d4901e568f539902e07228",
@@ -64,37 +64,15 @@
       "score": 12
     },
     {
-      "id": "369d9ccb775c9cc86b2da4b5",
-      "title": "Cisco confirms active exploitation of critical firewall vulnerability - MSSP Alert",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmFzZWl0bzk4TlF5U2xQWXB1UlZQNUVCOF9oWkt3ZVZKb1hqRjJFOVdaWExXMVJKT1N2cVRlb0gzaWNoZS1BQi1UYVBOdEk2QXYybkgxUG1WWHNLeUo3NmVWdmRzQzI4UnVkb0lfVkpHTVI4ZE14NklySjBTd2E1NkpieDhZYWRlVlEtVTlCbVBYTjVPZlVBMEJpdnY2TnRadDVB?oc=5",
-      "summary": "Cisco confirms active exploitation of critical firewall vulnerability MSSP Alert",
-      "published_at": "2026-12-18T15:02:05Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "id": "c3c954e8bd6dee3e4d2c90d1",
+      "title": "ランサムウェア集団がGlobalProtect VPNの脆弱性を悪用――確認すべき点 - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0JWeWdsc1FudjVwa2JlanlkYzVraUZVdkJ0RURYTGQ1XzJOSk41RjZiOFBhajBoQUowS3VmdndYN3hHUkcxNm02cmVFVkhMVzczaVEyT051ODByaENDYXRFdmhHZmg3ZjlBMkx1TUNSdFJ5QXN0eUlRTUV6S0NMYjE1ejltOFROQldOZkxn?oc=5",
+      "summary": "ランサムウェア集団がGlobalProtect VPNの脆弱性を悪用――確認すべき点 eSecurity Planet",
+      "published_at": "2026-12-21T08:00:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 12
-    },
-    {
-      "id": "38c6f237914c5630f12fa78c",
-      "title": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability that could allow malicious actors to bypass security mechanisms and gain full control of devices - Hellasjournal.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOVmxqTEowcE43eUFXSW1ZUUJwSUVkZG5WeUdKc3JaRTlrZXBFa2NXeFJlczFZWm5Ub2Z6dTc5dzlVelNrYXQyOHpjeVlfUVl1OElRaWxHZzdCQjh0dkVzeEVtdnBmM0xXMjBOMm5veUw0ajZQOE8xOXA0WWRRb0JJVDJIWGtPTXFONXF5Umdrc2dGZzJLWmpsRmlEMnNFU29KY1NlMnNiUld6VEhpT05OYUF5RFNxZkxtdjVRV2FiUHVkUE1wZTkyQ2JtSjJreHZ2ZVM0TnRWUGE0OVUwbDltV1BNaGloWUVTWjNyQm9UTzBqZ09uamhoWmo3dm9vdENDVkFybW1qeGRpUmU0U2l1MGk5aEJkaHE1akdjREJ3amFJQ0VVR3daMzFfYXNHWlZETUQ2TU1vdlpYUmVtMDNtNlAxMFQtUjVvaW85TE81blVTYWF3Nnc?oc=5",
-      "summary": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability that could allow malicious actors to bypass security mechanisms and gain full control of devices Hellasjourna...",
-      "published_at": "2026-12-18T14:35:08Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "セキュリティ",
-      "score": 12
-    },
-    {
-      "id": "b5f6cf39012af7ab13a5adb7",
-      "title": "Cisco Warns Hackers Are Actively Exploiting Maximum-Severity Firewall Vulnerability Allowing Complete Device Takeover - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzN2ai12RVFQSFUyVjR0WUdiS1FOUnJNR08ybEsyMllqcl9aTmFXaVkzRU95ZldZdW9NUXg2SHRGMTBLUThBYzlMUjRNbTNDTWEzVGhKZm1GX1VtVWZnYnRIWlMzMGZVbzF3MWk2clpNT2d5R0ZueXRveVBuUDdubU5Yb3V5MTJHVnJiR1hEZUxad1NsRllpTw?oc=5",
-      "summary": "Cisco Warns Hackers Are Actively Exploiting Maximum-Severity Firewall Vulnerability Allowing Complete Device Takeover LinkedIn",
-      "published_at": "2026-12-18T10:00:29Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "セキュリティ",
-      "score": 12
+      "score": 11
     },
     {
       "id": "6d0540675845437a24c7e49f",
@@ -117,6 +95,28 @@
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
       "score": 11
+    },
+    {
+      "id": "37fc232d427770b0014351e8",
+      "title": "OSSのWAF「ModSecurity」に71件のセキュリティ修正、WAF回避やサービス妨害の恐れ 2.9.17・3.0.19を公開 - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEhUeENOSXhxZ2Z0Znd6elpCUWpPSk5oc2R6VWZGcGJDRU8wOEI5N0xpUmdaNDZ3dWI5b1ppLXNJMFRVdGxkMlFEVDNNOTRzWkJLQlFUYzBCSnUxcDBEeTZURDVjcGwyNC15c0JxcHJiQjh2SDE5bFYteS16UDNDU3NmS3pYVTN2VzFVYlE5TVN0RTJ3TXR2OUxnOU10blZCX0JLMHJ3?oc=5",
+      "summary": "OSSのWAF「ModSecurity」に71件のセキュリティ修正、WAF回避やサービス妨害の恐れ 2.9.17・3.0.19を公開 合同会社ロケットボーイズ",
+      "published_at": "2026-12-25T01:30:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 8
+    },
+    {
+      "id": "88025fc9f78e4889c7a3e37f",
+      "title": "Butter Networkのルーター脆弱性悪用、Tronにも拡大 損失は320万ドルに迫る - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kdmlzQjRIc2FxZFZGQ0RCd1VmWC1RS1FkVUpPWGx4T1c1eG5JM3BVazY1RkxrNVNzQWRMdGZKV0NQNUZPdklJQ29taGg1ckczTWFCT0VodkZNem5aenhqZFVSNGxFVzNMMThsSkNTaEdITXU1?oc=5",
+      "summary": "Butter Networkのルーター脆弱性悪用、Tronにも拡大 損失は320万ドルに迫る BigGo ファイナンス",
+      "published_at": "2026-12-24T14:35:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 7
     }
   ]
 }
