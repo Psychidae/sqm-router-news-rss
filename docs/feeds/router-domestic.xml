@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>日本国内向けに、Wi-Fiルーター、ホームルーター、メッシュWi-Fi、ゲーミングルーター、ルーター製品・レビュー・価格関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:51:13 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:16:44 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/router-domestic.xml</docs>
     <item>
       <title>[国内ルーター市場] ゲーミングルーターから低価格モデルまで、ZTEのWi-Fiルーターが安い！ - INTERNET Watch</title>
@@ -22,58 +22,100 @@
       <category>国内ルーター市場</category>
     </item>
     <item>
-      <title>[国内ルーター市場] NURO、IPアドレス占有可の「ゲーミングルーター」オプションを提供開始・ルーターはWi-Fi 7対応のeeroが利用可能 - 24Wireless</title>
-      <link>https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoY0ZZeHlwSzRXRkRqdDN2UmpCU3hWR05ieXZ1ODRkcUJ0QWtDZ1pVanlJeTh2S2djbWJxbTk5STVsRHBCQXhMTERhWVdiTVJhdEF3bWktUEFvOG9nS2c?oc=5</link>
-      <guid isPermaLink="false">32efc0392acd0e2a3944710e</guid>
+      <title>[国内ルーター市場] バッファローのWi-FiルーターがAmazonでタイムセール中 2.5Gbps対応Wi-Fi 7ルーター「WSR6500BE6P/N10G」は2万8780円 - INTERNET Watch</title>
+      <link>https://news.google.com/rss/articles/CBMicEFVX3lxTFBSNjBtVDhEazNDdWJJajBkbU1xUmk3eF9DeFRsaVhEWHY0dGE5N1ZYWDR6YnBrRWdwTGZyYlN1SkdWYTl4Vm1tRVltSEVxc3p3RTFiOTA4ZG1EcEg3X2kxMHlXUklGM2FHdmc0U0tuNGU?oc=5</link>
+      <guid isPermaLink="false">0979c002f2d8808f9865cd47</guid>
       <description>種別: 国内ルーター市場
-ソース: Google News JP: router products
-元記事日付: 2026-12-22 14:53
-NURO、IPアドレス占有可の「ゲーミングルーター」オプションを提供開始・ルーターはWi-Fi 7対応のeeroが利用可能 24Wireless</description>
-      <pubDate>Tue, 22 Dec 2026 07:01:07 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-22T07:01:07.739388Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-22T05:53:07Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router products</source>
+ソース: Google News JP: router vendors
+元記事日付: 2026-12-14 17:00
+バッファローのWi-FiルーターがAmazonでタイムセール中 2.5Gbps対応Wi-Fi 7ルーター「WSR6500BE6P/N10G」は2万8780円 INTERNET Watch</description>
+      <pubDate>Fri, 25 Dec 2026 01:16:44 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-25T01:16:44.080888Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-14T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router vendors</source>
       <category>国内ルーター市場</category>
     </item>
     <item>
-      <title>[国内ルーター市場] 売れてるのはWi-Fi 6対応モデル 無線LANルーター人気ランキングTOP10 2026/12/21 - BCN Retail</title>
-      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE5PTy1GVDdGWE9KM3NOOWNaM2IxOXk2X19LanF3RU05ajlXVFlEeHZmY0ctRVhLUGRWdGJKclZuRV9XR2FISGRidElZRThzLWZJeUNodVd2X2lyZFlKTWJUcEtDUjFhMkZhTjBzNmt0WENBekplazI3U3FR?oc=5</link>
-      <guid isPermaLink="false">cccf1751f3e527686cb8fd1a</guid>
+      <title>[国内ルーター市場] 28%引き！Wi-Fi 7対応トラベルルーター「ASUS RT-BE3600 Go」【Amazon タイムセール】 - Jetstream</title>
+      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVhRenZzNXkzMzJEU0FZU094eWJPOC1oMlFSRENYY2RfZEVxeFFNOUxzbDRCTFlMN1FuT1JHeDJZZlhQYUVzWEs0STlQRmxlWWRzdXc0UWpHdmVyXzd6WTZmWlV5dUNzMkF4V1VkaTFnLVNjdzZMbmFFLXJtMmlKNENIQQ?oc=5</link>
+      <guid isPermaLink="false">0c2149046d86efb9f2b06cdc</guid>
       <description>種別: 国内ルーター市場
-ソース: Google News JP: router products
-元記事日付: 2026-12-21 12:00
-売れてるのはWi-Fi 6対応モデル 無線LANルーター人気ランキングTOP10 2026/12/21 BCN Retail</description>
-      <pubDate>Thu, 24 Dec 2026 20:51:13 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-24T20:51:13.800367Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-21T03:00:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router products</source>
+ソース: Google News JP: router vendors
+元記事日付: 2026-12-18 19:26
+28%引き！Wi-Fi 7対応トラベルルーター「ASUS RT-BE3600 Go」【Amazon タイムセール】 Jetstream</description>
+      <pubDate>Fri, 25 Dec 2026 01:16:44 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-25T01:16:44.080888Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-18T10:26:55Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router vendors</source>
       <category>国内ルーター市場</category>
     </item>
     <item>
-      <title>[国内ルーター市場] 世界初のWiFi 8ゲーミングルーター「ROG Rapture GT-BN98」が発売！AI Game Boostで遅延を最大34％低減 - Gamer</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IYVl3UVAybVZxanN0VlU4T0Q0a0FjZnBDN1lRVXlaamJEdmJtRlAtWVIzc0RBQ0ZQVTRyVDBFcURjTDZFeG9ZUjhwTWRuSmNfcXoyMmNJMnZ1Y3lVc05v?oc=5</link>
-      <guid isPermaLink="false">9f574d990bab2c98c9d16ea7</guid>
+      <title>[国内ルーター市場] バッファローがTOP3まで独占 無線LANルーター人気ランキングTOP10 2026/12/14 - BCN Retail</title>
+      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1RZ1FwVERyVklFTi1PWGRwNEQ3MkRfenBKU01ocU13bHIweElkUHZQeE1LMHVZUXMyS0hPTW9wU1VWM0VPemtDMVVaUzNEckNmRk5QTkFqSWxYRzFhT3J3MWUwNGVFZkFWT0U5ZXVGWVQ4OFpaY3psQXR3?oc=5</link>
+      <guid isPermaLink="false">d02510ddf5fb68319aecb526</guid>
       <description>種別: 国内ルーター市場
-ソース: Google News JP: router products
-元記事日付: 2026-12-17 09:18
-世界初のWiFi 8ゲーミングルーター「ROG Rapture GT-BN98」が発売！AI Game Boostで遅延を最大34％低減 Gamer</description>
-      <pubDate>Thu, 24 Dec 2026 20:51:13 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-24T20:51:13.800367Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-17T00:18:11Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router products</source>
+ソース: Google News JP: router vendors
+元記事日付: 2026-12-14 17:00
+バッファローがTOP3まで独占 無線LANルーター人気ランキングTOP10 2026/12/14 BCN Retail</description>
+      <pubDate>Fri, 25 Dec 2026 01:16:44 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-25T01:16:44.080888Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-14T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router vendors</source>
       <category>国内ルーター市場</category>
     </item>
     <item>
-      <title>[国内ルーター市場] 【王者交代ならず】楽天モバイルのホームルーターはL13で十分？新型L14と実測比較 - ライブドアニュース</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xM1ZFVkdDbUJDM2dwTEtSN0ZhZzlUR0tLSmFfUlhrY0tLZW5LVndUUENGVVN1RndYSEl6VmRKZXBxbnhrUHVMUE13X3p4SmpsSmtYdklBSmNXdF9pdjM4?oc=5</link>
-      <guid isPermaLink="false">a031963fed2f17bef64ad76f</guid>
+      <title>[国内ルーター市場] バッファローがTOP3まで独占 無線LANルーター人気ランキングTOP10 2026/12/14 (BCN) - Yahoo!ニュース</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlBZaDdrNktYVGVETmlkY0FRTFpLZFk3M1UweUg5NmpJVXJGTUw4b2RoVEwyMkhyLTkyOTE0TTl4UndobmJralJKTGxnWlZQWF9PRFNidkx2VEI1LVM3ZTd5WTRoa3p3Mlh2c1RoRXk4QVVUSW4tMVlpTWVwdVdnS2U3cUJITnRIeERCdU9R?oc=5</link>
+      <guid isPermaLink="false">6d1971c65b30552bc714edde</guid>
+      <description>種別: 国内ルーター市場
+ソース: Google News JP: router vendors
+元記事日付: 2026-12-14 12:00
+バッファローがTOP3まで独占 無線LANルーター人気ランキングTOP10 2026/12/14 (BCN) Yahoo!ニュース</description>
+      <pubDate>Fri, 25 Dec 2026 01:16:44 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-25T01:16:44.080888Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-14T03:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router vendors</source>
+      <category>国内ルーター市場</category>
+    </item>
+    <item>
+      <title>[国内ルーター市場] MediaTekの脆弱性でAsus、TP-Link、XiaomiのルーターにパスワードなしでWi-Fi接続可能 - Pasquale Pillitteri</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjlESnZkRWJqRFg0S1lwa2J5dG94T0tZSWg2bU5hSGVuMHl6cFpfLVl6dWtnMVJvQUN1cmN5dDZMZTBUN2lBbjlBSjdsZ1FPT1N4QjlWQlltb2hZOHlWRGpDdUtWZTV6b3hjOUp2bzFiQ2UtMlhkSWNUd24tSzNscXNyaDlmVTlYTS1BVlNVY0NQSmhB?oc=5</link>
+      <guid isPermaLink="false">2a8cc3f795ab6a08c047ce0f</guid>
+      <description>種別: 国内ルーター市場
+ソース: Google News JP: router vendors
+元記事日付: 2026-12-13 17:00
+MediaTekの脆弱性でAsus、TP-Link、XiaomiのルーターにパスワードなしでWi-Fi接続可能 Pasquale Pillitteri</description>
+      <pubDate>Fri, 25 Dec 2026 01:16:44 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-25T01:16:44.080888Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-13T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router vendors</source>
+      <category>国内ルーター市場</category>
+    </item>
+    <item>
+      <title>[国内ルーター市場] 「Wi-Fi 8」で何が変わる？ 「Wi-Fi 7」と“速さ勝負”はしない、無線LANの新たな進化：年末年始に振り返る2026年ニュース - ITmedia</title>
+      <link>https://news.google.com/rss/articles/CBMickFVX3lxTE9obkpXY09UdEw2VXFlNTAtOXcxYVh3WU1NNTdJVERQWVRHVEVrTEZDM1VodnR0Z0FZdkoyQmVWMFRCSUE2d3Z1eXR2a1g2NFdDVl9jTHJURWJTVng3RS13a2R6eUljdndxWDhrSmxGcHAzdw?oc=5</link>
+      <guid isPermaLink="false">fb0d83f467c5ad18ec6c66ce</guid>
+      <description>種別: 国内ルーター市場
+ソース: Google News JP: router vendors
+元記事日付: 2026-12-22 17:00
+「Wi-Fi 8」で何が変わる？ 「Wi-Fi 7」と“速さ勝負”はしない、無線LANの新たな進化：年末年始に振り返る2026年ニュース ITmedia</description>
+      <pubDate>Fri, 25 Dec 2026 01:16:44 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-25T01:16:44.080888Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-22T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router vendors</source>
+      <category>国内ルーター市場</category>
+    </item>
+    <item>
+      <title>[国内ルーター市場] NURO 光、通信のラグを抑える新オプションサービス「ゲーミングルーター」を提供開始 - PR TIMES</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE83OWRNbHpSVWt4bGNsLWJHSTQwNml0ajl3dUJ3YWlaMXlha2VIVXFNZktwSjNPYjBqRFhvU0lVZXJOa1hLWDN3WWZMUUJRR0Npa05nVm9TX2ZLcHRmZ1NhVzlFOHB5Y3ozV29B?oc=5</link>
+      <guid isPermaLink="false">c899211701584ef51d1fb05d</guid>
       <description>種別: 国内ルーター市場
 ソース: Google News JP: router products
-元記事日付: 2026-12-14 19:05
-【王者交代ならず】楽天モバイルのホームルーターはL13で十分？新型L14と実測比較 ライブドアニュース</description>
-      <pubDate>Thu, 24 Dec 2026 20:51:13 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-24T20:51:13.800367Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-14T10:05:00Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-22 14:00
+NURO 光、通信のラグを抑える新オプションサービス「ゲーミングルーター」を提供開始 PR TIMES</description>
+      <pubDate>Fri, 25 Dec 2026 01:16:44 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-25T01:16:44.080888Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-22T05:00:05Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: router products</source>
       <category>国内ルーター市場</category>
     </item>

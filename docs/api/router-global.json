@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-24T20:51:15.172165Z",
+  "generated_at": "2026-12-25T01:16:45.115968Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -53,6 +53,17 @@
       "score": 15
     },
     {
+      "id": "17cd71bdcea6d2991d65caec",
+      "title": "TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach Without the Tri-Band Price - PCMag Middle East",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWGtQaEtGUkJZRXlfLXFaVkx3S1h0cWNoNDM0OUYxMm1ZRFVqd3FtaW5reExGOWV3ZlpIcXVvY21Ub0c1RmpVT095SlFsSktOTG4tRlVpMnhHZi1tUExjMDlWcHNSVWNsajB5al9lSktJLUIySE8zOFp6Nk4xSjN6MDdzQ2YxcmhrT2lBZzJudmlKeTEteEJJR2ZDQnkxbGFPNXRBVVRGY0otY0lXVVRuZkRSODF0MjQ0dy02RDh3TDlxbEZsWUxvY01BMG9paktxbUpDLVk5eExyank3R3pGZzVwUW1MOUE?oc=5",
+      "summary": "TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach Without the Tri-Band Price PCMag Middle East",
+      "published_at": "2026-12-24T04:55:34Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 14
+    },
+    {
       "id": "28d86520f49811233d6a0827",
       "title": "TP-Link BE10000 Tri-Band Wi-Fi 7 Range Extender (RE653BE) Review: The New Speed King - PCMag",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3hvYTFaSUpsR2N5NEZYTGgzWUhCMEkzTDIxNS1nNWtKd3Bwc2NWVVc3OFZfUEIyTG9WcnB2TWpsZm1tSGxHRnpHZVhGV1VwRVBRYkFFMVhmdHZCSHFuRDhtR1R0WE05aFk2Nk9CeG12WVhkSExnaHRldGNxZWZFLVJzQkZHTXVFMFBJY2RR?oc=5",
@@ -62,28 +73,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 13
-    },
-    {
-      "id": "aacb673c03e215095c41ccc4",
-      "title": "TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach Without the Tri-Band Price - PCMag",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlJ3aEY4ZnJGUmc5cjlyMlNwemJXN01XYmdMQkJnNWE0aVRWc21XUzlVcXRxb3FTYmE4cUdQaHJDVDc4dTE2NFlUWHdmcTBGaUgwdU5uM1FrTHBMVlhzVEd4M2ZxV1dTWFd4QURfcFI3YXlyNGl2OUdOY2lrNUwybVN6REoxQnBoUi1aZGtn?oc=5",
-      "summary": "TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach Without the Tri-Band Price PCMag",
-      "published_at": "2026-12-23T12:00:12Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 13
-    },
-    {
-      "id": "b26d79bad6f980c934bc0df0",
-      "title": "OpenWrt Router Flaw Could Let Anyone on Your Network Gain Root Access Without a Password - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TMWhKOUFiNmRDaW5abXZfNlBCalloZHIyT3hfWmQwNmUtbndDVzV1N29xOEFRaWVSRWV5WjktRlBZMzVkeVZ2WUlrQjZGckRwemc1QWRoU3ZNUFNVakNCcGlTR2VaLWR4djRJ0gFwQVVfeXFMUGRJYktLZGtJai02ZGR2YklydTBWY1RUcHNDZ3YwWXB3TUtGZ0xTaFhyVmo4WlFWcE82cXE3bUFGZW5hdk9pM1FXMGFqOXA1bGFPR3QxVktBS05uZUFsaFMtRlNMeDBOQmJ5R1czelZQaw?oc=5",
-      "summary": "OpenWrt Router Flaw Could Let Anyone on Your Network Gain Root Access Without a Password CyberSecurityNews",
-      "published_at": "2026-12-23T11:20:57Z",
-      "source": "Google News US: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 12
     },
     {
       "id": "af027c13cc3e3099908b2adf",
@@ -117,6 +106,17 @@
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 12
+    },
+    {
+      "id": "605dcb6fd4cd23a34d009042",
+      "title": "Home Wi-Fi Security Checklist: Update Router Firmware, Disable WPS and Isolate IoT Devices - Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVTN0eEV1SGNqa3JjV2tZandfWllvTW1yU0lsMUEzaGpydFFVbXdrclRoZndtV0p1Ny1ybkFxcGVOMjA4c0huVWoybUNUc0ZZOTZ2b2pIbzRac0NOcHZhUmxXc0o0YUJTWWt3eHV2VTVKMnI0UVdVVlRoOER1ejl3UnFGeFVzQ3l2OW5qbmltaHduVV9CbWYwY2FmVjByNi01cEhOdFF3bjlERldrajcyeXZuMzg5OGhrWFpJb0ZOTV9uNGRO?oc=5",
+      "summary": "Home Wi-Fi Security Checklist: Update Router Firmware, Disable WPS and Isolate IoT Devices Windows Forum",
+      "published_at": "2026-12-21T20:02:14Z",
+      "source": "Google News US: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 11
     }
   ]
 }

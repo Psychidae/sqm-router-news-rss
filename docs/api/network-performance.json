@@ -1,11 +1,11 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-24T20:51:17.494485Z",
+  "generated_at": "2026-12-25T01:16:47.137164Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
-  "count": 7,
+  "count": 5,
   "errors": [],
   "items": [
     {
@@ -40,28 +40,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
       "score": 8
-    },
-    {
-      "id": "0c5fabe27f677a02fcdcba66",
-      "title": "Internet outage closes North Syracuse schools as $140M capital project vote continues - WSTM",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0VDU0w2aTZVMDlIU3I0V0l6SVZNZm1td1BvZUNzMHl4bWsyRzhHektTckVnWG9sXzZXRlcxQXdyM2VHMVJDUkUtQVRBMnFpSTZVQWNBaE9jQnhZUEM0R2ZXQ2J1SS1lenFHT3BHSHhPUWpweFR3dGdGME5ZRTFCVlIxblRleTVFM2ViYVpEU1U4WUVEMXFkZzdpcjgxUW9uQzhDaExaa1dHcTg5Rk5XbkFIcU1DU096M0E?oc=5",
-      "summary": "Internet outage closes North Syracuse schools as $140M capital project vote continues WSTM",
-      "published_at": "2026-12-17T22:43:12Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 7
-    },
-    {
-      "id": "f72a81d5a5725e2b57b59f0c",
-      "title": "Internet outage closes North Syracuse district schools - Spectrum News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU3lEM2dPT1Y4LWNTMWlZRjc3b3lUZzVHRWZTTWZTTGdjWkFwWEtabms1ekdUQ0ExdVNMWjZTeDNBRktwUWFNMF9iOC14VURIN01vNTh2Y0lvd0NDWEZieXZMOU9uNjFtWWlZR1dXdGhFeVhhWmV1bGg3ZW43RVZmelhlUExGSzJCSFhMc1pPYW5RajFRc2VIdkgzblBOc0lRWmk1NzdCOTFqb2JuTXNsTmlQZEpEVWFV?oc=5",
-      "summary": "Internet outage closes North Syracuse district schools Spectrum News",
-      "published_at": "2026-12-17T21:15:00Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 7
     },
     {
       "id": "22b7531a545fa5b8db76bdf9",
