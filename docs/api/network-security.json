@@ -1,7 +1,7 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-26T00:33:59.907820Z",
+  "generated_at": "2026-12-26T06:38:46.829190Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
@@ -53,17 +53,6 @@
       "score": 12
     },
     {
-      "id": "fbb48b0d96cd26e51ad9f417",
-      "title": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability - Μακεδονικό Πρακτορείο Ειδήσεων",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdF9RYkhwaXlGUE8tdzVBaXNmZ0NVSTFxNkxoY3I4aHNqUWVQUmxVbWd0QkRCXzMxWk1JdjcyN3luNVNLTlUwOGxkUjRMOE1LMWhsMTh3Ymt4OFlmZndtY3Z3bjNOVG5lYUNGdTZUbG1oTWpfSDRucm1IMmYxOTBTN0JpNWxiNGZuZk9Id19ETFFhZWRTUDFRSmJiMHg1R2lMR1l6cUNmVUFrZk0zbWRqYWtjbktaRWp1S19abzB4cmlTclIzZlpHVENib1dRWVNIYWtpSko5YVJ6c296MWRzU0h6cjJ0dGs?oc=5",
-      "summary": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability Μακεδονικό Πρακτορείο Ειδήσεων",
-      "published_at": "2026-12-19T02:09:18Z",
-      "source": "Google News Global: router security",
-      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "セキュリティ",
-      "score": 12
-    },
-    {
       "id": "2e8a33d09399c57d6899e29c",
       "title": "フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CSXVJRlJCVmlwWHVGZl9CNUF3NHduMU5OWUdJMlR5TUtEZ203a3hGcDNuamxlZ2o2Sy1pckV3Ylc5U2lIUzJpOERSakszbDJoNnpHcTRTV2h3UGM1OGowekUwXzRLaHVzeElV?oc=5",
@@ -105,7 +94,7 @@
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 8
+      "score": 7
     },
     {
       "id": "88025fc9f78e4889c7a3e37f",
@@ -113,6 +102,17 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kdmlzQjRIc2FxZFZGQ0RCd1VmWC1RS1FkVUpPWGx4T1c1eG5JM3BVazY1RkxrNVNzQWRMdGZKV0NQNUZPdklJQ29taGg1ckczTWFCT0VodkZNem5aenhqZFVSNGxFVzNMMThsSkNTaEdITXU1?oc=5",
       "summary": "Butter Networkのルーター脆弱性悪用、Tronにも拡大 損失は320万ドルに迫る BigGo ファイナンス",
       "published_at": "2026-12-24T14:35:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 7
+    },
+    {
+      "id": "6c8869ed4dc029c3d4fa0714",
+      "title": "GL.iNetのルーターに深刻度10/10の脆弱性、ファームウェア更新を - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVR0N3hFOEpTcE91SGNTMW50ZjRpYUJCVjRwSkZzZ0hWZld4VDJpZUJTcF9yYS1rTEhZTkNZdjV2cHdtRXZhOTZpXzB0QXhKcllCTzFweGhJOUZZcUJ6NE95eE1UYTBBV3lydm1oR0VLQnVDOXN1QTN2UnVBYVd4UnF6MFBEcVNWRW03VVZnZHlvbEw1?oc=5",
+      "summary": "GL.iNetのルーターに深刻度10/10の脆弱性、ファームウェア更新を Pasquale Pillitteri",
+      "published_at": "2026-12-24T08:31:53Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",

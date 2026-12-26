@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:33:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:38:46 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策なし - サイバーセキュリティ.com</title>
@@ -60,20 +60,6 @@ Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now Security Bou
       <pubDate>Sat, 26 Dec 2026 00:33:59 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-26T00:33:59.907076Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-21T10:12:10Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability - Μακεδονικό Πρακτορείο Ειδήσεων</title>
-      <link>https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdF9RYkhwaXlGUE8tdzVBaXNmZ0NVSTFxNkxoY3I4aHNqUWVQUmxVbWd0QkRCXzMxWk1JdjcyN3luNVNLTlUwOGxkUjRMOE1LMWhsMTh3Ymt4OFlmZndtY3Z3bjNOVG5lYUNGdTZUbG1oTWpfSDRucm1IMmYxOTBTN0JpNWxiNGZuZk9Id19ETFFhZWRTUDFRSmJiMHg1R2lMR1l6cUNmVUFrZk0zbWRqYWtjbktaRWp1S19abzB4cmlTclIzZlpHVENib1dRWVNIYWtpSko5YVJ6c296MWRzU0h6cjJ0dGs?oc=5</link>
-      <guid isPermaLink="false">fbb48b0d96cd26e51ad9f417</guid>
-      <description>種別: セキュリティ
-ソース: Google News Global: router security
-元記事日付: 2026-12-19 11:09
-National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability Μακεδονικό Πρακτορείο Ειδήσεων</description>
-      <pubDate>Sat, 26 Dec 2026 00:33:59 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-26T00:33:59.907076Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-19T02:09:18Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
       <category>セキュリティ</category>
     </item>
@@ -144,6 +130,20 @@ Butter Networkのルーター脆弱性悪用、Tronにも拡大 損失は320万�
       <pubDate>Fri, 25 Dec 2026 15:11:04 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-25T15:11:04.507912Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-24T14:35:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] GL.iNetのルーターに深刻度10/10の脆弱性、ファームウェア更新を - Pasquale Pillitteri</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVR0N3hFOEpTcE91SGNTMW50ZjRpYUJCVjRwSkZzZ0hWZld4VDJpZUJTcF9yYS1rTEhZTkNZdjV2cHdtRXZhOTZpXzB0QXhKcllCTzFweGhJOUZZcUJ6NE95eE1UYTBBV3lydm1oR0VLQnVDOXN1QTN2UnVBYVd4UnF6MFBEcVNWRW03VVZnZHlvbEw1?oc=5</link>
+      <guid isPermaLink="false">6c8869ed4dc029c3d4fa0714</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-24 17:31
+GL.iNetのルーターに深刻度10/10の脆弱性、ファームウェア更新を Pasquale Pillitteri</description>
+      <pubDate>Sat, 26 Dec 2026 06:38:46 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-26T06:38:46.828058Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-24T08:31:53Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
