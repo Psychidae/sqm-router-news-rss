@@ -1,14 +1,12 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-25T20:31:06.299509Z",
+  "generated_at": "2026-12-26T00:33:59.907820Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
   "count": 10,
-  "errors": [
-    "Google News Global: router security: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "items": [
     {
       "id": "0b50a224c548f0703ca789f4",
@@ -22,6 +20,17 @@
       "score": 16
     },
     {
+      "id": "c73625e5f9cc1e0fd8667ff3",
+      "title": "GL.iNet router vulnerability rated 10/10, update your firmware - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVBKeVFSZ1RsSENjcWJVZzc4NjY0WllxUVlLZWdSLVpfV0hNM25FVFF5OGhhQTlEdWFjb1BkTTJBWkpHRS1XRzQ3aHd6VDhUVGZvZE5tOXVVM0cwb2xTS3JSN3U4LXZNYy00cl83MnJZbHlabkRITnVUUmlSRkhlMUlpRFJtaXExUzZEcVluaXdQTVJ6WnZ6aHBGSGc?oc=5",
+      "summary": "GL.iNet router vulnerability rated 10/10, update your firmware Pasquale Pillitteri",
+      "published_at": "2026-12-24T08:17:30Z",
+      "source": "Google News Global: router security",
+      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "セキュリティ",
+      "score": 12
+    },
+    {
       "id": "28d4901e568f539902e07228",
       "title": "AppleのiOS・macOSに通信傍受の脆弱性（CVE-2026-114015、CVSS 8.1） Claude CodeなどAIエージェントの利用者も更新を|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSU1zaEoxck8zWXQ4Vnh5TFR6WWJ0RG9ZdklVcXRyaVVIX1oyNWxOVnI5YnR0RWZSeG1wdDNLVy0xMmU5d3dpeWMxSmpPVnBGQVhRRkM1MC1zOVVJNlNCNHJZUVBSLWIwMUNVMFIwcGQyYlJqcGJJcm9kdzhzV0FFSy1mQTVMZTluZFB3UGJvd0tLMXlSckRMQWxvOVUtWk8xT21Ld28yNWV3eEk?oc=5",
@@ -29,6 +38,28 @@
       "published_at": "2026-12-23T22:00:00Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 12
+    },
+    {
+      "id": "b6c01d9190f32d51e7d64955",
+      "title": "Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now - Security Boulevard",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3FxQjI2S0Z6V25hTTFTejBqS2hwa3pkeHpZSWt1NWMtVThiclJPUmZaX2h2TUUzX0JCTXF2YU04d09OT1VUUk04TmppVnotSV9JV3pHV3dWMGNTRHFZUW1RbkNOY2psRlJ5LTRZSXhtcGF2dlRxOHFoT0xxRUloWTVfc0xuTXFNYURNOG9nQ2VfQnpFSGdLV0EwYWY3TW5fejVjQzMtV1I?oc=5",
+      "summary": "Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now Security Boulevard",
+      "published_at": "2026-12-21T10:12:10Z",
+      "source": "Google News Global: router security",
+      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "セキュリティ",
+      "score": 12
+    },
+    {
+      "id": "fbb48b0d96cd26e51ad9f417",
+      "title": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability - Μακεδονικό Πρακτορείο Ειδήσεων",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdF9RYkhwaXlGUE8tdzVBaXNmZ0NVSTFxNkxoY3I4aHNqUWVQUmxVbWd0QkRCXzMxWk1JdjcyN3luNVNLTlUwOGxkUjRMOE1LMWhsMTh3Ymt4OFlmZndtY3Z3bjNOVG5lYUNGdTZUbG1oTWpfSDRucm1IMmYxOTBTN0JpNWxiNGZuZk9Id19ETFFhZWRTUDFRSmJiMHg1R2lMR1l6cUNmVUFrZk0zbWRqYWtjbktaRWp1S19abzB4cmlTclIzZlpHVENib1dRWVNIYWtpSko5YVJ6c296MWRzU0h6cjJ0dGs?oc=5",
+      "summary": "National Cyber Security Authority urges immediate action over actively exploited Cisco Firewall vulnerability Μακεδονικό Πρακτορείο Ειδήσεων",
+      "published_at": "2026-12-19T02:09:18Z",
+      "source": "Google News Global: router security",
+      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "セキュリティ",
       "score": 12
     },
@@ -86,39 +117,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
       "score": 7
-    },
-    {
-      "id": "6c8869ed4dc029c3d4fa0714",
-      "title": "GL.iNetのルーターに深刻度10/10の脆弱性、ファームウェア更新を - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVR0N3hFOEpTcE91SGNTMW50ZjRpYUJCVjRwSkZzZ0hWZld4VDJpZUJTcF9yYS1rTEhZTkNZdjV2cHdtRXZhOTZpXzB0QXhKcllCTzFweGhJOUZZcUJ6NE95eE1UYTBBV3lydm1oR0VLQnVDOXN1QTN2UnVBYVd4UnF6MFBEcVNWRW03VVZnZHlvbEw1?oc=5",
-      "summary": "GL.iNetのルーターに深刻度10/10の脆弱性、ファームウェア更新を Pasquale Pillitteri",
-      "published_at": "2026-12-24T08:31:53Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 7
-    },
-    {
-      "id": "af4edb9df9341b94966ae853",
-      "title": "AIがルーターのファームウェアをほぼ単独で解析・侵入に成功 — OpenAIの特化型セキュリティモデルが問う「攻撃能力の商品化」の是非 - ai.freelance-job.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TOWhTMm9pd0UwNEs2RXVEMmJ4a3VoQ3hraHh0UGtwNFdTcFhxMk1XU1pKZDBfeGpIWWFYbzBBZFB2NDdTdk5GVjRYWllLc0ppQnZfcUxnQ0lRbUhKU2twX2RPSnVuN1Z5V0tNZ0hB?oc=5",
-      "summary": "AIがルーターのファームウェアをほぼ単独で解析・侵入に成功 — OpenAIの特化型セキュリティモデルが問う「攻撃能力の商品化」の是非 ai.freelance-job.com",
-      "published_at": "2026-12-23T23:37:54Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 7
-    },
-    {
-      "id": "897e1b169f3a1c6383a15014",
-      "title": "Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZTnZyU3hCbmVGbXJTQWhRSmtDZ3dKRE5ZV2hzOC1nU21FSndkTjlPNEdvU3ZvcmZDb3hKTEJya3NxMVJIT2F6aWY1Q1FwOG1kbWNvNFRRWjU2MlZ4Rms5a0ZEM21RRVhnNF9HM21CaWU2ZnEySVltMGhvMl93RW8?oc=5",
-      "summary": "Ciscoファイアウォール警告：ハッカーがASAとFTDの脆弱性を悪用し、リモート再起動を強制 eSecurity Planet",
-      "published_at": "2026-12-21T08:00:00Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 6
     }
   ]
 }

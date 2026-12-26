@@ -1,14 +1,12 @@
 {
   "title": "国内ルーター市場ニュース",
   "description": "日本国内向けに、Wi-Fiルーター、ホームルーター、メッシュWi-Fi、ゲーミングルーター、ルーター製品・レビュー・価格関連ニュースを集約します。",
-  "generated_at": "2026-12-25T20:31:04.638952Z",
+  "generated_at": "2026-12-26T00:33:57.338435Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-domestic.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-domestic.json",
   "count": 8,
-  "errors": [
-    "Google News JP: router products: HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "items": [
     {
       "id": "76c6d3299761db48046a91dc",
@@ -22,6 +20,17 @@
       "score": 18
     },
     {
+      "id": "2dccd471dcad35d310c20b11",
+      "title": "ゲーミングルーターから低価格モデルまで、ZTEのWi-Fiルーターが安い！ - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qaWh2WEoyQ3gzd2VSeGpNakMxMjdHN3ViTzNETGljT2tRMUt4RE9paDllbENPdHdTLURWeFBqYmREUDF5RklCZ2RsYWlQTUxGYnp6ZGppdDBJai1XU1pxNlRqTzNOUnVpYURZNXRmQXU?oc=5",
+      "summary": "ゲーミングルーターから低価格モデルまで、ZTEのWi-Fiルーターが安い！ INTERNET Watch",
+      "published_at": "2026-12-18T01:30:00Z",
+      "source": "Google News JP: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 15
+    },
+    {
       "id": "0979c002f2d8808f9865cd47",
       "title": "バッファローのWi-FiルーターがAmazonでタイムセール中 2.5Gbps対応Wi-Fi 7ルーター「WSR6500BE6P/N10G」は2万8780円 - INTERNET Watch",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSNjBtVDhEazNDdWJJajBkbU1xUmk3eF9DeFRsaVhEWHY0dGE5N1ZYWDR6YnBrRWdwTGZyYlN1SkdWYTl4Vm1tRVltSEVxc3p3RTFiOTA4ZG1EcEg3X2kxMHlXUklGM2FHdmc0U0tuNGU?oc=5",
@@ -31,6 +40,17 @@
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
       "score": 15
+    },
+    {
+      "id": "f94229413a35df724a5c6b7d",
+      "title": "慶洋エンジニアリング、防災用Wi-Fiルーター「AN-S117+」発売 - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBNdWstTmpxRExucjl6anB0NzZlVld3dU9IUmZtaTFURjJhd184NTJRclYwNzV1RkdqQlRhX2lKZkNpZ2t4YXRn?oc=5",
+      "summary": "慶洋エンジニアリング、防災用Wi-Fiルーター「AN-S117+」発売 Dellows News",
+      "published_at": "2026-12-25T03:45:03Z",
+      "source": "Google News JP: router products",
+      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 13
     },
     {
       "id": "0c2149046d86efb9f2b06cdc",
@@ -75,28 +95,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
       "score": 10
-    },
-    {
-      "id": "fb0d83f467c5ad18ec6c66ce",
-      "title": "「Wi-Fi 8」で何が変わる？ 「Wi-Fi 7」と“速さ勝負”はしない、無線LANの新たな進化：年末年始に振り返る2026年ニュース - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9obkpXY09UdEw2VXFlNTAtOXcxYVh3WU1NNTdJVERQWVRHVEVrTEZDM1VodnR0Z0FZdkoyQmVWMFRCSUE2d3Z1eXR2a1g2NFdDVl9jTHJURWJTVng3RS13a2R6eUljdndxWDhrSmxGcHAzdw?oc=5",
-      "summary": "「Wi-Fi 8」で何が変わる？ 「Wi-Fi 7」と“速さ勝負”はしない、無線LANの新たな進化：年末年始に振り返る2026年ニュース ITmedia",
-      "published_at": "2026-12-22T08:00:00Z",
-      "source": "Google News JP: router vendors",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 6
-    },
-    {
-      "id": "3be18d90dce97e1bf28519ef",
-      "title": "【本日みつけたお買い得品】Wi-Fi 7ルーターが5,660円引き！AmazonクリスマスSale - PC Watch",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BNTBUcjR2RFFHc29rajZHR291Q1R3ME4ybHZMY090dDNoRTdDcmFwYWFVdC1iLUVmTmhmSGZuRnNsVzBuT0FVX0l2X00xY1h1ekJFeVZHSncxU0UtbDFkR1R5ZVowemZUbHJxZ3BpMWYtUmlO?oc=5",
-      "summary": "【本日みつけたお買い得品】Wi-Fi 7ルーターが5,660円引き！AmazonクリスマスSale PC Watch",
-      "published_at": "2026-12-22T01:49:50Z",
-      "source": "Google News JP: router vendors",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 6
     }
   ]
 }
