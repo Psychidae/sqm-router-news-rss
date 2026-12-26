@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-26T06:38:45.790380Z",
+  "generated_at": "2026-12-26T13:43:06.625762Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -46,7 +46,7 @@
       "title": "ASUS ZenWiFi BN12 Mesh Router Review - BN19000 Wi-Fi 8 provides superb range - TweakTown",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0hNTHd3U0xVMmZ0NUg2ODNaMVZjUEhZWVVJSHJXMTF4UVdTV0hqeG1UcVhOZWh4THhzaV91VXVhdk1FeWRoRFNQdG1JZzBONnhvWWViX2FoTC1haEJGMmwzLXZBOW5PbG90THFwMEp1ZzRyRHhSRkhYZHRZbjkzVlJUUWNjZWpycy0tV01XdndBSE54bGRKMTRCWDBpR3NCSWtGanJSaDN2bkNMWjlNXzB6azNyblR0TkE?oc=5",
       "summary": "ASUS ZenWiFi BN12 Mesh Router Review - BN19000 Wi-Fi 8 provides superb range TweakTown",
-      "published_at": "2026-12-15T15:10:07Z",
+      "published_at": "2026-12-15T08:00:00Z",
       "source": "Google News US: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
@@ -72,7 +72,7 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 13
+      "score": 12
     },
     {
       "id": "aacb673c03e215095c41ccc4",
@@ -83,7 +83,7 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 13
+      "score": 12
     },
     {
       "id": "af027c13cc3e3099908b2adf",
