@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:54:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:44:58 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml</docs>
     <item>
       <title>[海外ルーターニュース] D-Link DPN-BE7212GR BE7200 10G Wi-Fi 7 Mesh Router Review - SMBtech</title>
@@ -134,16 +134,16 @@ OpenWrt cuts security support to one stable release series news.lavx.hu</descrip
       <category>海外ルーターニュース</category>
     </item>
     <item>
-      <title>[海外ルーターニュース] Asus’s tri-band Wi-Fi 7 router is $150 off at Amazon, and it has a second 10Gbps port for your gaming PC - MIXED News</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRDdNUXVFaTA1a3AwX0dMbWhlRXhIN0NkbnQ1eDg4bjFSRXc1dFQ4UUMwdE1wTWcyM3U1bmljQUUyaUFHTEpadUVxR2dERDJuSVV2RWV5b1ZTdHpiTjVlc05ncXp3UUxJTDdWSmJWbVRiYk5NSFhQOU1IbDNpa3ZaeGMzRGhOMm4z?oc=5</link>
-      <guid isPermaLink="false">034d718e03e78a1a59a645c9</guid>
+      <title>[海外ルーターニュース] EnGenius ECW515 Wi-Fi 7 wall-plate access point review - TechRadar</title>
+      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQblhGdlFacndkakxVUlFjUmc4WVRCZHhnNkFwV2c3OFZVZFFYV2loOEhDckNReFJldmpNUVVXY2p1WHhWQUZNUi1TdUlxS253UGkxbGVqcVZVTnpBRWxiQWFqU1g5Q1YtTGdTN3FPOEVLY1lKdjRoQklQM0VJeXg5T2g0N2pRRzV1dU5sTw?oc=5</link>
+      <guid isPermaLink="false">4e64edaee76af5e0e126305b</guid>
       <description>種別: 海外ルーターニュース
 ソース: Google News Global: home networking
-元記事日付: 2026-12-19 04:45
-Asus’s tri-band Wi-Fi 7 router is $150 off at Amazon, and it has a second 10Gbps port for your gaming PC MIXED News</description>
-      <pubDate>Sat, 26 Dec 2026 22:25:22 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-26T22:25:22.646909Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-18T19:45:18Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-16 17:00
+EnGenius ECW515 Wi-Fi 7 wall-plate access point review TechRadar</description>
+      <pubDate>Sun, 27 Dec 2026 08:44:58 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-27T08:44:58.655463Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T08:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
       <category>海外ルーターニュース</category>
     </item>
