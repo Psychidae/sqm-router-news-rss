@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:39:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 20:00:06 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
       <title>[セキュリティ] Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策なし - サイバーセキュリティ.com</title>
@@ -64,16 +64,16 @@ AppleのiOS・macOSに通信傍受の脆弱性（CVE-2026-114015、CVSS 8.1） C
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 - ASCII.jp</title>
-      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VWXBLVmpNUDhlcTYwdGZ4dmJPa05vU1p5eUJFQ3E0aHNsZ1BJRDJXUUV4SHlWMjVZQ25PUDVjc0pPQmFhM2FTeUttNExpOFpmeHd4WQ?oc=5</link>
-      <guid isPermaLink="false">ae5646cb17fa2aeeecc4a644</guid>
+      <title>[セキュリティ] フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 - PR TIMES</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5CSXVJRlJCVmlwWHVGZl9CNUF3NHduMU5OWUdJMlR5TUtEZ203a3hGcDNuamxlZ2o2Sy1pckV3Ylc5U2lIUzJpOERSakszbDJoNnpHcTRTV2h3UGM1OGowekUwXzRLaHVzeElV?oc=5</link>
+      <guid isPermaLink="false">2e8a33d09399c57d6899e29c</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
-元記事日付: 2026-12-22 11:58
-フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 ASCII.jp</description>
-      <pubDate>Sat, 26 Dec 2026 22:25:23 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-26T22:25:23.606439Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-22T02:58:46Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-22 10:00
+フルノシステムズ、災害時のWi-Fi開放を支援する「Wi-Fiモードセレクター」のセキュリティ面を強化し、2027年1月発売予定 PR TIMES</description>
+      <pubDate>Sun, 27 Dec 2026 20:00:06 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-27T20:00:06.836327Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-22T01:00:02Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -88,6 +88,20 @@ Butter Networkのルーター脆弱性悪用、Tronにも拡大 損失は320万�
       <pubDate>Sat, 26 Dec 2026 18:23:40 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-26T18:23:40.419230Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-24T14:35:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] DeskIn、不正アクセス被害が相次ぐ日本向けにリモートデスクトップのセキュリティ強化 AIの遠隔監視にも対応 - Newscast.jp</title>
+      <link>https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDbUYtZXpSRXAtdmhUQWlhMGhKaXJob2VjcEozU3JvVWQ4cFl3NTk2SWNLVmJ2Q2ZhVmhYTGx5N2MwSFRKclNSTl9xa1dUWEE?oc=5</link>
+      <guid isPermaLink="false">521b1069c316128da519a3ea</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-24 12:02
+DeskIn、不正アクセス被害が相次ぐ日本向けにリモートデスクトップのセキュリティ強化 AIの遠隔監視にも対応 Newscast.jp</description>
+      <pubDate>Sun, 27 Dec 2026 20:00:06 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-27T20:00:06.836327Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-24T03:02:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
