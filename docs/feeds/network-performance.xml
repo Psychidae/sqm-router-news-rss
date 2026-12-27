@@ -5,8 +5,36 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:40:00 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
+    <item>
+      <title>[性能・障害] On This Day | Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive - South China Morning Post</title>
+      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxQS2JnbnNqRDl5ZU5EZF9nWUFpT0VTOHFMWEJReGFWOERzeTVwdFhadW5ZUkY1am9Lc2Z5Zk80ejlHRmltWDZGM1lCUERKRnlzNTdEWFZYRGtrb1hmc2RmTDFkQWFZdmhRU0VFVUwwSkl3Z0FtU2dyeXdyY01iUjV6c0lsUVJnMWRyWmNoVC02bWZYcTJWdUFvaFVpdVVnQXMxQTFER0F3STd1d3RZU3R1NV8zS1g3eklHc1dtOVkyazFRRGlFVnZLbmdkd9IBywFBVV95cUxOR1YxRGd5TlQ2eWJPeGtIRmZVMm5VN2pKVGdHelc1VHJMdzF2QkNSX3FEWm9hTGZlc2xiazU0NGpoX3E0NGpEWG9iMGFpWnNJUWtqUWR0TU9hWUpheExfdlRjTE8tbWIxNUZHT3UzQ3AyYTZJY3hmVnZrMVdLZldnTzNlTzdGNFpGdm5QeE1VS3RIWTN6enB3Y19vR3JQSm53MENRbjNUMlJFVGNoY05ZUnhKU3BpaWx6UzU4ZjhaVFRfOVhneWNqc2dnbw?oc=5</link>
+      <guid isPermaLink="false">37af7568ecd26ed7418eb900</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-27 13:15
+On This Day | Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive South China Morning Post</description>
+      <pubDate>Sun, 27 Dec 2026 15:40:00 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-27T15:40:00.901087Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-27T04:15:06Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] Jio Beats Airtel on Network Latency in All 22 Circles, TRAI's Data Shows - Beebom Gadgets</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNamdXeTlXU3VnNm9ucjVuSkVkUTEwVU9ZTlRXYWtrMkxhVlJOUTFqQW0wQXZjeW9jbnJsZ2dmYUFESnhwcUloVU5lZThIQUNPY294RTV1N2g4R2FwTFRrZ2hja3M1Sk9yY2hha1dzSDNneE1QV2VHdjV2TDU1MjB1Z3cwY2dMRjhwZFVCck5tN1huSDBXMV9EUA?oc=5</link>
+      <guid isPermaLink="false">91ea3e0a07da53435f6e95c0</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-26 19:21
+Jio Beats Airtel on Network Latency in All 22 Circles, TRAI's Data Shows Beebom Gadgets</description>
+      <pubDate>Sun, 27 Dec 2026 15:40:00 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-27T15:40:00.901087Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-26T10:21:04Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
     <item>
       <title>[性能・障害] ドコモ回線、4人に1人が乗り換え検討！ 通信障害・流出不安・料金改定で離脱する？！ - DXマガジン</title>
       <link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NSXFFdGg2alBpc3FFaUYxM2YxbXBJRE1NZ1BDbkh6YmJZZ21vYkw0UGh2Mk5fd1pTdmxQVlBFV3l5MVhETURKRGFOSGdVZw?oc=5</link>
@@ -18,20 +46,6 @@
       <pubDate>Thu, 24 Dec 2026 07:52:04 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-24T07:52:04.867832Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-24T03:42:20Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] ベトナムは、インターネット資源管理における中国との協力を強化し、IPv6、IPv6専用ネットワーク、AI、IoT、RPKI、および5G/6Gの展開を推進している。 - Vietnam.vn</title>
-      <link>https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWVM3dUZNQjVJTnJUdVkwbFBDQ1M0Q2Jhc2J0aVJDR0I0MjE0TFNEYnJZbGtvR1g2NjAtV05vS0R4c191TGUzWEVVbEQ1dUIydWEwanBvNHBoYVhqSUotMFdPUXVNYVB3TVZjV1NoVHo3NGh1MF80QVUwaVNvZ2V6RjBvamc0d0RsNnJldnd5VF9Qd3BTQlFtR2ZjT0VhVHN1UFhOdXlpX3VOOEtwRTdNdU9ma0xndGI5TUxQSGtveTZ4VUtmbHVWellqUzdRQUFDQzU3VEdncFJ1S2cydW5aVHVWOTNjYXlRaE04?oc=5</link>
-      <guid isPermaLink="false">22b7531a545fa5b8db76bdf9</guid>
-      <description>種別: 性能・障害
-ソース: Google News JP: network outage
-元記事日付: 2026-12-20 23:11
-ベトナムは、インターネット資源管理における中国との協力を強化し、IPv6、IPv6専用ネットワーク、AI、IoT、RPKI、および5G/6Gの展開を推進している。 Vietnam.vn</description>
-      <pubDate>Tue, 22 Dec 2026 14:57:17 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-22T14:57:17.816482Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-20T14:11:01Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
