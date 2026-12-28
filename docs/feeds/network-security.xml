@@ -5,19 +5,19 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:22:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:26:21 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
     <item>
-      <title>[セキュリティ] Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策なし - サイバーセキュリティ.com</title>
-      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GT0RZeVVrRzVieC1DVFZ4QVA0MThYZmdIam9WUFZMN0xLNi1rR0prR0dyTEJTdG80amE0RFRHcDFkMTduSmtVc1lEV01pbXIwZEE?oc=5</link>
-      <guid isPermaLink="false">0b50a224c548f0703ca789f4</guid>
+      <title>[セキュリティ] strongSwanの脆弱性、VPN認証が突破される恐れ - Pasquale Pillitteri</title>
+      <link>https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlpGdXl0TnI4Zm9WM2ZXdUdoTnFTXy15YmZVUTJrUllXNkV2Tll6UEtaRjFpeUc3LUl4cWFCV3BHNENCYWM5eFVvOE1ZYUV2U084S1hGSW5Cc3ZuNnBnS0N4cTQ2RVk3cDdEWjh1UjNwUm9ZcjktbEIwcDBhTnhsSDc0UTllTzNBTWc?oc=5</link>
+      <guid isPermaLink="false">ab60d29da7110bcbe9289a21</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
-元記事日付: 2026-12-21 13:42
-Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策なし サイバーセキュリティ.com</description>
-      <pubDate>Sat, 26 Dec 2026 18:23:40 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-26T18:23:40.419230Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-21T04:42:16Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-28 19:42
+strongSwanの脆弱性、VPN認証が突破される恐れ Pasquale Pillitteri</description>
+      <pubDate>Mon, 28 Dec 2026 12:26:21 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-28T12:26:21.569887Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-28T10:42:40Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -36,17 +36,17 @@ Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策な�
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now - Security Boulevard</title>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3FxQjI2S0Z6V25hTTFTejBqS2hwa3pkeHpZSWt1NWMtVThiclJPUmZaX2h2TUUzX0JCTXF2YU04d09OT1VUUk04TmppVnotSV9JV3pHV3dWMGNTRHFZUW1RbkNOY2psRlJ5LTRZSXhtcGF2dlRxOHFoT0xxRUloWTVfc0xuTXFNYURNOG9nQ2VfQnpFSGdLV0EwYWY3TW5fejVjQzMtV1I?oc=5</link>
-      <guid isPermaLink="false">b6c01d9190f32d51e7d64955</guid>
+      <title>[セキュリティ] Synology社製、強力なワイヤレス機能とセキュリティ機能を搭載したトライバンドWi-Fi 6ルーター「RT6600ax」を発表 - PR TIMES</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE1iMWgwdHRkY2ZsaEs5M2dEbTVfYmdSMGJGaHVoNVdlZUl2ZENfeDBkM2VQZXpLLXdPZGtraGk5dlRNQmJvVmIwQmhhTHFBUi1BZDE0aVl6c09Qeldac3M0cnBWS1NjeDFMQWpr?oc=5</link>
+      <guid isPermaLink="false">7458acf7ade0c79e87e8154f</guid>
       <description>種別: セキュリティ
-ソース: Google News Global: router security
-元記事日付: 2026-12-21 19:12
-Cisco ASA and FTD VPN Vulnerability CVE-2026-131524: What to Do Now Security Boulevard</description>
-      <pubDate>Sat, 26 Dec 2026 00:33:59 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-26T00:33:59.907076Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-21T10:12:10Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
+ソース: Google News JP: network security
+元記事日付: 2026-12-28 03:30
+Synology社製、強力なワイヤレス機能とセキュリティ機能を搭載したトライバンドWi-Fi 6ルーター「RT6600ax」を発表 PR TIMES</description>
+      <pubDate>Mon, 28 Dec 2026 12:26:21 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-28T12:26:21.569887Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-27T18:30:23Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
     <item>
@@ -88,20 +88,6 @@ AppleのiOS・macOSに通信傍受の脆弱性（CVE-2026-114015、CVSS 8.1） C
       <pubDate>Sun, 27 Dec 2026 20:00:06 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-27T20:00:06.836327Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-22T01:00:02Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] 【脆弱性速報】GL.iNetルーターのOSコマンド実行 ほか1件 ― 管理画面をインターネットから切り離す（2026年12月28日） - Howl.link</title>
-      <link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE53NjF1SVB5NS1zYVBjdVF1X1dGTDVORzlHTVpudV95ckkyZDcwdHlYdUdWN3JNVHdwMnNV?oc=5</link>
-      <guid isPermaLink="false">709159d0f66c565715391332</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-28 10:23
-【脆弱性速報】GL.iNetルーターのOSコマンド実行 ほか1件 ― 管理画面をインターネットから切り離す（2026年12月28日） Howl.link</description>
-      <pubDate>Mon, 28 Dec 2026 03:22:28 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-28T03:22:28.252651Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-28T01:23:36Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
