@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-28T12:26:20.541194Z",
+  "generated_at": "2026-12-28T22:58:36.135403Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -31,17 +31,6 @@
       "score": 16
     },
     {
-      "id": "e79777f6dd90a4ca678882e0",
-      "title": "Gryphon Atlas Max AI-powered Wi-Fi 7 Router Review - Controlled Network Coverage - TweakTown",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON2VKNUkwdU5XOTVvRDQ2WmFsakNxS05pS1QydVBDazhCdk9ZV19CTVU1TUJyYzJlTVlLLVZJUU40X0RfQ0ZmelJLLVlPZ1k3d1FDdDZZam15TmZrT0FEaHRLT3drZ0R2YnlXNUxDa2hFMlZrbFFScFpKbDJUZWU3OUg1YWVJMVA4eXhYR0pUMXFaSms3ZktfYmtlSVNLYUlRMUh4ZzVOMnNyb084STNjWlRteXNucHFCMExLZ3hQQQ?oc=5",
-      "summary": "Gryphon Atlas Max AI-powered Wi-Fi 7 Router Review - Controlled Network Coverage TweakTown",
-      "published_at": "2026-12-16T08:00:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 16
-    },
-    {
       "id": "ea69f1b8aa6bd58d2036ae2e",
       "title": "ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review - Root-Nation.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWR2N3dENGVZWlB2dDFoY0JnOVhpNG5oTTViQTNJVHdaOHNEcndVYk4zaDYyVDJTcWdpdkpwSnFCLVg2dDY0Qm54MDhoOHZNM1ZsUWkzM0d0alVhU2Z2XzBIcTluVHdZUlpUTm83VVJLODI3cFhsOFIyWlZELVlUeUhMbTM?oc=5",
@@ -64,6 +53,28 @@
       "score": 15
     },
     {
+      "id": "430fa0fc66ed435e45a3e57b",
+      "title": "6 Wicked Fast Wi-Fi Routers for Fast Home Networks - Gadget Review",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNFNYVm5FbVR5U05ocnFfZ0x2UEx4YzFzcW40YmxsUHVkZFdZNHlBa01wdTlheUF6dUlRTEtSVENtTkN0UjloR2R5Q1dwQVRYWC1YandTNVhqMFNCYUwyY1U1bkNVcjRMMlhaTDFqQUJ0aXNYYVBHZURkbVYyRjdCTDFJaw?oc=5",
+      "summary": "6 Wicked Fast Wi-Fi Routers for Fast Home Networks Gadget Review",
+      "published_at": "2026-12-28T20:30:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 14
+    },
+    {
+      "id": "638f9896dbb7bb37d40d13db",
+      "title": "Is a Wi-Fi 7 Router Worth Buying in India? Check 6 GHz, Ports and Coverage First - Gizmo Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV1NIWjFCSzdfeF9Mbm9jaHFhNDNMNVRSajBWNlN5SHdNUHE5T0RNT0FEY2IzcGMyeENad3JLUXNtbi1JQWx6T1ZMMTA1SFA0bUdxNjdtUmNtWEtYU01Vc3YyM3JWS21rX2tWbUEyS0liLXJyclJJMkFaUFBHUzdsT1ByaDloSjhWRkFoeUtDRXVLUkpBUnRyZEpYeDNEMlpRa0V6X1l3bGNOTEJfM2FpMFJrV0U4UGZaSEs5Z2Z3YjdlVmdMdHZfbC1OSUU?oc=5",
+      "summary": "Is a Wi-Fi 7 Router Worth Buying in India? Check 6 GHz, Ports and Coverage First Gizmo Times",
+      "published_at": "2026-12-28T09:00:27Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 14
+    },
+    {
       "id": "56aaa09d8d872a36d6cbc048",
       "title": "Why a 2.5GbE switch is a better upgrade than a Wi-Fi 7 router - How-To Geek",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXFYOHRBbmdSaEV4ckpTNEd4QU5ZNS1qTk43dFM1eEljdktzX0RWc29pRWZibnlzbFRYNGNRenBwTDJ0MjJrb0Y1ZmJZNUxOZ09wRUJWS0xUam5mWXRXc08tRElBREpZREtwT0RFaTBrak1pYjhlbExDVEttd1BwWU81UXVsRjJIVkdUMDVPdmo?oc=5",
@@ -72,7 +83,7 @@
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 13
+      "score": 12
     },
     {
       "id": "28d86520f49811233d6a0827",
@@ -102,17 +113,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGdFaXlSWHdsWk9ZRHF1Y2NlSE1odk9RV2dUOFdQV1FSY1ROcGpUZ3RRUHV3RF9VRjJaejBwRHZjVUZLT214bzREcGJPbEFmM3dVWDdEa2NYQXRfSXVqdm00M1prd2Z1aFlPc0tvN0VVQlVDM3dEdEJoaFNzVUxubmhsRQ?oc=5",
       "summary": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access The Hacker News",
       "published_at": "2026-12-22T08:51:00Z",
-      "source": "Google News US: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 11
-    },
-    {
-      "id": "605dcb6fd4cd23a34d009042",
-      "title": "Home Wi-Fi Security Checklist: Update Router Firmware, Disable WPS and Isolate IoT Devices - Windows Forum",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVTN0eEV1SGNqa3JjV2tZandfWllvTW1yU0lsMUEzaGpydFFVbXdrclRoZndtV0p1Ny1ybkFxcGVOMjA4c0huVWoybUNUc0ZZOTZ2b2pIbzRac0NOcHZhUmxXc0o0YUJTWWt3eHV2VTVKMnI0UVdVVlRoOER1ejl3UnFGeFVzQ3l2OW5qbmltaHduVV9CbWYwY2FmVjByNi01cEhOdFF3bjlERldrajcyeXZuMzg5OGhrWFpJb0ZOTV9uNGRO?oc=5",
-      "summary": "Home Wi-Fi Security Checklist: Update Router Firmware, Disable WPS and Isolate IoT Devices Windows Forum",
-      "published_at": "2026-12-21T20:02:14Z",
       "source": "Google News US: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",

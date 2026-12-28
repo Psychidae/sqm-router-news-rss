@@ -1,13 +1,24 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-28T12:26:21.570611Z",
+  "generated_at": "2026-12-28T22:58:37.142888Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
-  "count": 9,
+  "count": 10,
   "errors": [],
   "items": [
+    {
+      "id": "c7f91389ab124b7822dc75e8",
+      "title": "米CISA、ソニックウォールのVPN装置「SMA 1000」の脆弱性を悪用確認 期限は12月31日 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtcVkxV1NhbFk1UVBpQlZ4NkoxRjRjWjZfZV84YVZqMUxDTnhuUnRsdTlveTBjdGdNcFBiMUszR01vNl85RGIwbTBIYk9zNHZBbWdj?oc=5",
+      "summary": "米CISA、ソニックウォールのVPN装置「SMA 1000」の脆弱性を悪用確認 期限は12月31日 ビジネス+IT",
+      "published_at": "2026-12-28T22:44:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 13
+    },
     {
       "id": "ab60d29da7110bcbe9289a21",
       "title": "strongSwanの脆弱性、VPN認証が突破される恐れ - Pasquale Pillitteri",
@@ -39,7 +50,7 @@
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 13
+      "score": 12
     },
     {
       "id": "c73625e5f9cc1e0fd8667ff3",
@@ -75,6 +86,17 @@
       "score": 11
     },
     {
+      "id": "fd6413d045261a6bb4dd9914",
+      "title": "経営管理部長談話 サイバーセキュリティ対策は 国の責任で体制の整備を - 東京歯科保険医協会",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hTy1PYks4NWVuTHJfTWphejhzYXQtUFY0Vm9McGx5YjZNUzFNcks1ei1HTzdabkZJb2hsNFhUaUxzN1RlTk1VVHFGWm93dw?oc=5",
+      "summary": "経営管理部長談話 サイバーセキュリティ対策は 国の責任で体制の整備を 東京歯科保険医協会",
+      "published_at": "2026-12-28T02:00:45Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 8
+    },
+    {
       "id": "88025fc9f78e4889c7a3e37f",
       "title": "Butter Networkのルーター脆弱性悪用、Tronにも拡大 損失は320万ドルに迫る - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kdmlzQjRIc2FxZFZGQ0RCd1VmWC1RS1FkVUpPWGx4T1c1eG5JM3BVazY1RkxrNVNzQWRMdGZKV0NQNUZPdklJQ29taGg1ckczTWFCT0VodkZNem5aenhqZFVSNGxFVzNMMThsSkNTaEdITXU1?oc=5",
@@ -91,17 +113,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVR0N3hFOEpTcE91SGNTMW50ZjRpYUJCVjRwSkZzZ0hWZld4VDJpZUJTcF9yYS1rTEhZTkNZdjV2cHdtRXZhOTZpXzB0QXhKcllCTzFweGhJOUZZcUJ6NE95eE1UYTBBV3lydm1oR0VLQnVDOXN1QTN2UnVBYVd4UnF6MFBEcVNWRW03VVZnZHlvbEw1?oc=5",
       "summary": "GL.iNetのルーターに深刻度10/10の脆弱性、ファームウェア更新を Pasquale Pillitteri",
       "published_at": "2026-12-24T08:31:53Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 6
-    },
-    {
-      "id": "521b1069c316128da519a3ea",
-      "title": "DeskIn、不正アクセス被害が相次ぐ日本向けにリモートデスクトップのセキュリティ強化 AIの遠隔監視にも対応 - Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDbUYtZXpSRXAtdmhUQWlhMGhKaXJob2VjcEozU3JvVWQ4cFl3NTk2SWNLVmJ2Q2ZhVmhYTGx5N2MwSFRKclNSTl9xa1dUWEE?oc=5",
-      "summary": "DeskIn、不正アクセス被害が相次ぐ日本向けにリモートデスクトップのセキュリティ強化 AIの遠隔監視にも対応 Newscast.jp",
-      "published_at": "2026-12-24T03:02:00Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
