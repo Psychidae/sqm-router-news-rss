@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:58:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:37:48 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml</docs>
     <item>
       <title>[海外ルーターニュース] D-Link DPN-BE7212GR BE7200 10G Wi-Fi 7 Mesh Router Review - SMBtech</title>
@@ -33,6 +33,34 @@ ASUS ROG Rapture GT-BN98 Review: The First Gaming Router with Wi-Fi 8 Root-Natio
       <sqm:firstSeenDate>2026-12-26T00:33:58.704514Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-24T10:58:29Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News US: router products</source>
+      <category>海外ルーターニュース</category>
+    </item>
+    <item>
+      <title>[海外ルーターニュース] Gryphon Atlas Max AI-powered Wi-Fi 7 Router Review - Controlled Network Coverage - TweakTown</title>
+      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxON2VKNUkwdU5XOTVvRDQ2WmFsakNxS05pS1QydVBDazhCdk9ZV19CTVU1TUJyYzJlTVlLLVZJUU40X0RfQ0ZmelJLLVlPZ1k3d1FDdDZZam15TmZrT0FEaHRLT3drZ0R2YnlXNUxDa2hFMlZrbFFScFpKbDJUZWU3OUg1YWVJMVA4eXhYR0pUMXFaSms3ZktfYmtlSVNLYUlRMUh4ZzVOMnNyb084STNjWlRteXNucHFCMExLZ3hQQQ?oc=5</link>
+      <guid isPermaLink="false">e79777f6dd90a4ca678882e0</guid>
+      <description>種別: 海外ルーターニュース
+ソース: Google News Global: home networking
+元記事日付: 2026-12-16 17:00
+Gryphon Atlas Max AI-powered Wi-Fi 7 Router Review - Controlled Network Coverage TweakTown</description>
+      <pubDate>Tue, 29 Dec 2026 04:37:48 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-29T04:37:48.219540Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
+      <category>海外ルーターニュース</category>
+    </item>
+    <item>
+      <title>[海外ルーターニュース] How to Choose a Modem and Wi-Fi Router in 2026: ISP Compatibility, Wi-Fi 7 and Mesh - Windows Forum</title>
+      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZFJYVmRjY0t6RGhmdWF5cDFCMVFIenZOX2h3ZGxkaVZVaFFQOGtweGVVOWs4UlJvcHlOSUtNb2hULVNVMVZiSFk1enlzVVpwT21XZnBpVlhOMDctWGtKS3VGbFE0N3JySmZnQjZWYUtlTV8teUdjQ2d0WURvVjlDSnlObDB0MHVsdlpiNmxacUxmWkd4cVF1X2dzN2VYZWJsMHpMOW4zeUt1YzZNZTdDMUJudEZEVE1CcXkw?oc=5</link>
+      <guid isPermaLink="false">46ed12a78ef1d9362b6957dd</guid>
+      <description>種別: 海外ルーターニュース
+ソース: Google News Global: home networking
+元記事日付: 2026-12-16 17:00
+How to Choose a Modem and Wi-Fi Router in 2026: ISP Compatibility, Wi-Fi 7 and Mesh Windows Forum</description>
+      <pubDate>Tue, 29 Dec 2026 04:37:48 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-29T04:37:48.219540Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-16T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
       <category>海外ルーターニュース</category>
     </item>
     <item>
@@ -117,34 +145,6 @@ TP-Link BE10000 Tri-Band Wi-Fi 7 Range Extender (RE653BE) Review: The New Speed 
       <sqm:firstSeenDate>2026-12-23T15:45:28.204615Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-23T12:02:12Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
-      <category>海外ルーターニュース</category>
-    </item>
-    <item>
-      <title>[海外ルーターニュース] TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach Without the Tri-Band Price - PCMag</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlJ3aEY4ZnJGUmc5cjlyMlNwemJXN01XYmdMQkJnNWE0aVRWc21XUzlVcXRxb3FTYmE4cUdQaHJDVDc4dTE2NFlUWHdmcTBGaUgwdU5uM1FrTHBMVlhzVEd4M2ZxV1dTWFd4QURfcFI3YXlyNGl2OUdOY2lrNUwybVN6REoxQnBoUi1aZGtn?oc=5</link>
-      <guid isPermaLink="false">aacb673c03e215095c41ccc4</guid>
-      <description>種別: 海外ルーターニュース
-ソース: Google News Global: home networking
-元記事日付: 2026-12-23 21:00
-TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach Without the Tri-Band Price PCMag</description>
-      <pubDate>Sat, 26 Dec 2026 06:38:45 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-26T06:38:45.765627Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-23T12:00:12Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
-      <category>海外ルーターニュース</category>
-    </item>
-    <item>
-      <title>[海外ルーターニュース] OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access - The Hacker News</title>
-      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGdFaXlSWHdsWk9ZRHF1Y2NlSE1odk9RV2dUOFdQV1FSY1ROcGpUZ3RRUHV3RF9VRjJaejBwRHZjVUZLT214bzREcGJPbEFmM3dVWDdEa2NYQXRfSXVqdm00M1prd2Z1aFlPc0tvN0VVQlVDM3dEdEJoaFNzVUxubmhsRQ?oc=5</link>
-      <guid isPermaLink="false">af027c13cc3e3099908b2adf</guid>
-      <description>種別: 海外ルーターニュース
-ソース: Google News US: router products
-元記事日付: 2026-12-22 17:51
-OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access The Hacker News</description>
-      <pubDate>Sat, 26 Dec 2026 06:38:45 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-26T06:38:45.765627Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-22T08:51:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News US: router products</source>
       <category>海外ルーターニュース</category>
     </item>
   </channel>

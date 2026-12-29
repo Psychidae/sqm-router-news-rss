@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:58:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:37:50 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] North Grenville residents hit with days-long internet outage - Brockville Recorder and Times</title>
@@ -32,20 +32,6 @@ Laredo Internet Outage KGNS</description>
       <pubDate>Mon, 28 Dec 2026 22:58:38 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-28T22:58:38.258201Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-28T16:00:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] Major internet outage after Boxing Day telegraph pole crash in Nuneaton - Coventry Telegraph</title>
-      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnppdVhCRlBxRm5GT3dvT3liZm9yME9vY0dIeFdpdkRyekxPcG9vT3JNNlF5eldvNDk3ejJQVFZNZWF4b2UydFQ3enlpY3I4a2V6cDZDYk5aMm9NWWw5U3NBcF9JYkVxakhhY0tyenp1aGRhX3VhaS1seXlxdEd4TGc2N1pvZmEzVDkxX2ctZm5xSDlZ?oc=5</link>
-      <guid isPermaLink="false">3d13ca72dc82838a05c943a4</guid>
-      <description>種別: 性能・障害
-ソース: Google News Global: network performance
-元記事日付: 2026-12-28 06:57
-Major internet outage after Boxing Day telegraph pole crash in Nuneaton Coventry Telegraph</description>
-      <pubDate>Mon, 28 Dec 2026 03:22:29 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-28T03:22:29.219470Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-27T21:57:24Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
@@ -79,14 +65,14 @@ Roughly Here Estimates Browser Location From Network Latency Without GPS or IP G
     </item>
     <item>
       <title>[性能・障害] On This Day | Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive - South China Morning Post</title>
-      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxQS2JnbnNqRDl5ZU5EZF9nWUFpT0VTOHFMWEJReGFWOERzeTVwdFhadW5ZUkY1am9Lc2Z5Zk80ejlHRmltWDZGM1lCUERKRnlzNTdEWFZYRGtrb1hmc2RmTDFkQWFZdmhRU0VFVUwwSkl3Z0FtU2dyeXdyY01iUjV6c0lsUVJnMWRyWmNoVC02bWZYcTJWdUFvaFVpdVVnQXMxQTFER0F3STd1d3RZU3R1NV8zS1g3eklHc1dtOVkyazFRRGlFVnZLbmdkdw?oc=5</link>
-      <guid isPermaLink="false">850e863441a590536ac9b103</guid>
+      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxQS2JnbnNqRDl5ZU5EZF9nWUFpT0VTOHFMWEJReGFWOERzeTVwdFhadW5ZUkY1am9Lc2Z5Zk80ejlHRmltWDZGM1lCUERKRnlzNTdEWFZYRGtrb1hmc2RmTDFkQWFZdmhRU0VFVUwwSkl3Z0FtU2dyeXdyY01iUjV6c0lsUVJnMWRyWmNoVC02bWZYcTJWdUFvaFVpdVVnQXMxQTFER0F3STd1d3RZU3R1NV8zS1g3eklHc1dtOVkyazFRRGlFVnZLbmdkd9IBywFBVV95cUxOR1YxRGd5TlQ2eWJPeGtIRmZVMm5VN2pKVGdHelc1VHJMdzF2QkNSX3FEWm9hTGZlc2xiazU0NGpoX3E0NGpEWG9iMGFpWnNJUWtqUWR0TU9hWUpheExfdlRjTE8tbWIxNUZHT3UzQ3AyYTZJY3hmVnZrMVdLZldnTzNlTzdGNFpGdm5QeE1VS3RIWTN6enB3Y19vR3JQSm53MENRbjNUMlJFVGNoY05ZUnhKU3BpaWx6UzU4ZjhaVFRfOVhneWNqc2dnbw?oc=5</link>
+      <guid isPermaLink="false">37af7568ecd26ed7418eb900</guid>
       <description>種別: 性能・障害
 ソース: Google News Global: network performance
 元記事日付: 2026-12-27 13:15
 On This Day | Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive South China Morning Post</description>
-      <pubDate>Mon, 28 Dec 2026 12:26:22 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-28T12:26:22.655510Z</sqm:firstSeenDate>
+      <pubDate>Tue, 29 Dec 2026 04:37:50 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-29T04:37:50.337685Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-27T04:15:06Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
@@ -106,6 +92,20 @@ Jio Beats Airtel on Network Latency in All 22 Circles, TRAI's Data Shows Beebom 
       <category>性能・障害</category>
     </item>
     <item>
+      <title>[性能・障害] Computational Study Prioritizes Fungal Metabolites for HIV Latency Research - Bioengineer.org</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlFrcy05aDl5aElFWUw5SUNDNUZZQWl3WWRBS2hxbjNTOHo3czR2SEUxSmpSMmJiUEZBekJ5aC05WFNDdDdiQmZGbHJ2bzMyYmhpc3VlbmcySl9kNF9hbEEyZHQzUG81LUUwNTYyMWxIa1JlTGd2LUhIQVc4OXNPVUVNUnRWek9FRkpYRDN4ZFRqVWZLS2w4Sk5aNEQ3V1VocHc?oc=5</link>
+      <guid isPermaLink="false">a9c3de0d77b6e4a495bb7633</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-23 05:07
+Computational Study Prioritizes Fungal Metabolites for HIV Latency Research Bioengineer.org</description>
+      <pubDate>Tue, 29 Dec 2026 04:37:50 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-29T04:37:50.337685Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-22T20:07:06Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
       <title>[性能・障害] ドコモ回線、4人に1人が乗り換え検討！ 通信障害・流出不安・料金改定で離脱する？！ - DXマガジン</title>
       <link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NSXFFdGg2alBpc3FFaUYxM2YxbXBJRE1NZ1BDbkh6YmJZZ21vYkw0UGh2Mk5fd1pTdmxQVlBFV3l5MVhETURKRGFOSGdVZw?oc=5</link>
       <guid isPermaLink="false">0a74be28af6fb33448421fdd</guid>
@@ -116,6 +116,20 @@ Jio Beats Airtel on Network Latency in All 22 Circles, TRAI's Data Shows Beebom 
       <pubDate>Thu, 24 Dec 2026 07:52:04 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-24T07:52:04.867832Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-24T03:42:20Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] ドコモ回線利用者500人調査 1年以内の乗り換え意向が高いのは、値上げで困った人43.2%より通信障害で困った人58.0% - PR TIMES</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTFBxXzlHZDJiWHhsa3ZOOE1VY1M3QVRkLTJMNWpPTWVjd25OZW9NTHVpeVZRT0o1Q29Sa1JldmhxQnllZXNOeG9aX3ZKQ09zaTUteUkxYlg1UG9idHFVbFlVbjExNWtEN0FJTXhR?oc=5</link>
+      <guid isPermaLink="false">f29155004914519250b08d9a</guid>
+      <description>種別: 性能・障害
+ソース: Google News JP: network outage
+元記事日付: 2026-12-24 11:00
+ドコモ回線利用者500人調査 1年以内の乗り換え意向が高いのは、値上げで困った人43.2%より通信障害で困った人58.0% PR TIMES</description>
+      <pubDate>Tue, 29 Dec 2026 04:37:50 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-29T04:37:50.337685Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-24T02:00:02Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
