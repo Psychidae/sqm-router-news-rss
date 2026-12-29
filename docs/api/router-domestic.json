@@ -1,24 +1,15 @@
 {
   "title": "国内ルーター市場ニュース",
   "description": "日本国内向けに、Wi-Fiルーター、ホームルーター、メッシュWi-Fi、ゲーミングルーター、ルーター製品・レビュー・価格関連ニュースを集約します。",
-  "generated_at": "2026-12-29T04:37:47.062548Z",
+  "generated_at": "2026-12-29T13:04:00.614849Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-domestic.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-domestic.json",
-  "count": 8,
-  "errors": [],
+  "count": 6,
+  "errors": [
+    "Google News JP: router products: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
-    {
-      "id": "28dc60c1e4259065eb84e026",
-      "title": "ゲーミングルーターから低価格モデルまで、ZTEのWi-Fiルーターが安い！ Wi-Fi 7ゲーミングルーター「Inazuma BE7200 Pro＋」が1万8600円に - au Webポータル",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xNWtQWXZrdGVHMGh5bThrYjJvRFpwVDlBeWl5ckJBc0FrWW1NVjJ6dEJKVDRFMUV2dXBRWlMyeU5fRUhJSVZVeVhfNVluUDlZOVlzVm9wMDR2ZXp3eHo2bjVOdHpTUHpVelF2ZU5R?oc=5",
-      "summary": "ゲーミングルーターから低価格モデルまで、ZTEのWi-Fiルーターが安い！ Wi-Fi 7ゲーミングルーター「Inazuma BE7200 Pro＋」が1万8600円に au Webポータル",
-      "published_at": "2026-12-18T08:00:00Z",
-      "source": "Google News JP: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 20
-    },
     {
       "id": "76c6d3299761db48046a91dc",
       "title": "リビングに馴染む爆速Wi-Fi 7ルーター「ASUS RT-BE14000」実機レビュー（ゴーゴーシンゴ） - エキスパート - Yahoo!ニュース",
@@ -29,28 +20,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
       "score": 16
-    },
-    {
-      "id": "2dccd471dcad35d310c20b11",
-      "title": "ゲーミングルーターから低価格モデルまで、ZTEのWi-Fiルーターが安い！ - INTERNET Watch",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qaWh2WEoyQ3gzd2VSeGpNakMxMjdHN3ViTzNETGljT2tRMUt4RE9paDllbENPdHdTLURWeFBqYmREUDF5RklCZ2RsYWlQTUxGYnp6ZGppdDBJai1XU1pxNlRqTzNOUnVpYURZNXRmQXU?oc=5",
-      "summary": "ゲーミングルーターから低価格モデルまで、ZTEのWi-Fiルーターが安い！ INTERNET Watch",
-      "published_at": "2026-12-18T08:00:00Z",
-      "source": "Google News JP: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 15
-    },
-    {
-      "id": "42ed491eddb0a74b5861acc0",
-      "title": "月額0円で100GB備蓄、バッテリー不要の防災Wi-Fiルーター発売 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xSWhaQ0JBeHp0aktsZkRJQkxSeGdMV1NPUWhlVGlMM0NqVzVuN04zajEwZk9XRUdxc2RTS3JsMXluaEpmY3Z2MVJBb1hOd0o2X0x4OHBEWnAtd2tsYjVUblFDbVVtYW91V2dubWdIRVgybTZf?oc=5",
-      "summary": "月額0円で100GB備蓄、バッテリー不要の防災Wi-Fiルーター発売 BigGo ファイナンス",
-      "published_at": "2026-12-28T08:55:00Z",
-      "source": "Google News JP: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "国内ルーター市場",
-      "score": 13
     },
     {
       "id": "881df5052b2c3e8f09a941db",
@@ -75,10 +44,10 @@
       "score": 12
     },
     {
-      "id": "0b83ab00a459d171510b6a32",
-      "title": "バッファローのデュアルバンドエントリーモデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/28 - ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPSFRWSmlaT3Z1REVWZlJiRV9YbTJjVVJFa0FGZmJrcmZkVmVYcnYtMy1PUDlHT2JWd2c4QlNUekRlNkFubzF3SU9wRkNMblJrOHN0TFRDYnY2Z2Nhb0E?oc=5",
-      "summary": "バッファローのデュアルバンドエントリーモデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/28 ライブドアニュース",
+      "id": "a84e39e6e2d0d49d8bdcf72a",
+      "title": "バッファローのデュアルバンドエントリーモデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/28 - BCN Retail",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEM5YTZMVjhCaFNIdWkzQVlBNmZDdDY4NnFOMHJXaS1xdi1tTEs3TEg1MzV5M1EwWi1JQkZwa3N3djBXRUhSTklSd1VpS1N0QVFlenFFNVVfQmtPTXNxMm9aTm1ZMGFfc3dOX2JNSUY0Smp0bHF2SXJic3NWbW13UWlYU2Y?oc=5",
+      "summary": "バッファローのデュアルバンドエントリーモデルが売れてる 無線LANルーター人気ランキングTOP10 2026/12/28 BCN Retail",
       "published_at": "2026-12-28T03:00:00Z",
       "source": "Google News JP: router vendors",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
@@ -86,15 +55,26 @@
       "score": 12
     },
     {
-      "id": "5850c8c81761fd7aaa6072dc",
-      "title": "【新商品】もしもの時に、通信を備蓄。慶洋エンジニアリング「KEIYO+」より5年間備蓄＆100GBの防災用Wi-Fiルーター「AN-S117+」を12月25日（金）発売！ - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vQ3dXLWY1TkhaczV4eThhaVlmVFpvX3hKS3VlR21ORWFhWVlYM05QdFhyZjUzbTc4T3JnR1J4Ukc4X2kxdlItcGhCLWtRWjB1dThNaDBMQjJ6QkFyclpxaDFacFA0amw3MzJR?oc=5",
-      "summary": "【新商品】もしもの時に、通信を備蓄。慶洋エンジニアリング「KEIYO+」より5年間備蓄＆100GBの防災用Wi-Fiルーター「AN-S117+」を12月25日（金）発売！ PR TIMES",
-      "published_at": "2026-12-25T03:45:03Z",
-      "source": "Google News JP: router products",
-      "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22Wi-Fi+%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E7%84%A1%E7%B7%9ALAN%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%82%B2%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%22+OR+%22%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi%22%29+%28%E7%99%BA%E5%A3%B2+OR+%E7%99%BA%E8%A1%A8+OR+%E6%96%B0%E8%A3%BD%E5%93%81+OR+%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC+OR+%E4%BE%A1%E6%A0%BC+OR+%E5%9B%BD%E5%86%85+OR+%E6%97%A5%E6%9C%AC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "id": "3be18d90dce97e1bf28519ef",
+      "title": "【本日みつけたお買い得品】Wi-Fi 7ルーターが5,660円引き！AmazonクリスマスSale - PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BNTBUcjR2RFFHc29rajZHR291Q1R3ME4ybHZMY090dDNoRTdDcmFwYWFVdC1iLUVmTmhmSGZuRnNsVzBuT0FVX0l2X00xY1h1ekJFeVZHSncxU0UtbDFkR1R5ZVowemZUbHJxZ3BpMWYtUmlO?oc=5",
+      "summary": "【本日みつけたお買い得品】Wi-Fi 7ルーターが5,660円引き！AmazonクリスマスSale PC Watch",
+      "published_at": "2026-12-22T01:49:50Z",
+      "source": "Google News JP: router vendors",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "国内ルーター市場",
-      "score": 11
+      "score": 5
+    },
+    {
+      "id": "17969d64e3365910e7de8791",
+      "title": "売れてるのはWi-Fi 6対応モデル 無線LANルーター人気ランキングTOP10 2026/12/21（BCN） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pb2tuQ28zbklwSGtWUUl5TUowUENId1duSTdDMklTUFotSGRnNHEyNW5lT3BPX3ptTWs0UElYc3FaZ0I3THNQdmpmbmxHcTB4ZThYMk16OXMza1AyOXQ3LXctVFZDMko5U3pud2ptRk5hSlhxYWxMTzFIVlNGbXc?oc=5",
+      "summary": "売れてるのはWi-Fi 6対応モデル 無線LANルーター人気ランキングTOP10 2026/12/21（BCN） Yahoo!ニュース",
+      "published_at": "2026-12-21T03:00:00Z",
+      "source": "Google News JP: router vendors",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%90%E3%83%83%E3%83%95%E3%82%A1%E3%83%AD%E3%83%BC+OR+NEC+OR+ASUS+OR+TP-Link+OR+NETGEAR+OR+%E3%82%A8%E3%83%AC%E3%82%B3%E3%83%A0%29+%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+%E7%84%A1%E7%B7%9ALAN+OR+%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5Wi-Fi+OR+%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "国内ルーター市場",
+      "score": 5
     }
   ]
 }

@@ -1,13 +1,24 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-29T04:37:50.372037Z",
+  "generated_at": "2026-12-29T13:04:04.319415Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
   "count": 9,
   "errors": [],
   "items": [
+    {
+      "id": "34628f8fad9f151304c2a3f2",
+      "title": "Store internet outage cuts Utopia residents off from buying essentials as ATM runs dry - National Indigenous Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVTZxTDBmck9ETTVIdlNfbERoMExLVG9neUhLU0ZUS0JxUWtwdEtxN0hNUERzWHVOcFVmZ0RNSnNfSGExOUJlZXJLemRiUkJiZmFwWUJtX2E3ck1BRnRwRDVsa29PNEN4SWJIWDVJQURObE1MZjlPZFdTU2NOLUt6UDBDb01QNW4wWlRwMjFodGxzeloyd1ZWQVd1M0RTX29vLUdjaUt3ZTJaQlh0ak9vVWdGRjlpRl9oN2lKWnQ1SQ?oc=5",
+      "summary": "Store internet outage cuts Utopia residents off from buying essentials as ATM runs dry National Indigenous Times",
+      "published_at": "2026-12-29T04:45:00Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "性能・障害",
+      "score": 9
+    },
     {
       "id": "acb6c69646fb0fdf8840fcf4",
       "title": "North Grenville residents hit with days-long internet outage - Brockville Recorder and Times",
@@ -69,17 +80,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNamdXeTlXU3VnNm9ucjVuSkVkUTEwVU9ZTlRXYWtrMkxhVlJOUTFqQW0wQXZjeW9jbnJsZ2dmYUFESnhwcUloVU5lZThIQUNPY294RTV1N2g4R2FwTFRrZ2hja3M1Sk9yY2hha1dzSDNneE1QV2VHdjV2TDU1MjB1Z3cwY2dMRjhwZFVCck5tN1huSDBXMV9EUA?oc=5",
       "summary": "Jio Beats Airtel on Network Latency in All 22 Circles, TRAI's Data Shows Beebom Gadgets",
       "published_at": "2026-12-26T10:21:04Z",
-      "source": "Google News Global: network performance",
-      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "性能・障害",
-      "score": 8
-    },
-    {
-      "id": "a9c3de0d77b6e4a495bb7633",
-      "title": "Computational Study Prioritizes Fungal Metabolites for HIV Latency Research - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlFrcy05aDl5aElFWUw5SUNDNUZZQWl3WWRBS2hxbjNTOHo3czR2SEUxSmpSMmJiUEZBekJ5aC05WFNDdDdiQmZGbHJ2bzMyYmhpc3VlbmcySl9kNF9hbEEyZHQzUG81LUUwNTYyMWxIa1JlTGd2LUhIQVc4OXNPVUVNUnRWek9FRkpYRDN4ZFRqVWZLS2w4Sk5aNEQ3V1VocHc?oc=5",
-      "summary": "Computational Study Prioritizes Fungal Metabolites for HIV Latency Research Bioengineer.org",
-      "published_at": "2026-12-22T20:07:06Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",

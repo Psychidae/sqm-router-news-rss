@@ -5,8 +5,22 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:37:49 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:04:03 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
+    <item>
+      <title>[セキュリティ] 米CISA、ソニックウォールのVPN装置「SMA 1000」の脆弱性を悪用確認 期限は12月31日 (ビジネス＋IT) - Yahoo!ニュース</title>
+      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQVXFfWGdGbGdaeFlfeHpHb0wtMXBNWE11QlNid3RLVlFyY19PckF1dXgxaWVVYzdqamxES3kwaUF3U2ptR3BkeVlrWXgzcmk5V0FjNXFWVnZxZlp4bTRybGVtNDEwY1dMbkplX3dUdmV2UmpGbUgyenJ0bUtZbkV2enJOQWdZVUZsRXhiRUNB?oc=5</link>
+      <guid isPermaLink="false">d23259bad3a19fdb5f96d98c</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-29 08:27
+米CISA、ソニックウォールのVPN装置「SMA 1000」の脆弱性を悪用確認 期限は12月31日 (ビジネス＋IT) Yahoo!ニュース</description>
+      <pubDate>Tue, 29 Dec 2026 13:04:03 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-29T13:04:03.009984Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-28T23:27:09Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
     <item>
       <title>[セキュリティ] 米CISA、ソニックウォールのVPN装置「SMA 1000」の脆弱性を悪用確認 期限は12月31日 - ビジネス+IT</title>
       <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtcVkxV1NhbFk1UVBpQlZ4NkoxRjRjWjZfZV84YVZqMUxDTnhuUnRsdTlveTBjdGdNcFBiMUszR01vNl85RGIwbTBIYk9zNHZBbWdj?oc=5</link>
@@ -50,20 +64,6 @@ strongSwanの脆弱性、VPN認証が突破される恐れ Pasquale Pillitteri</
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] 広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能 - ライブドアニュース</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZcXRaYy03bkctYjdRWkx2TFh0T0Rua2xzblF3UDRqWkhjSlFQb3NVcmxKT25PdlhNU3F0RUwxNmYzTjhqMmliQjlzbGJ0UW9na1NLanNWN3lFazZoVzhZ?oc=5</link>
-      <guid isPermaLink="false">e37848831444324e52759ae3</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-28 09:00
-広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能 ライブドアニュース</description>
-      <pubDate>Tue, 29 Dec 2026 04:37:49 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-29T04:37:49.201038Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-28T00:00:00Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
       <title>[セキュリティ] GL.iNet router vulnerability rated 10/10, update your firmware - Pasquale Pillitteri</title>
       <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVBKeVFSZ1RsSENjcWJVZzc4NjY0WllxUVlLZWdSLVpfV0hNM25FVFF5OGhhQTlEdWFjb1BkTTJBWkpHRS1XRzQ3aHd6VDhUVGZvZE5tOXVVM0cwb2xTS3JSN3U4LXZNYy00cl83MnJZbHlabkRITnVUUmlSRkhlMUlpRFJtaXExUzZEcVluaXdQTVJ6WnZ6aHBGSGc?oc=5</link>
       <guid isPermaLink="false">c73625e5f9cc1e0fd8667ff3</guid>
@@ -75,6 +75,20 @@ GL.iNet router vulnerability rated 10/10, update your firmware Pasquale Pillitte
       <sqm:firstSeenDate>2026-12-26T00:33:59.907076Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-24T08:17:30Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] 脆弱性ではなくトーク術で突破：かつてFBIに家宅捜索された少年が企業ファイアウォールを回避する手口 - 深潮TechFlow</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOSzlwN1h4c2VISnV6MmU3TWZ2OU9nNUx5eU5nZ3ROOUhiUGlkZExhcVNCRkx1VjMyQlQtUmVGbVlGdGt0OWJvQkpiZXFrZzlReWJPa0RTNWxGRnFGYTFYUk43cFgxYjZsaTgwdFJHMElNaXd3V0NhcWxxN0hMN0JCVDlZdFpDQQ?oc=5</link>
+      <guid isPermaLink="false">c28c68e44827e006d9fc68b2</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-29 21:22
+脆弱性ではなくトーク術で突破：かつてFBIに家宅捜索された少年が企業ファイアウォールを回避する手口 深潮TechFlow</description>
+      <pubDate>Tue, 29 Dec 2026 13:04:03 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-29T13:04:03.009984Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-29T12:22:39Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
     <item>
