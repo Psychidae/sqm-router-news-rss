@@ -1,7 +1,7 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-30T16:30:31.250991Z",
+  "generated_at": "2026-12-30T22:28:46.530275Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
@@ -9,22 +9,33 @@
   "errors": [],
   "items": [
     {
-      "id": "f3822432e3bd49ab6baa6b36",
-      "title": "NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 (2026年12月30日掲載) - ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WU0FMbkw2Vko0WEZoYkVKUWtYaTh1U3g3VjVqeWxzN01yRmlyR0FXZ08xOThrSVo1QkRZOHpvbHNKRDFKcm1HOG00RlU1VGR5TWwzMXZqRk9pYk1vU0JMcUJB?oc=5",
-      "summary": "NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 (2026年12月30日掲載) ライブドアニュース",
-      "published_at": "2026-12-30T05:21:06Z",
+      "id": "52562ed5fc5949f0c7cf6de8",
+      "title": "ASUS製ルーターに任意コード実行などの脆弱性。特定のMediaTek製Wi-Fiチップセット搭載製品に影響。アップデートを - ニッチなPCゲーマーの環境構築Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BRktUd0F3M2VjOWUxNjFFTWpnWHctT1dnTTRwVGJmUk13WnVuaXZTZ3d3cmtBNHp6MnEtRlQyU1gzQVRQOXVsNVhTdG1mQWd3clhHd19KUHR1aHlWVm5jWXpsRUg?oc=5",
+      "summary": "ASUS製ルーターに任意コード実行などの脆弱性。特定のMediaTek製Wi-Fiチップセット搭載製品に影響。アップデートを ニッチなPCゲーマーの環境構築Z",
+      "published_at": "2026-12-30T18:52:29Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
       "score": 13
     },
     {
-      "id": "23cb670a6a85b713e1207248",
-      "title": "NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 - イザ！",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aNzk3SkQ1Q1lhRVVmcUVfamFneE9ub2tiMmEwb0hWS2hFb2pxYnY5azBDdGdGdnFLRFV3aFl4US1SUU5WZXhheXNkODJKa0FvOEduYzFJWGhCS29IWmRFV0trT0ZJRURxR3NYWW5YWDhHeDlaNGV1OUN3?oc=5",
-      "summary": "NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 イザ！",
-      "published_at": "2026-12-30T00:00:00Z",
+      "id": "3506fe06cea3d5352419970a",
+      "title": "NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 - www.tv-tokyo.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54TkN5NWZXZ3FSWVl6VEhvbGNWNkxSTjJtVFl2eFlIaVpqendvUG4wN0FsN3d2NmZKTW9vc3gwQVdHaEp0U0pEQU10ZzY1T3lZS3RUYkpGem90bzAtMUVic2NKdE1OWkhnMDRrU1lB?oc=5",
+      "summary": "NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 www.tv-tokyo.co.jp",
+      "published_at": "2026-12-30T17:12:32Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 13
+    },
+    {
+      "id": "f3822432e3bd49ab6baa6b36",
+      "title": "NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 (2026年12月30日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WU0FMbkw2Vko0WEZoYkVKUWtYaTh1U3g3VjVqeWxzN01yRmlyR0FXZ08xOThrSVo1QkRZOHpvbHNKRDFKcm1HOG00RlU1VGR5TWwzMXZqRk9pYk1vU0JMcUJB?oc=5",
+      "summary": "NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 (2026年12月30日掲載) ライブドアニュース",
+      "published_at": "2026-12-30T05:21:06Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
@@ -75,6 +86,17 @@
       "score": 12
     },
     {
+      "id": "e37848831444324e52759ae3",
+      "title": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZcXRaYy03bkctYjdRWkx2TFh0T0Rua2xzblF3UDRqWkhjSlFQb3NVcmxKT25PdlhNU3F0RUwxNmYzTjhqMmliQjlzbGJ0UW9na1NLanNWN3lFazZoVzhZ?oc=5",
+      "summary": "広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能 ライブドアニュース",
+      "published_at": "2026-12-28T00:00:00Z",
+      "source": "Google News JP: network security",
+      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
+      "info_type": "セキュリティ",
+      "score": 12
+    },
+    {
       "id": "c73625e5f9cc1e0fd8667ff3",
       "title": "GL.iNet router vulnerability rated 10/10, update your firmware - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVBKeVFSZ1RsSENjcWJVZzc4NjY0WllxUVlLZWdSLVpfV0hNM25FVFF5OGhhQTlEdWFjb1BkTTJBWkpHRS1XRzQ3aHd6VDhUVGZvZE5tOXVVM0cwb2xTS3JSN3U4LXZNYy00cl83MnJZbHlabkRITnVUUmlSRkhlMUlpRFJtaXExUzZEcVluaXdQTVJ6WnZ6aHBGSGc?oc=5",
@@ -95,28 +117,6 @@
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
       "score": 8
-    },
-    {
-      "id": "c28c68e44827e006d9fc68b2",
-      "title": "脆弱性ではなくトーク術で突破：かつてFBIに家宅捜索された少年が企業ファイアウォールを回避する手口 - 深潮TechFlow",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSzlwN1h4c2VISnV6MmU3TWZ2OU9nNUx5eU5nZ3ROOUhiUGlkZExhcVNCRkx1VjMyQlQtUmVGbVlGdGt0OWJvQkpiZXFrZzlReWJPa0RTNWxGRnFGYTFYUk43cFgxYjZsaTgwdFJHMElNaXd3V0NhcWxxN0hMN0JCVDlZdFpDQQ?oc=5",
-      "summary": "脆弱性ではなくトーク術で突破：かつてFBIに家宅捜索された少年が企業ファイアウォールを回避する手口 深潮TechFlow",
-      "published_at": "2026-12-29T12:22:39Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 7
-    },
-    {
-      "id": "5651b002b4df68d99e17050c",
-      "title": "ASUSルーターのセキュリティ更新：ファームウェアを確認する方法 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzk1clA3elN3UUNrb3hubEZfeXMxdXhzMV9yWWxsNnRWNlNScXpZR3cyTnV4bW9aS3N4U0tlbEVlZHAtN3BKTlo3aHZ5UkVlTkwzVmIyXzNRcmh6UWgxYXlEWmVOM2RYT0dfeDlCM0VGU1BaT2k1SXRwaU8zdUNSYjhqcGhNQnZBbnAyaWdtX0piMUtFbzYzNW1mTHRfZl9KaU5Leg?oc=5",
-      "summary": "ASUSルーターのセキュリティ更新：ファームウェアを確認する方法 eSecurity Planet",
-      "published_at": "2026-12-26T08:00:00Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 6
     }
   ]
 }

@@ -5,8 +5,36 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:30:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:28:46 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
+    <item>
+      <title>[セキュリティ] ASUS製ルーターに任意コード実行などの脆弱性。特定のMediaTek製Wi-Fiチップセット搭載製品に影響。アップデートを - ニッチなPCゲーマーの環境構築Z</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BRktUd0F3M2VjOWUxNjFFTWpnWHctT1dnTTRwVGJmUk13WnVuaXZTZ3d3cmtBNHp6MnEtRlQyU1gzQVRQOXVsNVhTdG1mQWd3clhHd19KUHR1aHlWVm5jWXpsRUg?oc=5</link>
+      <guid isPermaLink="false">52562ed5fc5949f0c7cf6de8</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-31 03:52
+ASUS製ルーターに任意コード実行などの脆弱性。特定のMediaTek製Wi-Fiチップセット搭載製品に影響。アップデートを ニッチなPCゲーマーの環境構築Z</description>
+      <pubDate>Wed, 30 Dec 2026 22:28:46 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-30T22:28:46.421670Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-30T18:52:29Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
+      <title>[セキュリティ] NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 - www.tv-tokyo.co.jp</title>
+      <link>https://news.google.com/rss/articles/CBMibkFVX3lxTE54TkN5NWZXZ3FSWVl6VEhvbGNWNkxSTjJtVFl2eFlIaVpqendvUG4wN0FsN3d2NmZKTW9vc3gwQVdHaEp0U0pEQU10ZzY1T3lZS3RUYkpGem90bzAtMUVic2NKdE1OWkhnMDRrU1lB?oc=5</link>
+      <guid isPermaLink="false">3506fe06cea3d5352419970a</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-31 02:12
+NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 www.tv-tokyo.co.jp</description>
+      <pubDate>Wed, 30 Dec 2026 22:28:46 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-30T22:28:46.421670Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-30T17:12:32Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
     <item>
       <title>[セキュリティ] NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 (2026年12月30日掲載) - ライブドアニュース</title>
       <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WU0FMbkw2Vko0WEZoYkVKUWtYaTh1U3g3VjVqeWxzN01yRmlyR0FXZ08xOThrSVo1QkRZOHpvbHNKRDFKcm1HOG00RlU1VGR5TWwzMXZqRk9pYk1vU0JMcUJB?oc=5</link>
@@ -18,20 +46,6 @@ NordVPNの2026年の振り返り：VPNが総合セキュリティアプリにな
       <pubDate>Wed, 30 Dec 2026 08:38:41 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-30T08:38:41.923225Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-30T05:21:06Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 - イザ！</title>
-      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE1aNzk3SkQ1Q1lhRVVmcUVfamFneE9ub2tiMmEwb0hWS2hFb2pxYnY5azBDdGdGdnFLRFV3aFl4US1SUU5WZXhheXNkODJKa0FvOEduYzFJWGhCS29IWmRFV0trT0ZJRURxR3NYWW5YWDhHeDlaNGV1OUN3?oc=5</link>
-      <guid isPermaLink="false">23cb670a6a85b713e1207248</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-30 09:00
-NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 イザ！</description>
-      <pubDate>Wed, 30 Dec 2026 08:38:41 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-30T08:38:41.923225Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-30T00:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
@@ -92,6 +106,20 @@ strongSwanの脆弱性、VPN認証が突破される恐れ Pasquale Pillitteri</
       <category>セキュリティ</category>
     </item>
     <item>
+      <title>[セキュリティ] 広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能 - ライブドアニュース</title>
+      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZcXRaYy03bkctYjdRWkx2TFh0T0Rua2xzblF3UDRqWkhjSlFQb3NVcmxKT25PdlhNU3F0RUwxNmYzTjhqMmliQjlzbGJ0UW9na1NLanNWN3lFazZoVzhZ?oc=5</link>
+      <guid isPermaLink="false">e37848831444324e52759ae3</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-28 09:00
+広告ブロックもできてWindowsやMacの通信を暗号化しセキュリティ確保できる「AdGuard VPN」使い方レビュー、アプリ内広告もブロック可能 ライブドアニュース</description>
+      <pubDate>Wed, 30 Dec 2026 22:28:46 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-30T22:28:46.421670Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-28T00:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
+    <item>
       <title>[セキュリティ] GL.iNet router vulnerability rated 10/10, update your firmware - Pasquale Pillitteri</title>
       <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOQVBKeVFSZ1RsSENjcWJVZzc4NjY0WllxUVlLZWdSLVpfV0hNM25FVFF5OGhhQTlEdWFjb1BkTTJBWkpHRS1XRzQ3aHd6VDhUVGZvZE5tOXVVM0cwb2xTS3JSN3U4LXZNYy00cl83MnJZbHlabkRITnVUUmlSRkhlMUlpRFJtaXExUzZEcVluaXdQTVJ6WnZ6aHBGSGc?oc=5</link>
       <guid isPermaLink="false">c73625e5f9cc1e0fd8667ff3</guid>
@@ -116,34 +144,6 @@ SonicWall SMA1000の脆弱性CVE-2026-152654とは？影響と対処法 サイ�
       <pubDate>Wed, 30 Dec 2026 08:38:41 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-30T08:38:41.923225Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-29T23:25:21Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] 脆弱性ではなくトーク術で突破：かつてFBIに家宅捜索された少年が企業ファイアウォールを回避する手口 - 深潮TechFlow</title>
-      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOSzlwN1h4c2VISnV6MmU3TWZ2OU9nNUx5eU5nZ3ROOUhiUGlkZExhcVNCRkx1VjMyQlQtUmVGbVlGdGt0OWJvQkpiZXFrZzlReWJPa0RTNWxGRnFGYTFYUk43cFgxYjZsaTgwdFJHMElNaXd3V0NhcWxxN0hMN0JCVDlZdFpDQQ?oc=5</link>
-      <guid isPermaLink="false">c28c68e44827e006d9fc68b2</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-29 21:22
-脆弱性ではなくトーク術で突破：かつてFBIに家宅捜索された少年が企業ファイアウォールを回避する手口 深潮TechFlow</description>
-      <pubDate>Tue, 29 Dec 2026 13:04:03 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-29T13:04:03.009984Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-29T12:22:39Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] ASUSルーターのセキュリティ更新：ファームウェアを確認する方法 - eSecurity Planet</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzk1clA3elN3UUNrb3hubEZfeXMxdXhzMV9yWWxsNnRWNlNScXpZR3cyTnV4bW9aS3N4U0tlbEVlZHAtN3BKTlo3aHZ5UkVlTkwzVmIyXzNRcmh6UWgxYXlEWmVOM2RYT0dfeDlCM0VGU1BaT2k1SXRwaU8zdUNSYjhqcGhNQnZBbnAyaWdtX0piMUtFbzYzNW1mTHRfZl9KaU5Leg?oc=5</link>
-      <guid isPermaLink="false">5651b002b4df68d99e17050c</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-26 17:00
-ASUSルーターのセキュリティ更新：ファームウェアを確認する方法 eSecurity Planet</description>
-      <pubDate>Wed, 30 Dec 2026 01:38:41 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-30T01:38:41.694005Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-26T08:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
