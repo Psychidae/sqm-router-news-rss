@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:38:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:30:29 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml</docs>
     <item>
       <title>[海外ルーターニュース] D-Link DPN-BE7212GR BE7200 10G Wi-Fi 7 Mesh Router Review - SMBtech</title>
@@ -64,6 +64,20 @@ ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review Root-Nation.com</des
       <category>海外ルーターニュース</category>
     </item>
     <item>
+      <title>[海外ルーターニュース] 6 Wicked Fast Wi-Fi Routers for Fast Home Networks - Gadget Review</title>
+      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNNFNYVm5FbVR5U05ocnFfZ0x2UEx4YzFzcW40YmxsUHVkZFdZNHlBa01wdTlheUF6dUlRTEtSVENtTkN0UjloR2R5Q1dwQVRYWC1YandTNVhqMFNCYUwyY1U1bkNVcjRMMlhaTDFqQUJ0aXNYYVBHZURkbVYyRjdCTDFJaw?oc=5</link>
+      <guid isPermaLink="false">430fa0fc66ed435e45a3e57b</guid>
+      <description>種別: 海外ルーターニュース
+ソース: Google News Global: home networking
+元記事日付: 2026-12-29 05:30
+6 Wicked Fast Wi-Fi Routers for Fast Home Networks Gadget Review</description>
+      <pubDate>Wed, 30 Dec 2026 16:30:29 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-30T16:30:29.996545Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-28T20:30:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: home networking</source>
+      <category>海外ルーターニュース</category>
+    </item>
+    <item>
       <title>[海外ルーターニュース] TP-Link BE10000 Tri-Band Wi-Fi 7 Range Extender (RE653BE) Review: The New Speed King - PCMag</title>
       <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3hvYTFaSUpsR2N5NEZYTGgzWUhCMEkzTDIxNS1nNWtKd3Bwc2NWVVc3OFZfUEIyTG9WcnB2TWpsZm1tSGxHRnpHZVhGV1VwRVBRYkFFMVhmdHZCSHFuRDhtR1R0WE05aFk2Nk9CeG12WVhkSExnaHRldGNxZWZFLVJzQkZHTXVFMFBJY2RR?oc=5</link>
       <guid isPermaLink="false">28d86520f49811233d6a0827</guid>
@@ -102,20 +116,6 @@ OpenWrt cuts security support to one stable release series news.lavx.hu</descrip
       <pubDate>Wed, 30 Dec 2026 01:38:40 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-30T01:38:40.733012Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-19T05:15:39Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News US: router products</source>
-      <category>海外ルーターニュース</category>
-    </item>
-    <item>
-      <title>[海外ルーターニュース] OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access - The Hacker News</title>
-      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGdFaXlSWHdsWk9ZRHF1Y2NlSE1odk9RV2dUOFdQV1FSY1ROcGpUZ3RRUHV3RF9VRjJaejBwRHZjVUZLT214bzREcGJPbEFmM3dVWDdEa2NYQXRfSXVqdm00M1prd2Z1aFlPc0tvN0VVQlVDM3dEdEJoaFNzVUxubmhsRQ?oc=5</link>
-      <guid isPermaLink="false">af027c13cc3e3099908b2adf</guid>
-      <description>種別: 海外ルーターニュース
-ソース: Google News US: router products
-元記事日付: 2026-12-22 17:51
-OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access The Hacker News</description>
-      <pubDate>Wed, 30 Dec 2026 08:38:40 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-30T08:38:40.976136Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-22T08:51:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News US: router products</source>
       <category>海外ルーターニュース</category>
     </item>
