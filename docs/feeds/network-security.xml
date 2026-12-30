@@ -5,8 +5,22 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:45:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:38:41 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
+    <item>
+      <title>[セキュリティ] NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 - PR TIMES</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5aUWptOGNCUkNPbTdjMGRZekFIeHJhandCOEkydWNYNHpoVHZKMUx5eldYQmVmNERnRUREOFlRTm1iTm1nMXVFTmE1SmhlNDBlVFh1NGtkYnlkX2RaM1BBbzFTZjUyUlJtZ0ZZ?oc=5</link>
+      <guid isPermaLink="false">fb240249c4bac09075578403</guid>
+      <description>種別: セキュリティ
+ソース: Google News JP: network security
+元記事日付: 2026-12-30 09:00
+NordVPNの2026年の振り返り：VPNが総合セキュリティアプリになった1年。 PR TIMES</description>
+      <pubDate>Wed, 30 Dec 2026 01:38:41 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-30T01:38:41.694005Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-30T00:00:02Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
+      <category>セキュリティ</category>
+    </item>
     <item>
       <title>[セキュリティ] 米CISA、ソニックウォールのVPN装置「SMA 1000」の脆弱性を悪用確認 期限は12月31日 (ビジネス＋IT) - Yahoo!ニュース</title>
       <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQVXFfWGdGbGdaeFlfeHpHb0wtMXBNWE11QlNid3RLVlFyY19PckF1dXgxaWVVYzdqamxES3kwaUF3U2ptR3BkeVlrWXgzcmk5V0FjNXFWVnZxZlp4bTRybGVtNDEwY1dMbkplX3dUdmV2UmpGbUgyenJ0bUtZbkV2enJOQWdZVUZsRXhiRUNB?oc=5</link>
@@ -106,30 +120,30 @@ GL.iNet router vulnerability rated 10/10, update your firmware Pasquale Pillitte
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] Butter Networkのルーター脆弱性悪用、Tronにも拡大 損失は320万ドルに迫る - BigGo ファイナンス</title>
-      <link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1kdmlzQjRIc2FxZFZGQ0RCd1VmWC1RS1FkVUpPWGx4T1c1eG5JM3BVazY1RkxrNVNzQWRMdGZKV0NQNUZPdklJQ29taGg1ckczTWFCT0VodkZNem5aenhqZFVSNGxFVzNMMThsSkNTaEdITXU1?oc=5</link>
-      <guid isPermaLink="false">88025fc9f78e4889c7a3e37f</guid>
+      <title>[セキュリティ] ASUSルーターのセキュリティ更新：ファームウェアを確認する方法 - eSecurity Planet</title>
+      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzk1clA3elN3UUNrb3hubEZfeXMxdXhzMV9yWWxsNnRWNlNScXpZR3cyTnV4bW9aS3N4U0tlbEVlZHAtN3BKTlo3aHZ5UkVlTkwzVmIyXzNRcmh6UWgxYXlEWmVOM2RYT0dfeDlCM0VGU1BaT2k1SXRwaU8zdUNSYjhqcGhNQnZBbnAyaWdtX0piMUtFbzYzNW1mTHRfZl9KaU5Leg?oc=5</link>
+      <guid isPermaLink="false">5651b002b4df68d99e17050c</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
-元記事日付: 2026-12-24 23:35
-Butter Networkのルーター脆弱性悪用、Tronにも拡大 損失は320万ドルに迫る BigGo ファイナンス</description>
-      <pubDate>Sat, 26 Dec 2026 18:23:40 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-26T18:23:40.419230Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-24T14:35:00Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-26 17:00
+ASUSルーターのセキュリティ更新：ファームウェアを確認する方法 eSecurity Planet</description>
+      <pubDate>Wed, 30 Dec 2026 01:38:41 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-30T01:38:41.694005Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-26T08:00:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>
     <item>
-      <title>[セキュリティ] GL.iNetのルーターに深刻度10/10の脆弱性、ファームウェア更新を - Pasquale Pillitteri</title>
-      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVR0N3hFOEpTcE91SGNTMW50ZjRpYUJCVjRwSkZzZ0hWZld4VDJpZUJTcF9yYS1rTEhZTkNZdjV2cHdtRXZhOTZpXzB0QXhKcllCTzFweGhJOUZZcUJ6NE95eE1UYTBBV3lydm1oR0VLQnVDOXN1QTN2UnVBYVd4UnF6MFBEcVNWRW03VVZnZHlvbEw1?oc=5</link>
-      <guid isPermaLink="false">6c8869ed4dc029c3d4fa0714</guid>
+      <title>[セキュリティ] OSSのWAF「ModSecurity」に71件のセキュリティ修正、WAF回避やサービス妨害の恐れ 2.9.17・3.0.19を公開 - 合同会社ロケットボーイズ</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEhUeENOSXhxZ2Z0Znd6elpCUWpPSk5oc2R6VWZGcGJDRU8wOEI5N0xpUmdaNDZ3dWI5b1ppLXNJMFRVdGxkMlFEVDNNOTRzWkJLQlFUYzBCSnUxcDBEeTZURDVjcGwyNC15c0JxcHJiQjh2SDE5bFYteS16UDNDU3NmS3pYVTN2VzFVYlE5TVN0RTJ3TXR2OUxnOU10blZCX0JLMHJ3?oc=5</link>
+      <guid isPermaLink="false">37fc232d427770b0014351e8</guid>
       <description>種別: セキュリティ
 ソース: Google News JP: network security
-元記事日付: 2026-12-24 17:31
-GL.iNetのルーターに深刻度10/10の脆弱性、ファームウェア更新を Pasquale Pillitteri</description>
-      <pubDate>Mon, 28 Dec 2026 03:22:28 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-28T03:22:28.252651Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-24T08:31:53Z</sqm:sourcePublishedDate>
+元記事日付: 2026-12-25 10:30
+OSSのWAF「ModSecurity」に71件のセキュリティ修正、WAF回避やサービス妨害の恐れ 2.9.17・3.0.19を公開 合同会社ロケットボーイズ</description>
+      <pubDate>Wed, 30 Dec 2026 01:38:41 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-30T01:38:41.694005Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-25T01:30:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>

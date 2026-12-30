@@ -1,13 +1,24 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-29T20:45:31.018162Z",
+  "generated_at": "2026-12-30T01:38:42.753878Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
-  "count": 8,
+  "count": 9,
   "errors": [],
   "items": [
+    {
+      "id": "eb424288bc355688d98bd8f4",
+      "title": "Aspen’s celebrity rush carries on through Monday internet outage - dukagjini.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3ZKQ3V1V2NfWFJndGRWRmhvZE53aUdFdFo5Q2tQNnNuV0cwZnA1ZXBSMjBCckk3MlpiZHIzQURpUzNUYkU1Ykt0dGJ4QmJ3QmE1YXE2WDJLYS03OGV0TXZIMHJYX2xkXzFrMDltRGtUbjJMendOVzlZLU5paFE2QVRfMTFuSGZZdURsS3dRZXcybzJ1?oc=5",
+      "summary": "Aspen’s celebrity rush carries on through Monday internet outage dukagjini.com",
+      "published_at": "2026-12-30T00:05:42Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "性能・障害",
+      "score": 9
+    },
     {
       "id": "34628f8fad9f151304c2a3f2",
       "title": "Store internet outage cuts Utopia residents off from buying essentials as ATM runs dry - National Indigenous Times",
@@ -28,7 +39,7 @@
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
-      "score": 9
+      "score": 8
     },
     {
       "id": "0a043adb330e9c82b06c240f",
