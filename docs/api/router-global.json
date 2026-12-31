@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-31T10:43:24.108409Z",
+  "generated_at": "2026-12-31T18:12:49.542290Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -28,7 +28,7 @@
       "source": "Google News US: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
-      "score": 16
+      "score": 15
     },
     {
       "id": "ea69f1b8aa6bd58d2036ae2e",
@@ -90,7 +90,7 @@
       "title": "TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach Without the Tri-Band Price - PCMag",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUlJ3aEY4ZnJGUmc5cjlyMlNwemJXN01XYmdMQkJnNWE0aVRWc21XUzlVcXRxb3FTYmE4cUdQaHJDVDc4dTE2NFlUWHdmcTBGaUgwdU5uM1FrTHBMVlhzVEd4M2ZxV1dTWFd4QURfcFI3YXlyNGl2OUdOY2lrNUwybVN6REoxQnBoUi1aZGtn?oc=5",
       "summary": "TP-Link BE3200 Dual-Band Wi-Fi 7 Range Extender (RE223BE) Review: Solid Reach Without the Tri-Band Price PCMag",
-      "published_at": "2026-12-23T12:00:12Z",
+      "published_at": "2026-12-23T08:00:00Z",
       "source": "Google News Global: home networking",
       "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",

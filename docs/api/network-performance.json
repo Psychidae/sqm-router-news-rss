@@ -1,7 +1,7 @@
 {
   "title": "ネットワーク性能・障害ニュース",
   "description": "遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。",
-  "generated_at": "2026-12-31T10:43:25.906238Z",
+  "generated_at": "2026-12-31T18:12:51.823312Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-performance.json",
@@ -83,17 +83,6 @@
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",
-      "score": 8
-    },
-    {
-      "id": "baca65720c1473e5097dba68",
-      "title": "通信障害は今起きてる？日本のリアルタイムマップ - GeoBlackout",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLSklSd2VWb1JycGd0cHVJQm1PMXc4NGx6cFM0eHhsQTF5TFAxUjB2X21fcWdkbFlBYnRjLU50TTlpLV84XzViWVdYMnFOYkFrZ2NiNQ?oc=5",
-      "summary": "通信障害は今起きてる？日本のリアルタイムマップ GeoBlackout",
-      "published_at": "2026-12-29T23:20:26Z",
-      "source": "Google News JP: network outage",
-      "source_url": "https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "性能・障害",
       "score": 7
     },
     {
@@ -113,6 +102,17 @@
       "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOSDIzU25Ld3pFN3NsOEdFS0JuR1kyY1lPOGlCVFBNcVF5b244emc5VFhtcGJEeTFSV2dxUVFtcDFiMTQwSUgyQm1YZ3BPbFFoZmJvRF8zdkhzMnZwb3F3QUktMk5kNTBpR3pHT2RRWkc2QTRVLV9WLUg5SzhDOC1xVVhMazZSZk0yTmFOaGNrWFRvb1gxLWJURzN4YVg3Z3A4RldpMUw4MUlRT2diTTNHTl9IdTFRN2NQNkthUVV6SFNpdXBiaXBraFo4YTFZZnkwUXZNUUpZZm8wWXl1WnRENTdLNm9PM0FTMl9UbVNjQy1BYlk3ZFowbHFSMDNjZFhLLUVTSTQ3NUxmZFlUYk44czhqdFNubm5McXpMX2NZSDh6UkFwLXN0Q3pHWkphVlVmLVdIYVk3THI1cTdubG9lQ2x6cjBxOEl0bXJsYjJDalpiLTQyY1VwOUYwVTNiemlDNWNBcmo0Y0E0UUxWLWk3bWZ4aUs?oc=5",
       "summary": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables — latency between browser and public servers provides an approximate area, helps with VPN location testin...",
       "published_at": "2026-12-27T17:35:00Z",
+      "source": "Google News Global: network performance",
+      "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "性能・障害",
+      "score": 7
+    },
+    {
+      "id": "37af7568ecd26ed7418eb900",
+      "title": "On This Day | Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS2JnbnNqRDl5ZU5EZF9nWUFpT0VTOHFMWEJReGFWOERzeTVwdFhadW5ZUkY1am9Lc2Z5Zk80ejlHRmltWDZGM1lCUERKRnlzNTdEWFZYRGtrb1hmc2RmTDFkQWFZdmhRU0VFVUwwSkl3Z0FtU2dyeXdyY01iUjV6c0lsUVJnMWRyWmNoVC02bWZYcTJWdUFvaFVpdVVnQXMxQTFER0F3STd1d3RZU3R1NV8zS1g3eklHc1dtOVkyazFRRGlFVnZLbmdkd9IBywFBVV95cUxOR1YxRGd5TlQ2eWJPeGtIRmZVMm5VN2pKVGdHelc1VHJMdzF2QkNSX3FEWm9hTGZlc2xiazU0NGpoX3E0NGpEWG9iMGFpWnNJUWtqUWR0TU9hWUpheExfdlRjTE8tbWIxNUZHT3UzQ3AyYTZJY3hmVnZrMVdLZldnTzNlTzdGNFpGdm5QeE1VS3RIWTN6enB3Y19vR3JQSm53MENRbjNUMlJFVGNoY05ZUnhKU3BpaWx6UzU4ZjhaVFRfOVhneWNqc2dnbw?oc=5",
+      "summary": "On This Day | Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive South China Morning Post",
+      "published_at": "2026-12-27T04:15:06Z",
       "source": "Google News Global: network performance",
       "source_url": "https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "性能・障害",

@@ -5,7 +5,7 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:43:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:12:51 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
     <item>
       <title>[性能・障害] 【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人では58.0%に - DXマガジン</title>
@@ -106,20 +106,6 @@ Laredo Internet Outage KGNS</description>
       <category>性能・障害</category>
     </item>
     <item>
-      <title>[性能・障害] 通信障害は今起きてる？日本のリアルタイムマップ - GeoBlackout</title>
-      <link>https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLSklSd2VWb1JycGd0cHVJQm1PMXc4NGx6cFM0eHhsQTF5TFAxUjB2X21fcWdkbFlBYnRjLU50TTlpLV84XzViWVdYMnFOYkFrZ2NiNQ?oc=5</link>
-      <guid isPermaLink="false">baca65720c1473e5097dba68</guid>
-      <description>種別: 性能・障害
-ソース: Google News JP: network outage
-元記事日付: 2026-12-30 08:20
-通信障害は今起きてる？日本のリアルタイムマップ GeoBlackout</description>
-      <pubDate>Thu, 31 Dec 2026 03:03:46 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-31T03:03:46.152326Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-29T23:20:26Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
       <title>[性能・障害] One Internet Outage Report Mobilizes 8,000 Workers: KT Unveils Collaboration Among 4 Subsidiaries Protecting 970,000 km of Fiber-Optic Cable in South Korea - BigGo Finance</title>
       <link>https://news.google.com/rss/articles/CBMidkFVX3lxTE5MdHZaeVl0clIxU3M1V1FqVmhJaWlvUUNBMkpaMHFRSlBjTnJ4Zjk0RFUzdm01QTJ3VXpJeGlnUnFkbWJIWHVUaG94RnJVcUQ2OVZmcUw0QXlQR0hBdk5jcXlodUd4WDlKNFNqWEVHRFVDOUg0RFE?oc=5</link>
       <guid isPermaLink="false">732b651b677b751b1a3849db</guid>
@@ -144,6 +130,20 @@ One Internet Outage Report Mobilizes 8,000 Workers: KT Unveils Collaboration Amo
       <pubDate>Mon, 28 Dec 2026 03:22:29 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-28T03:22:29.219470Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-27T17:35:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] On This Day | Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive - South China Morning Post</title>
+      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxQS2JnbnNqRDl5ZU5EZF9nWUFpT0VTOHFMWEJReGFWOERzeTVwdFhadW5ZUkY1am9Lc2Z5Zk80ejlHRmltWDZGM1lCUERKRnlzNTdEWFZYRGtrb1hmc2RmTDFkQWFZdmhRU0VFVUwwSkl3Z0FtU2dyeXdyY01iUjV6c0lsUVJnMWRyWmNoVC02bWZYcTJWdUFvaFVpdVVnQXMxQTFER0F3STd1d3RZU3R1NV8zS1g3eklHc1dtOVkyazFRRGlFVnZLbmdkd9IBywFBVV95cUxOR1YxRGd5TlQ2eWJPeGtIRmZVMm5VN2pKVGdHelc1VHJMdzF2QkNSX3FEWm9hTGZlc2xiazU0NGpoX3E0NGpEWG9iMGFpWnNJUWtqUWR0TU9hWUpheExfdlRjTE8tbWIxNUZHT3UzQ3AyYTZJY3hmVnZrMVdLZldnTzNlTzdGNFpGdm5QeE1VS3RIWTN6enB3Y19vR3JQSm53MENRbjNUMlJFVGNoY05ZUnhKU3BpaWx6UzU4ZjhaVFRfOVhneWNqc2dnbw?oc=5</link>
+      <guid isPermaLink="false">37af7568ecd26ed7418eb900</guid>
+      <description>種別: 性能・障害
+ソース: Google News Global: network performance
+元記事日付: 2026-12-27 13:15
+On This Day | Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive South China Morning Post</description>
+      <pubDate>Thu, 31 Dec 2026 18:12:51 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-31T18:12:51.822656Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-27T04:15:06Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
       <category>性能・障害</category>
     </item>
