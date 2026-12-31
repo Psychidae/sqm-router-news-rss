@@ -1,7 +1,7 @@
 {
   "title": "海外ルーターニュース",
   "description": "海外のWi-Fi router、mesh router、gaming router、OpenWrt、ルーターファームウェア・製品ニュースを集約します。",
-  "generated_at": "2026-12-31T18:12:49.542290Z",
+  "generated_at": "2026-12-31T23:31:53.623559Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/router-global.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/router-global.json",
@@ -32,9 +32,9 @@
     },
     {
       "id": "ea69f1b8aa6bd58d2036ae2e",
-      "title": "ASUS ROG Strix GS-BE7200 Review: When a Gaming Router Has Style - Root-Nation.com",
+      "title": "ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review - Root-Nation.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLWR2N3dENGVZWlB2dDFoY0JnOVhpNG5oTTViQTNJVHdaOHNEcndVYk4zaDYyVDJTcWdpdkpwSnFCLVg2dDY0Qm54MDhoOHZNM1ZsUWkzM0d0alVhU2Z2XzBIcTluVHdZUlpUTm83VVJLODI3cFhsOFIyWlZELVlUeUhMbTM?oc=5",
-      "summary": "ASUS ROG Strix GS-BE7200 Review: When a Gaming Router Has Style Root-Nation.com",
+      "summary": "ASUS ROG Strix GS-BE7200 – Wi‑Fi 7 Gaming Router Review Root-Nation.com",
       "published_at": "2026-12-18T08:00:00Z",
       "source": "Google News US: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
@@ -53,17 +53,6 @@
       "score": 13
     },
     {
-      "id": "430fa0fc66ed435e45a3e57b",
-      "title": "6 Wicked Fast Wi-Fi Routers for Fast Home Networks - Gadget Review",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNFNYVm5FbVR5U05ocnFfZ0x2UEx4YzFzcW40YmxsUHVkZFdZNHlBa01wdTlheUF6dUlRTEtSVENtTkN0UjloR2R5Q1dwQVRYWC1YandTNVhqMFNCYUwyY1U1bkNVcjRMMlhaTDFqQUJ0aXNYYVBHZURkbVYyRjdCTDFJaw?oc=5",
-      "summary": "6 Wicked Fast Wi-Fi Routers for Fast Home Networks Gadget Review",
-      "published_at": "2026-12-28T20:30:00Z",
-      "source": "Google News Global: home networking",
-      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
-      "info_type": "海外ルーターニュース",
-      "score": 13
-    },
-    {
       "id": "676f04b5f42d6f70031b1415",
       "title": "Pressing the WPS button on your Wi-Fi router: what is it for and why security experts say to turn it off - NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQXZoWFBQVHZMWVlnUWI0MGhWUVhDRXpIdGxDUjR6Z1RaQkVLNFI3eWh5bjFIWml6WHItcDZTZmdHal8zNlVSMnlnUVY4dU1nVmpuaFViSnkyWTBFbU5GUjdPS1NvVUp1UWVjSFNGUVF4ejZucHVBWVpNWUxXa3VIY1FtWDdJZWxEcldxaFVzYWtwcGhUVXZKbG9XbUxHclpJNTBma01PRnNIUUN3UzZRRnB3LWZ4NXRrdXJJOC1ZQXJfZzJWenFweGx0TnNlMjdMZDV0Nlk3NERWSGtZbmtBOVpVU3h0ZUxVWjB6SUhqcUpscWc?oc=5",
@@ -71,6 +60,17 @@
       "published_at": "2026-12-29T06:58:49Z",
       "source": "Google News US: router products",
       "source_url": "https://news.google.com/rss/search?q=%28%22Wi-Fi+router%22+OR+%22mesh+router%22+OR+%22gaming+router%22+OR+%22OpenWrt%22+OR+%22router+firmware%22%29+%28launch+OR+release+OR+review+OR+security+OR+update%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "海外ルーターニュース",
+      "score": 12
+    },
+    {
+      "id": "430fa0fc66ed435e45a3e57b",
+      "title": "6 Wicked Fast Wi-Fi Routers for Fast Home Networks - Gadget Review",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNFNYVm5FbVR5U05ocnFfZ0x2UEx4YzFzcW40YmxsUHVkZFdZNHlBa01wdTlheUF6dUlRTEtSVENtTkN0UjloR2R5Q1dwQVRYWC1YandTNVhqMFNCYUwyY1U1bkNVcjRMMlhaTDFqQUJ0aXNYYVBHZURkbVYyRjdCTDFJaw?oc=5",
+      "summary": "6 Wicked Fast Wi-Fi Routers for Fast Home Networks Gadget Review",
+      "published_at": "2026-12-28T20:30:00Z",
+      "source": "Google News Global: home networking",
+      "source_url": "https://news.google.com/rss/search?q=%28%22home+networking%22+OR+%22Wi-Fi+7%22+OR+%22mesh+Wi-Fi%22%29+%28router+OR+gateway+OR+firmware+OR+review%29&hl=en&gl=US&ceid=US%3Aen",
       "info_type": "海外ルーターニュース",
       "score": 12
     },

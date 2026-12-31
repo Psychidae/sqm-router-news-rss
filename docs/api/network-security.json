@@ -1,13 +1,24 @@
 {
   "title": "ネットワークセキュリティニュース",
   "description": "ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。",
-  "generated_at": "2026-12-31T18:12:50.603129Z",
+  "generated_at": "2026-12-31T23:31:54.652459Z",
   "site_url": "https://psychidae.github.io/sqm-router-news-rss/",
   "feed_url": "https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml",
   "api_url": "https://psychidae.github.io/sqm-router-news-rss/api/network-security.json",
   "count": 10,
   "errors": [],
   "items": [
+    {
+      "id": "a84e0b59fed043d5e3f1198c",
+      "title": "Syrotech SY-GPON-1110-WDONT Router: 10 CVE Records and How to Check Your Firmware - Windows Forum",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHIzakhGdnZES2gwVkp5Sl82QWRYZ0xYTWJlLVc1eEdLS0hqYTA0RlZiVXhyc3g1UjcxSmxmNnRwME5iekM3RXJLaW5pai1Mb3FEbVZOYUk5eHc5YzV2aEtTWDN0YUpETll4cnVSb0pCV2toVTFtWjlBQ0JpNGpoZHlleS1haVJ4QXRPSUNCNk5QVHhKY1ZYUEw3T3k3UWlXUUd3Ykt1Ql9VVmxndnJQZWFnU0g1UTBTVFE?oc=5",
+      "summary": "Syrotech SY-GPON-1110-WDONT Router: 10 CVE Records and How to Check Your Firmware Windows Forum",
+      "published_at": "2026-12-31T19:41:55Z",
+      "source": "Google News Global: router security",
+      "source_url": "https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&hl=en&gl=US&ceid=US%3Aen",
+      "info_type": "セキュリティ",
+      "score": 13
+    },
     {
       "id": "52562ed5fc5949f0c7cf6de8",
       "title": "ASUS製ルーターに任意コード実行などの脆弱性。特定のMediaTek製Wi-Fiチップセット搭載製品に影響。アップデートを - ニッチなPCゲーマーの環境構築Z",
@@ -17,7 +28,7 @@
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 13
+      "score": 12
     },
     {
       "id": "3506fe06cea3d5352419970a",
@@ -50,7 +61,7 @@
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 12
+      "score": 11
     },
     {
       "id": "c7f91389ab124b7822dc75e8",
@@ -61,7 +72,7 @@
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
-      "score": 12
+      "score": 11
     },
     {
       "id": "ab60d29da7110bcbe9289a21",
@@ -102,17 +113,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hTy1PYks4NWVuTHJfTWphejhzYXQtUFY0Vm9McGx5YjZNUzFNcks1ei1HTzdabkZJb2hsNFhUaUxzN1RlTk1VVHFGWm93dw?oc=5",
       "summary": "経営管理部長談話 サイバーセキュリティ対策は 国の責任で体制の整備を 東京歯科保険医協会",
       "published_at": "2026-12-28T02:00:45Z",
-      "source": "Google News JP: network security",
-      "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
-      "info_type": "セキュリティ",
-      "score": 6
-    },
-    {
-      "id": "5651b002b4df68d99e17050c",
-      "title": "ASUSルーターのセキュリティ更新：ファームウェアを確認する方法 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzk1clA3elN3UUNrb3hubEZfeXMxdXhzMV9yWWxsNnRWNlNScXpZR3cyTnV4bW9aS3N4U0tlbEVlZHAtN3BKTlo3aHZ5UkVlTkwzVmIyXzNRcmh6UWgxYXlEWmVOM2RYT0dfeDlCM0VGU1BaT2k1SXRwaU8zdUNSYjhqcGhNQnZBbnAyaWdtX0piMUtFbzYzNW1mTHRfZl9KaU5Leg?oc=5",
-      "summary": "ASUSルーターのセキュリティ更新：ファームウェアを確認する方法 eSecurity Planet",
-      "published_at": "2026-12-26T08:00:00Z",
       "source": "Google News JP: network security",
       "source_url": "https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&hl=ja&gl=JP&ceid=JP%3Aja",
       "info_type": "セキュリティ",
