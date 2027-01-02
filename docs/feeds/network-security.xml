@@ -5,22 +5,8 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>ルーター、Wi-Fi、VPN、Firewall、ネットワーク機器の脆弱性・CVE・セキュリティアドバイザリを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:30:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:29:20 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-security.xml</docs>
-    <item>
-      <title>[セキュリティ] Syrotech SY-GPON-1110-WDONT Router: 10 CVE Records and How to Check Your Firmware - Windows Forum</title>
-      <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHIzakhGdnZES2gwVkp5Sl82QWRYZ0xYTWJlLVc1eEdLS0hqYTA0RlZiVXhyc3g1UjcxSmxmNnRwME5iekM3RXJLaW5pai1Mb3FEbVZOYUk5eHc5YzV2aEtTWDN0YUpETll4cnVSb0pCV2toVTFtWjlBQ0JpNGpoZHlleS1haVJ4QXRPSUNCNk5QVHhKY1ZYUEw3T3k3UWlXUUd3Ykt1Ql9VVmxndnJQZWFnU0g1UTBTVFE?oc=5</link>
-      <guid isPermaLink="false">a84e0b59fed043d5e3f1198c</guid>
-      <description>種別: セキュリティ
-ソース: Google News Global: router security
-元記事日付: 2027-01-01 04:41
-Syrotech SY-GPON-1110-WDONT Router: 10 CVE Records and How to Check Your Firmware Windows Forum</description>
-      <pubDate>Thu, 31 Dec 2026 23:31:54 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-31T23:31:54.651562Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-31T19:41:55Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%22router+vulnerability%22+OR+%22router+flaw%22+OR+%22Wi-Fi+vulnerability%22+OR+%22firmware+vulnerability%22+OR+%22VPN+vulnerability%22+OR+%22firewall+vulnerability%22+OR+%22CVE%22%29+%28router+OR+Wi-Fi+OR+VPN+OR+firewall+OR+gateway%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: router security</source>
-      <category>セキュリティ</category>
-    </item>
     <item>
       <title>[セキュリティ] ASUS製ルーターに任意コード実行などの脆弱性。特定のMediaTek製Wi-Fiチップセット搭載製品に影響。アップデートを - ニッチなPCゲーマーの環境構築Z</title>
       <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BRktUd0F3M2VjOWUxNjFFTWpnWHctT1dnTTRwVGJmUk13WnVuaXZTZ3d3cmtBNHp6MnEtRlQyU1gzQVRQOXVsNVhTdG1mQWd3clhHd19KUHR1aHlWVm5jWXpsRUg?oc=5</link>
@@ -130,20 +116,6 @@ SonicWall SMA1000の脆弱性CVE-2026-152654とは？影響と対処法 サイ�
       <pubDate>Wed, 30 Dec 2026 08:38:41 GMT</pubDate>
       <sqm:firstSeenDate>2026-12-30T08:38:41.923225Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-29T23:25:21Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
-      <category>セキュリティ</category>
-    </item>
-    <item>
-      <title>[セキュリティ] 経営管理部長談話 サイバーセキュリティ対策は 国の責任で体制の整備を - 東京歯科保険医協会</title>
-      <link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hTy1PYks4NWVuTHJfTWphejhzYXQtUFY0Vm9McGx5YjZNUzFNcks1ei1HTzdabkZJb2hsNFhUaUxzN1RlTk1VVHFGWm93dw?oc=5</link>
-      <guid isPermaLink="false">fd6413d045261a6bb4dd9914</guid>
-      <description>種別: セキュリティ
-ソース: Google News JP: network security
-元記事日付: 2026-12-28 11:00
-経営管理部長談話 サイバーセキュリティ対策は 国の責任で体制の整備を 東京歯科保険医協会</description>
-      <pubDate>Fri, 01 Jan 2027 20:30:18 GMT</pubDate>
-      <sqm:firstSeenDate>2027-01-01T20:30:18.261257Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-28T02:00:45Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28%E3%83%AB%E3%83%BC%E3%82%BF%E3%83%BC+OR+Wi-Fi+OR+VPN+OR+%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB+OR+%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E6%A9%9F%E5%99%A8%29+%28%E8%84%86%E5%BC%B1%E6%80%A7+OR+CVE+OR+%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3+OR+%E3%82%BC%E3%83%AD%E3%83%87%E3%82%A4+OR+%E6%94%BB%E6%92%83%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network security</source>
       <category>セキュリティ</category>
     </item>

@@ -5,8 +5,22 @@
     <link>https://psychidae.github.io/sqm-router-news-rss/</link>
     <description>遅延、パケットロス、DNS、BGP、CDN、IPv6、経路制御、通信障害などネットワーク性能・障害関連ニュースを集約します。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 20:30:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:29:21 GMT</lastBuildDate>
     <docs>https://psychidae.github.io/sqm-router-news-rss/feeds/network-performance.xml</docs>
+    <item>
+      <title>[性能・障害] 【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人では58.0%に - DXマガジン</title>
+      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RSWVVdWVvdHp3cHo0Ql85OWdHeUozQWNCM0VqMGNNdjd2RmRFNEhiRTdPT256UjhUN1luYlV2U2t0ZXVqZzQ1OUNRdzc?oc=5</link>
+      <guid isPermaLink="false">79300ae46571c46cfeea20f9</guid>
+      <description>種別: 性能・障害
+ソース: Google News JP: network outage
+元記事日付: 2026-12-31 14:36
+【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人では58.0%に DXマガジン</description>
+      <pubDate>Thu, 31 Dec 2026 10:43:25 GMT</pubDate>
+      <sqm:firstSeenDate>2026-12-31T10:43:25.905564Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-31T05:36:26Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
+      <category>性能・障害</category>
+    </item>
     <item>
       <title>[性能・障害] Aspen’s celebrity rush carries on through Monday internet outage - dukagjini.com</title>
       <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3ZKQ3V1V2NfWFJndGRWRmhvZE53aUdFdFo5Q2tQNnNuV0cwZnA1ZXBSMjBCckk3MlpiZHIzQURpUzNUYkU1Ykt0dGJ4QmJ3QmE1YXE2WDJLYS03OGV0TXZIMHJYX2xkXzFrMDltRGtUbjJMendOVzlZLU5paFE2QVRfMTFuSGZZdURsS3dRZXcybzJ1?oc=5</link>
@@ -33,20 +47,6 @@ Fulton County Sheriff’s Office reports phone, internet outage KBSI Fox 23 Cape
       <sqm:firstSeenDate>2026-12-30T08:38:42.918278Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-29T21:12:40Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
-      <category>性能・障害</category>
-    </item>
-    <item>
-      <title>[性能・障害] 【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人では58.0%に - DXマガジン</title>
-      <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RSWVVdWVvdHp3cHo0Ql85OWdHeUozQWNCM0VqMGNNdjd2RmRFNEhiRTdPT256UjhUN1luYlV2U2t0ZXVqZzQ1OUNRdzc?oc=5</link>
-      <guid isPermaLink="false">79300ae46571c46cfeea20f9</guid>
-      <description>種別: 性能・障害
-ソース: Google News JP: network outage
-元記事日付: 2026-12-31 14:36
-【ドコモ回線】利用者の25.8%が1年以内の乗り換えを検討！通信障害を経験した人では58.0%に DXマガジン</description>
-      <pubDate>Thu, 31 Dec 2026 10:43:25 GMT</pubDate>
-      <sqm:firstSeenDate>2026-12-31T10:43:25.905564Z</sqm:firstSeenDate>
-      <sqm:sourcePublishedDate>2026-12-31T05:36:26Z</sqm:sourcePublishedDate>
-      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
     <item>
@@ -117,6 +117,20 @@ One Internet Outage Report Mobilizes 8,000 Workers: KT Unveils Collaboration Amo
       <sqm:firstSeenDate>2026-12-28T03:22:29.219470Z</sqm:firstSeenDate>
       <sqm:sourcePublishedDate>2026-12-27T17:35:00Z</sqm:sourcePublishedDate>
       <source url="https://news.google.com/rss/search?q=%28latency+OR+%22packet+loss%22+OR+%22DNS+outage%22+OR+%22BGP+outage%22+OR+%22BGP+routing%22+OR+%22CDN+outage%22+OR+%22internet+outage%22+OR+%22network+congestion%22+OR+%22routing+incident%22+OR+%22IPv6+outage%22%29+%28network+OR+internet+OR+ISP+OR+routing%29&amp;hl=en&amp;gl=US&amp;ceid=US%3Aen">Google News Global: network performance</source>
+      <category>性能・障害</category>
+    </item>
+    <item>
+      <title>[性能・障害] IPv6で接続されているか簡単に確認する方法 - セレクトラ</title>
+      <link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3a2pkVVF0cDl3aEt1aDRPaURpNWtyX0R2YWlRUzQwNV92dkFPQU0tTkt6eWFpaU9wdDloMHJoNUttTGQzamprM05MYVp4SmNieDZHRXV6Z3oyUQ?oc=5</link>
+      <guid isPermaLink="false">125956179941d37359232ee1</guid>
+      <description>種別: 性能・障害
+ソース: Google News JP: network outage
+元記事日付: 2026-12-30 17:00
+IPv6で接続されているか簡単に確認する方法 セレクトラ</description>
+      <pubDate>Sat, 02 Jan 2027 08:29:21 GMT</pubDate>
+      <sqm:firstSeenDate>2027-01-02T08:29:21.689074Z</sqm:firstSeenDate>
+      <sqm:sourcePublishedDate>2026-12-30T08:00:00Z</sqm:sourcePublishedDate>
+      <source url="https://news.google.com/rss/search?q=%28%E9%80%9A%E4%BF%A1%E9%9A%9C%E5%AE%B3+OR+%E9%81%85%E5%BB%B6+OR+%E3%83%91%E3%82%B1%E3%83%83%E3%83%88%E3%83%AD%E3%82%B9+OR+DNS%E9%9A%9C%E5%AE%B3+OR+CDN%E9%9A%9C%E5%AE%B3+OR+BGP+OR+IPv6+OR+%E7%B5%8C%E8%B7%AF%E9%9A%9C%E5%AE%B3%29+%28%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+OR+%E5%9B%9E%E7%B7%9A+OR+ISP%29&amp;hl=ja&amp;gl=JP&amp;ceid=JP%3Aja">Google News JP: network outage</source>
       <category>性能・障害</category>
     </item>
   </channel>
